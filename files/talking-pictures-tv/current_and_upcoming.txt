@@ -1,47 +1,3 @@
-2026-11-28 6:25pm
-Dick Turpin
-Turpin and Swiftnick come to the aid of a woman calling herself 'Mrs Brownlow', who is being blackmailed by Captain Spiker.
-
-2026-11-28 7:00pm
-Maigret
-Parisian detective chief superintendent Maigret investigates murder cases.
-
-2026-11-28 8:05pm
-Lillie
-Edward is scandalised when Lillie begins a liaison with the impetuous Crown Prince Rudolph of Austria. When the Prince of Wales hears that Rudolph is so smitten with Lillie, he arranges to have her presented at court as his official consort. But when legendary actress Sarah Bernhardt threatens Lillie's position as Bertie's mistress, Lillie oversteps the bounds of propriety.
-
-2026-11-28 9:10pm
-	The Paper Chase
-A law student faces an uphill battle when he learns that his tyrannical professor is also his girlfriend's father.
-
-2026-11-28 11:25pm
-	Confessions of a Pop Performer
-A performer with a multitude of solid-gold hits displays more than musical talent.
-
-2026-11-29 1:10am
-Eurotrash
-Hosted by Antoine de Caunes. Tonight, special guests include Avari, Celebrity Flasher: Adriana Sklenarikova, Gunther Brendel, Philip Mond, Coumba Gawlo and Lolo Bounces Up and Down.
-
-2026-11-29 1:45am
-Yanky Panky
-Join country music persona Tina C as she uncovers the eccentric subcultures, bizarre personalities and the rude, crude and lewd underbelly of American society.
-
-2026-11-29 2:45am
-	Adventures of a Private Eye
-Romantic entanglements hinder a novice private detective's investigation into a blackmail case.
-
-2026-11-29 4:40am
-Four Star Playhouse
-A doctor caring for natives on a tropical island is dismissed by the bully owner of the island who discovered a discrepancy in his medical past.
-
-2026-11-29 5:15am
-Look at Life
-Originally shot on 35mm Eastmancolor Kodak film stock, a 1960s look behind the scenes of industry inside the United Kingdom, exploring what was being done to improve Britain's output.
-
-2026-11-29 5:25am
-One Step Beyond
-After a tsunami threatens a wheelchair bound woman, she is saved by her deaf neighbour and possible unseen forces.
-
 2026-11-29 6:00am
 All Living Things
 A sick boy is cured when his father, who is a vivisectionist, brings home his stolen dog. This incident makes the Professor reconsider his use of animals in his research.
@@ -573,4 +529,104 @@ Batman sets a trap for Catwoman, who convinces him to take her back to the Batca
 2026-12-05 5:30am
 Batman
 The dynamic duo foil the holdup of a nearby bank - unbeknownst to them it was actually a holdup scene being shot by The Penguin for his new motion picture, which they accidentally interrupted! Batman and Robin are forced into signing a contract to appear in the film.
+
+2026-12-05 6:00am
+	St. Martin's Lane
+A street performer develops a poor girl's talent, and a songwriter boosts her to music-hall fame.
+
+2026-12-05 7:45am
+Scotland Yard
+Duggan investigates a murder in the London Underground.
+
+2026-12-05 8:30am
+The Adventures of William Tell
+Seriously wounded, Tell is taken to the home a Swiss surgeon while pursued by Gessler. To throw Gessler off their trail, the surgeon must come up with a plan.
+
+2026-12-05 9:00am
+Object Z
+A mysterious object is sighted heading towards Earth and causes panic. But what is the nature and origin of the object, and how can it be stopped?
+
+2026-12-05 9:30am
+William at the Circus
+The newspaper publicity caused by the visit to Downing Street lands William and his friends in trouble.
+
+2026-12-05 9:50am
+Bifball
+Let us take a look back at Britain's latest craze of the 1950s, Bifball! Featuring a wonderful competition at the Saturday Morning Pictures and children having fun on a day out at the seaside.
+
+2026-12-05 9:55am
+Fascinating Art of Yoyo
+Enjoy this charming footage of a 1950s yoyo competition. The children compete in their local cinema club to try to win a bicycle, featuring Art Pickles, a professional yoyo demonstrator.
+
+2026-12-05 10:00am
+Hawkeye and the Last of the Mohicans
+A young lieutenant seeks blind vengeance for the brutal murders of his parents by warmongering Shawnee.
+
+2026-12-05 10:30am
+The Lone Ranger
+Two greenhorns from the East are blamed for murder and claim jumping.
+
+2026-12-05 11:00am
+Supercar
+Stars David Graham, George Murcell & Graydon Gould. As a storm forces Supercar to land in a remote part of China, the team discover they are not alone.
+
+2026-12-05 11:30am
+The Adventures of Robin Hood
+Robin, Marian, and Friar Tuck discover leprechauns while travelling through Ireland, despite initially disbelieving the superstitious farmers they come across.
+
+2026-12-05 12:00pm
+	Davey Jones' Locker
+Adventure (1966)
+
+2026-12-05 1:15pm
+	I'm All Right, Jack
+Satire on British industry in which an upper-class dimwit is thrown onto the shop floor by his crooked uncle in an attempt to provoke a strike. The plan comes off, but the dispute soon escalates to national proportions.
+
+2026-12-05 3:20pm
+The Scales of Justice
+A thirteen part series of featurettes from British cinema.
+
+2026-12-05 3:55pm
+	The Agony and the Ecstasy
+Hollywood epic about Michelangelo, master artist of the Renaissance, and his conflict with Pope Julius II over his commission to paint the ceiling of the Sistine Chapel. When he is at first displeased with his work on the fresco, Michelangelo flees in disgust to the mountains. There he has a vision that inspires him to return to his task.
+
+2026-12-05 6:45pm
+Look at Life
+A look at the traffic crisis In Britain and tomorrow's roads in the making, including the London to Yorkshire motorway, Preston Bypass, Runcorn Bridge and works around London.
+
+2026-12-05 7:00pm
+Maigret
+Parisian detective chief superintendent Maigret investigates murder cases.
+
+2026-12-05 8:05pm
+Lillie
+Initially shunned in the wake of the fancy dress party debacle, Lillie soon finds herself back in favour after her artist friends come to the rescue and she swiftly wins over a still-smitten Prince of Wales. Bertie introduces Lillie to his handsome nephew, Prince Louis of Battenberg, who immediately falls in love with her.
+
+2026-12-05 9:10pm
+	French Connection II
+Tough New York narcotics detective `Popeye' Doyle moves to Marseilles in his obsessive pursuit of his old adversary, the drug dealer Charnier. This suspenseful sequel moves away from the straight action of its predecessor to explore Doyle's complex character more fully.
+
+2026-12-05 11:35pm
+Eurotrash
+Antoine de Caunes trawls through the murky depths of European culture.
+
+2026-12-06 12:10am
+Yanky Panky
+A comedic look at American culture.
+
+2026-12-06 1:05am
+	Adventures of a Taxi Driver
+A happy-go-lucky London cabbie and dozens of beautiful women constitute a cab-full of romance.
+
+2026-12-06 2:50am
+	California Suite
+Based on Neil Simon's play about the trials and tribulations of several couples staying at an expensive hotel.
+
+2026-12-06 4:55am
+Tell Me Another
+Dick Hills tells personal anecdotes.
+
+2026-12-06 5:25am
+One Step Beyond
+A man tears his house apart after his wife mysteriously disappears.
 
