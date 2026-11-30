@@ -1,39 +1,3 @@
-2026-11-30 6:00am
-Ideal World Shopping
-Ideal World Shopping - For All Your Shopping Needs.
-
-2026-11-30 9:00am
-Entertainment News On 5
-A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
-
-2026-11-30 9:10am
-Cops
-The rough terrain of a high-speed pursuit proves both dangerous and useful for deputies; police find more than a stolen air conditioner in the trunk of a messy van; a confused man loses track of what's in his pockets.
-
-2026-11-30 9:35am
-Cops
-A runaway biker makes multiple clumsy attempts to slip away from deputies; a shady figure has a curious method of trying to get a drink of water; a young woman starts making unwise choices when her family leaves town.
-
-2026-11-30 10:00am
-NCIS
-A soldier is killed in a store, which is seemingly just another death in a string of robberies. However, Tony and Tim discover that the soldier was targeted.
-
-2026-11-30 11:00am
-NCIS
-The NCIS team is forced to re-examine a hit-and-run murder case when a former FBI agent turned lawyer confides in Gibbs that her client's confidential alibi is solid.
-
-2026-11-30 12:00pm
-NCIS
-An NSA analyst who predicted a security breach works with the team when the Secretary of Navy was bugged during a confidential briefing.
-
-2026-11-30 1:00pm
-Law & Order
-Lupo and Bernard investigate when a war widow's child is killed in a bombing. When the case reaches court, McCoy is forced to make an unpopular decision.
-
-2026-11-30 2:00pm
-Law & Order
-Leads point to a corrupt charity organisation when the creator of a religious website is killed.
-
 2026-11-30 3:00pm
 Law & Order
 Lupo and Bernard investigate the possible hit-and-run death of a mistress of a failed investment bank CE0. Clues lead to a kidnapping and extortion plot, throwing up a number of suspects, including a disgruntled client.
@@ -89,10 +53,6 @@ After a cellist is brutally attacked in her apartment, the baton of blame points
 2026-12-01 4:00am
 Teleshopping
 Shopping from home.
-
-2026-12-01 6:00am
-Ideal World Shopping
-Ideal World Shopping - For All Your Shopping Needs.
 
 2026-12-01 9:00am
 Cops
@@ -324,7 +284,7 @@ The NCIS team must investigate a series of crime scenes that appear to be copy-c
 
 2026-12-03 9:00pm
 Blue Bloods
-Frank is blindsided when Mayor Chase bypasses him with a request for Jamie to head his security detail; Danny and Baez investigate the murder of a wealthy college student; Anthony fears money woes are leading his sibling down the wrong path.
+Frank, Baker, Garrett and Gormley experience guilt when an officer they briefly worked with is shot after Frank reassigned her for not meshing with their team; Anthony is offered a promotion that strains his relationship with Erin.
 
 2026-12-03 10:00pm
 Law & Order: Special Victims Unit
@@ -353,10 +313,6 @@ The discovery of a dead teenage transvestite in a burning church leads to an inv
 2026-12-04 4:00am
 Teleshopping
 Shopping from home.
-
-2026-12-04 6:00am
-Ideal World Shopping
-Ideal World Shopping - For All Your Shopping Needs.
 
 2026-12-04 9:00am
 Entertainment News On 5

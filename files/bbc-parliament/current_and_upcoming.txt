@@ -1,39 +1,3 @@
-2026-11-30 6:00am
-Westminster Hall
-House of Commons proceedings in Westminster Hall, from Thursday 26 November.
-
-2026-11-30 8:40am
-Northern Ireland Assembly
-Questions in Stormont to the Northern Ireland Executive, with the First Minister, Michelle O'Neill, on Monday 23 November.
-
-2026-11-30 9:25am
-Welsh First Minister's Questions
-Questions in the Senedd, the Welsh Parliament, to the First Minister, Rhun ap Iorwerth, on Tuesday 24 November.
-
-2026-11-30 10:25am
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from backbench MSPs to John Swinney, the first minister, on Tuesday 24 November.
-
-2026-11-30 10:55am
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from party leaders to John Swinney, the First Minister, on Thursday 26 November.
-
-2026-11-30 11:25am
-Prime Minister's Questions
-Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 25 November.
-
-2026-11-30 12:00pm
-Northern Ireland Assembly
-Coverage of proceedings in the Northern Ireland Assembly, including members' statements, on Monday 30 November.
-
-2026-11-30 2:00pm
-Northern Ireland Assembly
-Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November.
-
-2026-11-30 2:30pm
-House of Commons
-Coverage of questions in the House of Commons to Wes Streeting, the defence secretary, and his team of ministers on Monday 30 November.
-
 2026-11-30 3:30pm
 House of Commons
 Coverage of the day's proceedings in the House of Commons on Monday 30 November.
@@ -94,13 +58,13 @@ Coverage of questions in the House of Commons to Wes Streeting, the defence secr
 House of Commons
 Highlights of proceedings in the House of Commons from Monday 30 November.
 
-2026-12-01 9:30am
+2026-12-01 10:30am
 Select Committees
 Coverage of Select Committee proceedings on Tuesday 1 December.
 
 2026-12-01 11:30am
 House of Commons
-Coverage of questions in the House of Commons to Ed Miliband, the Foreign Secretary, and his team of ministers on Tuesday 27 October.
+Coverage of questions in the House of Commons to Ed Miliband, the foreign secretary, and his team of ministers on Tuesday 1 December.
 
 2026-12-01 12:30pm
 House of Commons
@@ -160,7 +124,7 @@ Business in the House of Lords on Tuesday 1 December.
 
 2026-12-02 7:00am
 House of Commons
-Coverage of questions in the House of Commons to Ed Miliband, the Foreign Secretary, and his team of ministers on Tuesday 27 October.
+Coverage of questions in the House of Commons to Ed Miliband, the foreign secretary, and his team of ministers on Tuesday 1 December.
 
 2026-12-02 8:00am
 House of Commons
@@ -330,6 +294,14 @@ Coverage of the day's proceedings in the House of Commons on Friday 4 December.
 House of Lords
 Business in the House of Lords on Friday 4 December.
 
+2026-12-04 5:00pm
+House of Lords
+Business in the House of Lords on Friday 4 December.
+
+2026-12-04 7:00pm
+House of Lords
+Business in the House of Lords on Friday 4 December.
+
 2026-12-04 8:00pm
 Select Committees
 Recorded coverage of select committee proceedings.
@@ -356,7 +328,7 @@ Highlights from the Welsh Parliament.
 
 2026-12-05 4:30am
 Northern Ireland Assembly
-Questions in the Northern Ireland Assembly in Stormont to the education minister Paul Givan, on Monday 2 February.
+Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November.
 
 2026-12-05 5:15am
 Northern Ireland Assembly
@@ -384,7 +356,7 @@ Questions in the Senedd, the Welsh Parliament, to the First Minister Rhun ap Ior
 
 2026-12-05 1:35pm
 Northern Ireland Assembly
-Questions in the Northern Ireland Assembly in Stormont to the education minister Paul Givan, on Monday 2 February.
+Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November.
 
 2026-12-05 2:20pm
 House of Commons
@@ -432,7 +404,7 @@ Coverage of questions in the House of Commons to Wes Streeting, the defence secr
 
 2026-12-06 3:30am
 House of Commons
-Coverage of questions in the House of Commons to Ed Miliband, the Foreign Secretary, and his team of ministers on Tuesday 27 October.
+Coverage of questions in the House of Commons to Ed Miliband, the foreign secretary, and his team of ministers on Tuesday 1 December.
 
 2026-12-06 4:30am
 House of Commons
@@ -488,7 +460,7 @@ Questions in the Senedd, the Welsh Parliament, to the First Minister Rhun ap Ior
 
 2026-12-06 5:15pm
 Northern Ireland Assembly
-Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 1 June.
+Questions in the Northern Ireland Assembly in Stormont to the education minister, Paul Givan, on Monday 30 November.
 
 2026-12-06 6:00pm
 Select Committees
@@ -508,7 +480,7 @@ Coverage of questions in the House of Commons to Douglas Alexander, the Scottish
 
 2026-12-07 1:25am
 House of Commons
-Coverage of questions in the House of Commons to Ed Miliband, the Foreign Secretary, and his team of ministers on Tuesday 27 October.
+Coverage of questions in the House of Commons to Ed Miliband, the foreign secretary, and his team of ministers on Tuesday 1 December.
 
 2026-12-07 2:25am
 House of Commons
