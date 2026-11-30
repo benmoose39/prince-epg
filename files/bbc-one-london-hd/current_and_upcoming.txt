@@ -1,71 +1,3 @@
-2026-11-29 10:30pm
-Match of the Day
-Highlights and key analysis from all the day's games in the Premier League.
-
-2026-11-30 12:00am
-The Graham Norton Show
-Comedian Graham Norton showcases the best of world talent in his funny and edgy talk show, which blends comic sketches and monologues, with serious in-depth interviews.
-
-2026-11-30 12:50am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-11-30 12:55am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-11-30 1:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-11-30 1:30am
-AI Decoded
-Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
-
-2026-11-30 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-11-30 2:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-11-30 2:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-11-30 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-11-30 3:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-11-30 3:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-11-30 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-11-30 4:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-11-30 4:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-11-30 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-11-30 5:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
 2026-11-30 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -933,4 +865,164 @@ Twenty-four hours a day, the latest national and international stories as they b
 2026-12-06 5:30am
 Talking Business
 Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
+
+2026-12-06 6:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-06 7:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-06 7:26am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-06 7:32am
+Match of the Day
+Highlights and key analysis from all the day's games in the Premier League.
+
+2026-12-06 9:00am
+Sunday with Laura Kuenssberg
+The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.
+
+2026-12-06 10:00am
+Politics London
+The latest political news, interviews and debate.
+
+2026-12-06 10:30am
+My Life at Christmas with Anita Rani
+Anita Rani and singer Matt Goss discuss Christmas, faith and career highlights, from Bros to Las Vegas. Matt shares childhood memories, a magic trick and a musical treat.
+
+2026-12-06 11:30am
+Bargain Hunt
+Today's Bargain Hunt comes from Detling in Kent, where Natasha Raskin Sharp is leading proceedings. Caroline Hawley and Raj Bisram give the teams a helping hand as they go in search of profit-making finds to sell at auction. Natasha takes time out with a cup of tea as she checks out Teapot Island, which houses a collection of more than 8,000 novelty teapots, and discovers how they became a kitchen fashion accessory.
+
+2026-12-06 12:10pm
+Songs of Praise
+Inspiring hymns and songs, together with stories of faith from around the UK and beyond.
+
+2026-12-06 12:45pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2026-12-06 12:55pm
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-06 1:00pm
+
+Live coverage from the final day of the 2026 UK Snooker Championship.
+
+2026-12-06 2:30pm
+Homes Under the Hammer
+Dion creates a great drum beat on an old kitchen sink in Stoke before the terrace is transformed into a stunning home and there are equally ambitious plans for a period flat in Stirling and a car park in Leeds.
+
+2026-12-06 3:00pm
+Escape to the Country
+Nicki Chapman is in the magnificent Cairngorms, property shopping with a couple who, after exploring the UK in their camper van for the last two years, have decided that the Scottish countryside is where they want to settle.
+
+2026-12-06 3:50pm
+Blue Planet III
+A journey into the last great frontier on earth, the deep. New technology reveals spectacular worlds and species. Once considered empty, we now know life thrives in astonishing abundance.
+
+2026-12-06 4:50pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2026-12-06 5:05pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-06 5:15pm
+Countryfile
+Matt Baker and Sammi Kinghorn visit the Isle of Bute on Scotland's west coast, where they discover how a strong community spirit helps island life thrive, especially as winter approaches.
+
+2026-12-06 6:15pm
+Antiques Roadshow
+The end of the year can be a time for gathering families together and for reflection,and in this festive special, the roadshow looks back on some of the most memorable, intriguing and moving stories to have appeared in recent years to find out: 'what happened next?' From photo slides of young boys about to be shipped to Canada at the turn of the 20th century to the story of a pioneering female pilot in World War II - the team learn what happened after the cameras stopped rolling.
+
+2026-12-06 7:15pm
+Strictly Come Dancing
+It's act two of musicals weekend as our couples wait to find out if they've made it through to the final stages of this year's competition. The celebration of the West End continues with a spectacular performance from the cast of Oliver!, and the judges debrief on all the previous show's action. Two couples will go head-to-head in the penultimate dance-off of the series. Who will be a semi-finalist? And who will take their final bow?
+
+2026-12-06 8:00pm
+Blue Planet III
+The ocean faces unprecedented challenges, but solutions are within reach. Meet the scientists, conservationists and innovators using new technology to help marine life recover.
+
+2026-12-06 9:00pm
+Strike
+A retired civil servant seeks the agency's help in extracting his son from the Universal Humanitarian Church, an alleged cult. Despite a disturbing personal connection, Strike takes the case.
+
+2026-12-06 10:00pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2026-12-06 10:25pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-06 10:30pm
+Match of the Day
+Highlights and key analysis from all the day's games in the Premier League.
+
+2026-12-06 11:25pm
+	47 Meters Down
+Two sisters vacationing in Mexico become trapped in a shark cage on the ocean floor. As their oxygen starts to run out and with great white sharks circling them, the sisters must find a way to get to the surface alive.
+
+2026-12-07 12:50am
+The Graham Norton Show
+Comedian Graham Norton showcases the best of world talent in his funny and edgy talk show, which blends comic sketches and monologues, with serious in-depth interviews.
+
+2026-12-07 1:40am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-07 1:45am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2026-12-07 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-07 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-07 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-07 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-07 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-07 3:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-07 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-07 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-07 4:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-07 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-07 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
 

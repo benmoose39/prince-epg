@@ -1,31 +1,3 @@
-2026-11-29 10:00pm
-I'm a Celebrity... Get Me Out of Here!
-Twelve celebrities are left to fend for themselves at a basic campsite, with only each other and the wildlife for company. In order to win food for themselves, the celebrities must compete in trials that test them both physically and mentally.
-
-2026-11-29 11:30pm
-Sorry, I Didn't Know
-Chizzy Akudolu hosts the classic panel show with a twist as four fantastically funny guests join team leaders Richard Blackwood and Eddie Kadi to take viewers on a tour of Black British history - this time it's Mo Gilligan, Shazia Mirza, Harry Pinero and Lindsey Santoro joining the team leaders. Insightful, educational, bold, tongue-in-cheek and above all very funny, the teams will battle over four rounds.
-
-2026-11-30 12:00am
-ITV News
-The latest national and international news.
-
-2026-11-30 12:15am
-Outlier: Prison to Prem
-Charting a former football star's journey from prison to the Premier League.
-
-2026-11-30 1:10am
-The Debrief with Dan and Rog
-Claire Thomas is joined by Dan Biggar and Ronan O'Gara to review the Rugby Nations Championship Finals weekend, as the competition draws to a close with all six matches played at the Allianz Stadium in Twickenham.
-
-2026-11-30 2:15am
-Teleshopping
-Shopping from home.
-
-2026-11-30 4:00am
-Motorsport UK
-Richard John Neil presents MSUK from Silverstone with racing from the F4 and Porsche Sprint Challenge Great Britain.
-
 2026-11-30 4:50am
 Unwind with ITV
 A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
@@ -567,6 +539,94 @@ Grantchester
 A murder at Esme's office shocks the Keating family; Alphy's meeting with the bishop doesn't go as planned.
 
 2026-12-06 4:50am
+Unwind with ITV
+Your daily escape designed to calm the mind and encourage relaxation and reflection.
+
+2026-12-06 6:05am
+Deal or No Deal
+Stephen Mulhern hosts as Peter gets his chance to open the iconic red boxes. Will he be swayed by one of The Banker's tempting cash offers for his box, or will he hold out for a shot at the £100,000 jackpot?
+
+2026-12-06 7:00am
+James Martin's Great British Adventure
+James continues his British adventure in Lancashire with top local chef Lisa Allen in the passenger seat of his trusty red mini. Their first stop is an incredible food hall in Lisa's home town of Clitheroe. Here they shop and then cook together a fantastic BBQ'd john dory with kohlrabi and fennel salad. Next, Lisa is in the driving seat as she takes the mini to a local buffalo farm where they're producing some interesting cheese from buffalo milk.
+
+2026-12-06 8:00am
+James Martin's Saturday Morning
+James Martin kicks off Saturday mornings with inspirational recipes for the weekend. The chef introduces some brilliant cooking tips with special celebrity guests.
+
+2026-12-06 10:25am
+ITV News
+The latest national and international news.
+
+2026-12-06 10:30am
+Love Your Weekend with Alan Titchmarsh
+Legendary horticulturist, presenter and author Alan Titchmarsh celebrates all that is great about the British countryside, looking at art, crafts, manufacturing and produce.
+
+2026-12-06 12:30pm
+Fletchers' Family Farm
+On the farm of Kelvin Fletcher and his family in the Peak District as they open up their world to celebrate and explore their wonderful farming life.
+
+2026-12-06 1:35pm
+Talking Royals
+Charlene White hosts a round-up of royal news with expert analysis from ITV News Royal Editor Chris Ship, ITV News royal expert Lizzie Robinson and a host of guests.
+
+2026-12-06 2:05pm
+ITV News
+The latest national and international news.
+
+2026-12-06 2:20pm
+Fletchers' Family Farm
+Kelvin, Liz and the family are back for a seasonal special as they venture to Finland and visit another family farm thriving in the harsh conditions of the Arctic Circle - it's not all work, however, as the Fletchers dive into the magic of a Nordic winter by enjoying traditional activities and meeting the animals that flourish in this frosty wilderness to make their Finnish adventure one that the family will never forget.
+
+2026-12-06 3:30pm
+
+Live coverage from the Gallagher PREM as Sale Sharks take on Exeter Chiefs at CorpAcq Stadium.
+
+2026-12-06 6:10pm
+Celebrity Lingo
+Adil Ray hosts the game of words as sports stars Judy Murray and Mark Pougatch try to go the distance against Morning Live's Helen Skelton and Rav Wilding and win big for charity.
+
+2026-12-06 6:40pm
+The Chase: Celebrity Special
+Bradley Walsh hosts a special festive episode as McFly's Harry Judd, actress Angela Griffin, professional dancer Kai Widdrington and actor and comedian Shane Richie take on one of Britain's finest quizzing brains while hoping to win money for their chosen charities.
+
+2026-12-06 7:30pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2026-12-06 7:40pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-06 7:50pm
+	Barbie
+After being expelled from Barbieland for being a less than perfect-looking doll, Barbie sets off for the human world to find true happiness.
+
+2026-12-06 10:00pm
+I'm a Celebrity... Get Me Out of Here!
+Twelve celebrities are left to fend for themselves at a basic campsite, with only each other and the wildlife for company. In order to win food for themselves, the celebrities must compete in trials that test them both physically and mentally.
+
+2026-12-06 11:20pm
+Sorry, I Didn't Know
+Jimmy Akingbola hosts a panel show which takes a tour of Black history across the globe.
+
+2026-12-06 11:45pm
+ITV News
+The latest national and international news.
+
+2026-12-07 12:00am
+Outlier: The Unmasking of Kendo Nagasaki
+Documentary about the ceremonial unmasking of Kendo Nagasaki, the samurai-sword-wielding persona of British professional wrestler Peter Thornley.
+
+2026-12-07 1:00am
+Teleshopping
+Shopping from home.
+
+2026-12-07 4:00am
+Motorsport UK
+Richard John Neil presents MSUK from Silverstone with racing from the Porsche Carrera Cup Great Britain and F4.
+
+2026-12-07 4:50am
 Unwind with ITV
 Your daily escape designed to calm the mind and encourage relaxation and reflection.
 
