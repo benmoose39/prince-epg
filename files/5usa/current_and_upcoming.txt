@@ -1,55 +1,3 @@
-2026-11-30 3:00pm
-Law & Order
-Lupo and Bernard investigate the possible hit-and-run death of a mistress of a failed investment bank CE0. Clues lead to a kidnapping and extortion plot, throwing up a number of suspects, including a disgruntled client.
-
-2026-11-30 4:00pm
-Law & Order
-The detectives attend the scene of what appears to be a tragic drunk driving accident, with multiple fatalities. However, closer inspection puts that theory to bed.
-
-2026-11-30 5:00pm
-Law & Order
-An intricate conspiracy is exposed when a key witness in a murder trial is killed and Rubirosa finds herself caught in the crossfire.
-
-2026-11-30 6:00pm
-Law & Order
-A man defends his store from an armed robbery that may have been a scare tactic for a shakedown.
-
-2026-11-30 7:00pm
-NCIS
-Director Vance gives DiNozzo a special assignment to bring home an Admiral's daughter from Paris, but he must turn to his NCIS team for help after he enters a controversial crime scene.
-
-2026-11-30 8:00pm
-NCIS
-The NCIS team investigates whether a fire on a US Navy ship that served as a secret detention site for indicted terrorists was accidental or an intentional diversion for an escape.
-
-2026-11-30 9:00pm
-NCIS
-Gibbs and McGee travel to Russia to safely escort home an NCIS computer engineer connected to classified intel, but their mission is compromised and they are forced to go off the grid while hunted by a Russian mercenary group.
-
-2026-11-30 10:00pm
-Law & Order: Special Victims Unit
-When the detectives respond to a horrific rape incident, they find the victim is taken into custody for racketeering charges.
-
-2026-11-30 11:00pm
-Law & Order: Special Victims Unit
-The discovery of a battered boy puts Benson and Stabler on the trail of a paedophile, which leads to a travel agency specialising in exotic trips for sexual predators.
-
-2026-12-01 12:00am
-NCIS: Hawai'i
-NCIS agents Nick Torres and Jessica Knight travel to Hawai'i when they learn a key witness in one of their old cases has turned up there with crucial evidence.
-
-2026-12-01 1:00am
-NCIS: Hawai'i
-After a ransomware attempt causes a dam to malfunction, Ernie and a team of hackers are tasked to find the culprit before all power and water is cut off on the island; Whistler gets a chance to apologise to Lucy and mend their relationship.
-
-2026-12-01 2:00am
-Law & Order: Special Victims Unit
-The probe into a rape case leads to the upsetting discovery of a teenage network revolving around sex, drugs and booze, raising alarms for the Stablers about their own daughter.
-
-2026-12-01 3:00am
-Law & Order: Special Victims Unit
-After a cellist is brutally attacked in her apartment, the baton of blame points toward an orchestra conductor with a penchant for erotic film-making.
-
 2026-12-01 4:00am
 Teleshopping
 Shopping from home.
@@ -563,6 +511,106 @@ Law & Order: Special Victims Unit
 The discovery of a battered boy puts Benson and Stabler on the trail of a paedophile, which leads to a travel agency specialising in exotic trips for sexual predators.
 
 2026-12-07 4:00am
+Teleshopping
+Shopping from home.
+
+2026-12-07 6:00am
+Ideal World Shopping
+Ideal World Shopping - For All Your Shopping Needs.
+
+2026-12-07 9:00am
+Cops
+A business owner flags down officers when an erratic man starts climbing on his car; unusual circumstances allow officers to cut a driver some slack for being honest; a man forgets to return a car after running errands.
+
+2026-12-07 9:20am
+Cops
+A man in possession of a stolen car explains his unique nickname to deputies; police go to the same house twice in under 30 minutes to sort out a messy marital spat; a mum with multiple priors is caught in a bind.
+
+2026-12-07 9:45am
+Cops
+A deputy tries to level with a man who has struggled with addiction for a decade; security guards at an aquarium warn officers about a man with a gun; a masked cyclist has no luck out-pedaling the officer on his tail.
+
+2026-12-07 10:15am
+NCIS
+Director Vance gives DiNozzo a special assignment to bring home an Admiral's daughter from Paris, but he must turn to his NCIS team for help after he enters a controversial crime scene.
+
+2026-12-07 11:10am
+NCIS
+The NCIS team investigates whether a fire on a US Navy ship that served as a secret detention site for indicted terrorists was accidental or an intentional diversion for an escape.
+
+2026-12-07 12:10pm
+NCIS
+Gibbs and McGee travel to Russia to safely escort home an NCIS computer engineer connected to classified intel, but their mission is compromised and they are forced to go off the grid while hunted by a Russian mercenary group.
+
+2026-12-07 1:10pm
+Law & Order
+The detectives attend the scene of what appears to be a tragic drunk driving accident, with multiple fatalities. However, closer inspection puts that theory to bed.
+
+2026-12-07 2:10pm
+Law & Order
+An intricate conspiracy is exposed when a key witness in a murder trial is killed and Rubirosa finds herself caught in the crossfire.
+
+2026-12-07 3:10pm
+Law & Order
+A man defends his store from an armed robbery that may have been a scare tactic for a shakedown.
+
+2026-12-07 4:05pm
+Law & Order
+A girl is shot and Cosgrove teams with Det. Jalen Shaw to track down her killer; Benson and Stabler assist and realise it's more than a typical homicide; McCoy and Price seek justice against an international crime ring; part 3 of 3.
+
+2026-12-07 5:00pm
+Law & Order
+A politician's daughter is found dead after an apparent mugging; once Cosgrove and Shaw start to unravel the details behind her trip, they realise this isn't a random act of violence; Price makes a risky move; Maroun works to salvage their case.
+
+2026-12-07 6:00pm
+Law & Order
+A deadly subway shooting has Cosgrove and Shaw racing to find the culprit before another attack is orchestrated; Price and Maroun struggle to put their ethical principles aside when the U.S. Attorney's office pushes for the death penalty in the case.
+
+2026-12-07 6:55pm
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-07 7:00pm
+NCIS
+The NCIS team suspects Gibbs' arch-nemesis is behind an explosion, but Gibbs elects to sit out the investigation in order to help a grief-stricken Fornell, whose life is on the verge of imploding following his wife's murder.
+
+2026-12-07 8:00pm
+NCIS
+A covert identity created for one of Gibbs' undercover cases 20 years ago resurfaces after a murder victim is found living under the alias.
+
+2026-12-07 9:00pm
+NCIS
+Evidence in an NCIS murder case reveals a rare painting on loan has been swapped for a fake, prompting DiNozzo, Sr. to share his knowledge and contacts of the black market art world with the team.
+
+2026-12-07 10:00pm
+Law & Order: Special Victims Unit
+When an eight-year-old beauty queen's body is found in a suitcase on a Manhattan bus, detectives hunt for a paedophile with a fetish for pageants.
+
+2026-12-07 11:00pm
+Law & Order: Special Victims Unit
+Detectives search for a suspect with an axe to grind when an engagement party ends in a gruesome quadruple homicide.
+
+2026-12-08 12:00am
+NCIS: Hawai'i
+The NCIS team investigates the death of a Navy sailor and goes head-to-head with a ruthless local criminal organisation; Lucy looks for a new apartment.
+
+2026-12-08 1:00am
+NCIS: Hawai'i
+The team investigates a mysterious submerged plane in the sea; however, it seems like this is not a usual accident as they later find six bags of drugs inside.
+
+2026-12-08 1:55am
+Law & Order: Special Victims Unit
+Detectives Benson and Stabler begin hunting for a serial paedophile after a five-year-old girl's decomposed body is found in the trash.
+
+2026-12-08 2:55am
+Law & Order: Special Victims Unit
+The team investigate the rape of a woman in a coma. The trail leads them to a doctor whose stem cell research is funded by a billionaire with Parkinson's disease. They discover the tycoon is working in tandem with the medic to find a cure, but the pair's unethical procedures eventually come under scrutiny in court.
+
+2026-12-08 3:50am
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-08 4:00am
 Teleshopping
 Shopping from home.
 
