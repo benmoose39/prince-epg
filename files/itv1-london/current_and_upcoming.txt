@@ -1,39 +1,3 @@
-2026-12-04 9:00pm
-I'm a Celebrity... Get Me Out of Here!
-Twelve celebrities are left to fend for themselves at a basic campsite, with only each other and the wildlife for company. In order to win food for themselves, the celebrities must compete in trials that test them both physically and mentally.
-
-2026-12-04 10:35pm
-ITV News at Ten and Weather
-Includes a national weather forecast and the latest news and weather in your region.
-
-2026-12-04 11:10pm
-ITV News London
-The latest news in London and the South East, plus local weather.
-
-2026-12-04 11:20pm
-	A Good Day to Die Hard
-New York City cop John McClane and his estranged son must put aside their differences and work together to get a Russian whistleblower to safety and thwart a disastrous crime in Chernobyl.
-
-2026-12-05 12:55am
-Teleshopping
-Shopping from home.
-
-2026-12-05 3:00am
-How to Clean Up for Cash
-Josie and the gang head to Glasgow to assist Caitlan in clearing out her grandmother Susan's lifetime of car boot finds.
-
-2026-12-05 3:25am
-How to Clean Up for Cash
-Josie and the team are in Essex helping David, who wants rid of his girlfriend Amanda's bargain buys. David has a vintage candy floss business and Amanda runs a retro ice cream parlour, so they're a match made in sugar heaven.
-
-2026-12-05 3:50am
-Unwind with ITV
-A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
-
-2026-12-05 5:05am
-Deal or No Deal
-Join Stephen Mulhern as Geri gets her chance to take on The Banker. But will she choose to take an offer from The Banker in exchange for what's in her box? Or will she bravely hold out until the end and be rewarded? It's the game show with only one question, Deal or No Deal?
-
 2026-12-05 6:00am
 James Martin's French Adventure
 James's travels around France take him to Charente, where he starts his journey in the heart of the Cognac region and pays a visit to the de La Rochefoucauld family.
@@ -585,4 +549,84 @@ This week, a Cockapoo Cross mum and her three pups arrive at Battersea Dogs and 
 2026-12-11 5:30am
 For the Love of Dogs with Alison Hammond
 In the final episode of the series, Alison meets a bunch of excitable Staffy cross pups who desperately need to learn some manners. She also helps a Husky Shepherd cross get over his separation anxiety, and meets a beautiful Tibetan Terrier who has a serious issue with his back leg.
+
+2026-12-11 6:00am
+Good Morning Britain
+News, current affairs and lively debate.
+
+2026-12-11 10:00am
+This Morning
+Featuring a generous morning dose of celebrity interviews, showbiz updates, lifestyle tips and everything else relevant to start the day in an upbeat manner.
+
+2026-12-11 12:30pm
+ITV Lunchtime News
+The latest headlines from around the world. Followed by a national weather forecast and all the news and weather in your region.
+
+2026-12-11 12:50pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-11 1:00pm
+
+Ed Chamberlin presents live racing from Cheltenham and Bangor. Today's feature meeting is at Cheltenham where the Cross-Country chase is the highlight. Analysis from Luke Harvey, Ruby Walsh and Tom Scudamore, reporting from Matt Chapman and Alice Plunkett and commentary from Richard Hoiles.
+
+2026-12-11 4:00pm
+Tipping Point
+Contestants play a large coin-drop machine, provided they answer questions correctly. Answer incorrectly and the players could be eliminated. The last contestant standing has an opportunity to win the machine's £10,000 jackpot.
+
+2026-12-11 5:00pm
+The Chase
+Bradley Walsh guides four people who have never met before - Jane from Wolverhampton, Mark from London, Steve from Stroud and Claire from Uxbridge - as they take on a Chaser in a battle of wits in the hope that they will go home with thousands of pounds.
+
+2026-12-11 6:00pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-11 6:30pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2026-12-11 7:30pm
+It'll Be Alright on the Night
+Tom Allen unveils cock-ups featuring our favourite TV stars - starring Fiona Bruce, Dermot O'Leary, Alex Jones, Richard Osman, Bradley Walsh, Will Best, Rochelle Humes, Joey Essex and many more.
+
+2026-12-11 8:00pm
+Emmerdale
+In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
+
+2026-12-11 8:30pm
+Coronation Street
+The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
+
+2026-12-11 9:00pm
+The 1% Club
+Lee Mack hosts a festive special with all the Christmas bells and whistles you would expect - every question is Christmas-themed and our 100 contestants are hoping to make the holiday season even more special by winning up to 100,000 pounds. This Christmas Special is not about what you learned at school or your ability to memorise facts - it's about real intelligence as everyone is on a level playing field.
+
+2026-12-11 10:00pm
+ITV News at Ten and Weather
+Includes a national weather forecast and the latest news and weather in your region.
+
+2026-12-11 10:30pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-11 10:45pm
+Accidental Tourist
+Stephen Mulhern is thrust out of his comfort zone to see if he can truly unearth the adventurer within. Ant and Dec send Stephen somewhere he has never been before, in an effort to help to test his resolve and push his boundaries.
+
+2026-12-11 11:45pm
+I'm a Celebrity... Get Me Out of Here!
+Twelve celebrities are left to fend for themselves at a basic campsite, with only each other and the wildlife for company. In order to win food for themselves, the celebrities must compete in trials that test them both physically and mentally.
+
+2026-12-12 12:45am
+Teleshopping
+Shopping from home.
+
+2026-12-12 3:00am
+	Barbie
+After being expelled from Barbieland for being a less than perfect-looking doll, Barbie sets off for the human world to find true happiness.
+
+2026-12-12 4:50am
+Unwind with ITV
+Your daily escape designed to calm the mind and encourage relaxation and reflection.
 

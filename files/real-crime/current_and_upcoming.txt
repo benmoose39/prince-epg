@@ -1,39 +1,3 @@
-2026-12-04 9:38pm
-Heartland Homicide
-A fire engulfs the home of the Klaus family in the middle the night while everyone is asleep, and the investigators suspect that it isn't an accident. The whole case changes when the son starts seeing the spirits of his dead family.
-
-2026-12-04 10:29pm
-Heartland Homicide
-When Abbie Speir's body is pulled from her burning house in a quaint farming community, investigators quickly discover that the fire is no accident, and that a killer could be lurking closer to home than anyone can imagine.
-
-2026-12-04 11:21pm
-The Manson Murders
-The Manson Family, led by Charles Manson, committed a set of crimes that terrified the world and brought the flower power movement to a halt. Charles Milles Manson was an American criminal and musician who led the Manson Family, a cult based in California.
-
-2026-12-05 12:14am
-Great Crimes and Trials
-Seemingly normal couple Karla Hornolka and Paul Bernardo murdered two teenage girls together, but would their dedication to one another last through the trial?
-
-2026-12-05 12:45am
-True Crime Scene
-Based on a true story, fugitive Sam Sheppard is found guilty of killing his wife despite his pleas of innocence.
-
-2026-12-05 1:45am
-True Crime Scene
-A body is hauled out of the English Channel, however it is still very much alive and raising a family.
-
-2026-12-05 2:46am
-True Crime Scene
-A highly regarded officer is suspected in the disappearance of several soldiers.
-
-2026-12-05 3:46am
-True Crime Scene
-A mother of two is charged after placing a 911 call stating her two sons have been stabbed by an intruder.
-
-2026-12-05 4:47am
-True Crime Scene
-Woman found dead and her husband who was drunk that evening confesses to her murder but none of the evidence points to him.
-
 2026-12-05 5:48am
 True Crime Scene
 Ted Binion at the Las Vegas casino tells his lawyer to remove his girlfriend's Sandy's name from his the will if she doesn't kill him tonight.
@@ -669,4 +633,96 @@ Two years after a 13-year-old girl was taken from her home, her skull is found.
 2026-12-11 5:51am
 Catch My Killer
 A missing girl, 16, is found dead.
+
+2026-12-11 6:43am
+Conviction: Murder at the Station
+Following a team of experts as they investigate whether evidence exists that could challenge the conviction of a man in prison for a murder he denies. Every year, over 500 people in the UK are convicted of murder. A guilty verdict can only be challenged if new evidence comes to light. Inside Justice is a specialist charity led by Louise Shorter, supported by a panel of criminal lawyers, ex-police officers and forensics experts who offer assistance to prisoners who are protesting their innocence.
+
+2026-12-11 7:47am
+Conviction: Murder at the Station
+Louise investigates a case, looking for evidence that could present grounds to bring an appeal, and ultimately overturn the conviction of a Southampton man in prison for the murder of his secret lover.
+
+2026-12-11 8:54am
+Conviction: Murder in Suburbia
+Series 1 Episode 1
+
+2026-12-11 10:02am
+Conviction: Murder in Suburbia
+Inside Justice investigate the conviction of Glyn Razzell, found guilty of his wife's murder. Glyn maintains his innocence, and now there's an alleged link with a double murderer.
+
+2026-12-11 11:08am
+Britain's Forgotten Serial Killer
+This is the chilling but little-known story of Trevor Hardy, the serial killer known as the `Beast of Manchester' who murdered three teenage girls between December 1974 and March 1976.
+
+2026-12-11 12:01pm
+Served: Harvey Weinstein
+The rise and fall of one of Hollywood's most powerful men, Harvey Weinstein.
+
+2026-12-11 1:06pm
+	You Belong to Me: Sex, Race and Murder in the South
+In 1952, a prominent black woman killed a white doctor in Florida after suffering years of sexual abuse at his hands. Despite abundant evidence that she was acting in self-defence, a jury found her guilty and sentenced her to death.
+
+2026-12-11 2:45pm
+Police: Suspect No. 1
+In Norfolk, an otherwise unassuming summer evening is shaken by an armed robbery. A vehicle is stolen and innocent people are shot.
+
+2026-12-11 3:36pm
+Police: Suspect No. 1
+Detective Inspector Burgess of Norwich CID has a problem as the number of home burglaries has rocketed. Looking at the evidence, officers suspect that one man is potentially responsible for a large part of the spike in residential crime.
+
+2026-12-11 4:27pm
+Police: Suspect No. 1
+After a raid on a cannabis factory, nine people are arrested and it is up to the team to get to the bottom of which role each suspect played.
+
+2026-12-11 5:19pm
+Police: Suspect No. 1
+The team in Norwich gather evidence about a single-punch attack that has left a man seriously injured, and there are no willing witnesses.
+
+2026-12-11 6:10pm
+Angel of Death
+As the number of deaths at a medical centre climbs, the night staff begins to suspect that someone is poisoning the patients.
+
+2026-12-11 8:00pm
+Murderous Minds: Harold Shipman
+Harold Shipman was an English general practitioner and serial killer. He is considered to be one of the most prolific serial killers in modern history, with an estimated 250 victims.
+
+2026-12-11 9:01pm
+Death by Gossip
+When the body of English teacher Susan Reinert is found in the trunk of her car, gossip leads investigators in countless directions.
+
+2026-12-11 9:59pm
+Death by Gossip
+Residents of an exclusive New York suburb are shocked when their neighbour, Patricia Mery, is found stabbed to death in her home; investigators must separate the wheat from the chaff when listening to rumours about Mery's death.
+
+2026-12-11 10:56pm
+Death by Gossip
+In Knoxville, Tenn., 19-year-old Colleen Slemmer is found stabbed to death, and police must determine whether gossip has played a role in her murder.
+
+2026-12-11 11:53pm
+Death by Gossip
+Professional rodeo rider, Randy Flynn, is gunned down and investigators confront whispered accusations about who pulled the trigger; rumours fly about a philandering pastor.
+
+2026-12-12 12:50am
+Served: Harvey Weinstein
+The rise and fall of one of Hollywood's most powerful men, Harvey Weinstein.
+
+2026-12-12 1:55am
+Police: Suspect No. 1
+In Norfolk, an otherwise unassuming summer evening is shaken by an armed robbery. A vehicle is stolen and innocent people are shot.
+
+2026-12-12 2:46am
+Police: Suspect No. 1
+Detective Inspector Burgess of Norwich CID has a problem as the number of home burglaries has rocketed. Looking at the evidence, officers suspect that one man is potentially responsible for a large part of the spike in residential crime.
+
+2026-12-12 3:38am
+Police: Suspect No. 1
+After a raid on a cannabis factory, nine people are arrested and it is up to the team to get to the bottom of which role each suspect played.
+
+2026-12-12 4:29am
+Police: Suspect No. 1
+The team in Norwich gather evidence about a single-punch attack that has left a man seriously injured, and there are no willing witnesses.
+
+2026-12-12 5:20am
+Angel of Death
+As the number of deaths at a medical centre climbs, the night staff begins to suspect that someone is poisoning the patients.
 
