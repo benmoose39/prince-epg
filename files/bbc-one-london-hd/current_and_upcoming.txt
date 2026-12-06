@@ -1,63 +1,3 @@
-2026-12-05 8:20pm
-Michael McIntyre's The Wheel
-Michael McIntyre hosts his hit game show packed with huge stars, big laughs and a giant spinning wheel. Can the contestants answer their way to a fortune?
-
-2026-12-05 9:20pm
-Honey
-Martha and Kurt struggle against their individualistic natures to work together to protect Kamilla. A focused Friedrich maintains his investigation of Martha, aware that she is withholding information. Schimmel's pressure compels Friedrich to turn his attention to finding Kamilla and solving the Hermann Metzl case.
-
-2026-12-05 10:10pm
-BBC Weekend News
-National and international news, followed by weather.
-
-2026-12-05 10:25pm
-Match of the Day
-Highlights and key analysis from all the day's games in the Premier League.
-
-2026-12-05 11:50pm
-	Office Christmas Party
-When the CEO tries to close her hard-partying brother's branch, he and his chief technical officer must inspire their co-workers and host an epic office Christmas party in an effort to impress a potential client and save their jobs.
-
-2026-12-06 1:30am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-06 1:35am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-06 2:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-06 2:30am
-AI Decoded
-Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
-
-2026-12-06 3:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-06 3:30am
-Global Eye
-Bringing forensic journalism from all corners of the world by BBC Eye, the World Service's critically acclaimed investigative unit, and featuring expert global correspondents getting to the heart of the biggest international stories.
-
-2026-12-06 4:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-06 4:30am
-Clive Myrie's African Adventure
-On Morocco's northern tip, Clive meets The Master Musicians of Joujouka and helps out on the farm, milking mountain goats to produce delicious jben cheese.
-
-2026-12-06 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-06 5:30am
-Talking Business
-Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
-
 2026-12-06 6:00am
 BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
@@ -973,4 +913,116 @@ Twenty-four hours a day, the latest national and international stories as they b
 2026-12-12 5:30am
 AI Decoded
 Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
+
+2026-12-12 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2026-12-12 10:00am
+Saturday Kitchen Live
+Matt Tebbutt is joined by chefs Julius Roberts, Andi Oliver and Ravneet Gill, and by special guests Greg James and Chris Smith. Drinks expert Olly Smith picks the wines to go with the studio dishes, and there are some great moments from the BBC food archive.
+
+2026-12-12 11:30am
+Nigel Slater's Simple Suppers
+Nigel Slater transforms Christmas leftovers into scrumptious meals which will make the prospect of festive entertaining a treat rather than a terror. After the pressure cooker of preparing the main Christmas meal is over, Nigel shows that nothing in the kitchen need be as stressful again. He creates simple dishes from leftovers and seasonal veg, ensuring that nothing goes to waste.
+
+2026-12-12 12:00pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2026-12-12 12:15pm
+The Football Interview
+The biggest names in sport and entertainment join host Kelly Somers for bold, in-depth conversations about the nation's favourite sport.
+
+2026-12-12 12:30pm
+WSL
+Coverage of Chelsea's clash with London City Lionesses in the Women's Super League.
+
+2026-12-12 2:45pm
+Blue Planet III
+The ocean faces unprecedented challenges, but solutions are within reach. Meet the scientists, conservationists and innovators using new technology to help marine life recover.
+
+2026-12-12 3:45pm
+Final Score
+Jason Mohammad and guests bring you all the goals, latest drama, analysis, reaction and interviews.
+
+2026-12-12 5:25pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2026-12-12 5:35pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-12 5:45pm
+The Famous Finish Line
+Roman Kemp hosts this quiz show with sidekick Sarah Greene. Five celebrities, Alex Beresford, Mike Bushell, Charlotte Hawkins, Sarah Keith-Lucas and Maryam Moshiri, race on moving podiums across a star-spangled themed studio to try to win £10,000 for their chosen charity.
+
+2026-12-12 6:30pm
+Strictly Come Dancing
+The race for the glitterball is on as Emma, Josh and Jojo welcome our stars to the semi-final and a night of double dancing. Each of the couples performs two brand-new routines to try to win their place in next weekend's grand final. The judges will score both performances before the vote opens and viewers have the chance to change everything. Who will you make a Strictly finalist?
+
+2026-12-12 8:25pm
+Michael McIntyre's The Wheel
+Michael McIntyre hosts his hit game show packed with huge stars, big laughs and a giant spinning wheel. Can the contestants answer their way to a fortune?
+
+2026-12-12 9:25pm
+Honey
+With Friedrich now in pursuit of Kamilla, Martha and Kurt must prevent the Stasi capturing her, navigate their competing superiors and prove themselves. Having marshalled the Stasi's considerable resources, will Friedrich capture her? Or will Martha live up to her promise and get the innocent scientist to safety?
+
+2026-12-12 10:10pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2026-12-12 10:30pm
+Match of the Day
+Highlights from four Premier League matches, including Chelsea's trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.
+
+2026-12-12 11:30pm
+	The Meg
+A massive creature attacks a deep-sea submersible, leaving it disabled and trapping the crew at the bottom of the Pacific Ocean. With time running out, rescue diver Jonas Taylor must save the crew and the ocean itself from an unimaginable threat: a 75-foot-long prehistoric shark known as the megalodon.
+
+2026-12-13 1:10am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-13 1:15am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2026-12-13 1:30am
+What Happened at Chernobyl
+Documentary on the Chernobyl nuclear disaster.
+
+2026-12-13 2:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-13 2:30am
+AI Decoded
+Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
+
+2026-12-13 3:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-13 3:30am
+Global Eye
+Bringing forensic journalism from all corners of the world.
+
+2026-12-13 4:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-13 4:30am
+China's Greatest Treasures
+In this episode, Alastair explores some of the most iconic forms of ancient Chinese music and dance, he also discovers how they are celebrated and kept alive today.
+
+2026-12-13 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-13 5:30am
+Talking Business
+Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
 
