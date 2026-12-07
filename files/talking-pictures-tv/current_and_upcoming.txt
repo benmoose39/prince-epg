@@ -1,43 +1,3 @@
-2026-12-06 6:00pm
-Enemy at the Door
-Peter Porteous meets with the French Resistance to pass on information to the Allies, but the rendez-vous has grave implications for both Porteous and Dr Martel.
-
-2026-12-06 7:05pm
-Look at Life
-A look into the business of Christmas and the individuals who spend most of the year contributing to the festivities.
-
-2026-12-06 7:15pm
-	The Day the Earth Stood Still
-A flying saucer piloted by alien Klaatu lands in Washington to warn Earth to change its warring ways or risk destruction. Along the way Klaatu finds time to learn more about Earth in the company of Helen Benson and her son.
-
-2026-12-06 9:05pm
-Fox
-Drama with Ray Winstone following Billy Fox, an outwardly retired Covent Garden market porter living in Clapham who is also involved in crime in London's East End.
-
-2026-12-06 10:10pm
-	Forever Amber
-In 17th-century England, Amber St. Clair aims to raise herself from country girl to nobility. She follows a travelling soldier to London and succeeds by becoming Charles II's mistress. She loses her true love in the process.
-
-2026-12-07 12:55am
-The Heritage Chart Show
-'TOTP' style programming for heritage artists based on the Heritage Chart which is voted on in over 80 countries. Featuring songs from popular artists, both live and on video, with the odd interview.
-
-2026-12-07 2:00am
-	The Stranger
-A Nazi war criminal who has built a new identity and life in Connecticut, is sought by a dogged investigator in this classic film noir from Orson Welles.
-
-2026-12-07 3:55am
-	A Gunman Has Escaped
-Three armed robbers kill a passer-by in a robbery and flee the city.
-
-2026-12-07 5:00am
-The Adventures of Robin Hood
-Marain attempts to warn Robin that Sir Dunstan of Travers has laid out a trap for him, but he fails to heed her warnings.
-
-2026-12-07 5:30am
-Supercar
-Stars David Graham, George Murcell & Graydon Gould. As a storm forces Supercar to land in a remote part of China, the team discover they are not alone.
-
 2026-12-07 6:00am
 The Vise
 Deception and fraud are Steve Mannix's bedfellows. His life is changed forever when murder is added to his list of crimes.
@@ -489,4 +449,88 @@ To Be Announced
 2026-12-13 2:00am
 To Be Announced
 2:00am
+
+2026-12-13 6:00am
+	Old Mother Riley Meets the Vampire
+An Irish scullery maid attempts to thwart a mad scientist's scheme to conquer the world with a monster robot.
+
+2026-12-13 7:25am
+Scotland Yard
+When a travel agency is burgled Supt. Hicks is brought in to solve the case.
+
+2026-12-13 8:00am
+Sherlock Holmes
+A London cabbie murders his victims by posing as a police officer.
+
+2026-12-13 8:35am
+To The Four Corners
+From Kilkeel in Northern Ireland to Lincoln Cathedral, travel across the four corners of the United Kingdom in 1956.
+
+2026-12-13 8:55am
+	The Steel Key
+A professor working on a steel formula is murdered. Those after the formula will stop at nothing.
+
+2026-12-13 10:20am
+	A Nice Little Bank That Should Be Robbed
+After using up funds from their first bank robbery, a pair of amateurs plan another.
+
+2026-12-13 12:05pm
+	The Silent Enemy
+Navy frogmen, lead by Lieutenant Crabb, must stop the Italians from attaching mines to British ships during World War II.
+
+2026-12-13 2:20pm
+Waterworld
+Take a look at some of the engineering marvels produced during the construction of Britain's 1800-mile canal network.
+
+2026-12-13 2:55pm
+That's My Boy
+Robert gives a talk to the Young Wives' Group in the village. Ida convinces Angie that a young woman fancies her husband.
+
+2026-12-13 3:30pm
+For the Love of Ada
+It is baby Anthony's christening day. All the family converge on St Nicholas Church in Pyrford to celebrate the event.
+
+2026-12-13 4:00pm
+The Man From U.N.C.L.E.
+Illya caught with a THRUSH code.
+
+2026-12-13 5:00pm
+The Footage Detectives
+Mike Read joins Talking Pictures TV founder Noel Cronin on his quest to track down old films, footage and programmes. They investigate footage from film cans found in lofts and garages and discuss locations, studios, and all things film.
+
+2026-12-13 6:00pm
+Enemy at the Door
+There is dissent amongst the German ranks and from the islanders, while Clare is haunted by her past.
+
+2026-12-13 7:05pm
+	The Young Mr. Pitt
+This biopic tells the story of the 24-year-old British Prime Minister who served during the Napoleonic era.
+
+2026-12-13 9:05pm
+Fox
+Following Billy Fox, an outwardly retired Covent Garden market porter living in Clapham with his family, who have gangland connections in London's East End.
+
+2026-12-13 10:10pm
+	The Boston Strangler
+Grimly powerful account of the man who murdered 13 women in the Boston, Massachusetts area in the early 1960s, and the huge police effort to track him down. Shot in a semi-documentary style, the serious, unsensationalised film chillingly depicts Albert DeSalvo, the quiet blue-collar worker who committed the grisly crimes.
+
+2026-12-14 12:30am
+The Heritage Chart Show
+'TOTP' style programming for heritage artists based on the Heritage Chart which is voted on in over 80 countries. Featuring songs from popular artists, both live and on video, with the odd interview.
+
+2026-12-14 1:30am
+	The Best of the Adventures
+Presented by Peter Noble. A compilation of the best bits from the Adventures series, including Adventures of a Taxi Driver, Private Eye and Plumber's Mate.
+
+2026-12-14 3:10am
+	Pickup Alley
+Working with Interpol, an FBI agent chases a drug smuggler from Europe to New York.
+
+2026-12-14 5:00am
+The Adventures of Robin Hood
+Robin manages to convince the official minter to create coins from his silver so that the villages can pay their taxes.
+
+2026-12-14 5:30am
+Supercar
+Mike and the crew stop a plan to steal the throne of an Asian nation.
 
