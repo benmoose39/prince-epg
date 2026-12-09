@@ -1,83 +1,3 @@
-2026-12-09 6:00am
-Breakfast
-The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
-
-2026-12-09 9:30am
-Morning Live
-Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
-
-2026-12-09 10:45am
-Farm 999
-A farm under threat from wildfire and a vicious crime uncovered - danger ignites.
-
-2026-12-09 11:15am
-Homes Under the Hammer
-A couple of end terraces in Preston and Mid-Glamorgan and a semi-detached in Newcastle are sold under the hammer. Martin and Martel meet the new owners who are ready to tackle the projects with the aim of making a profit on their investments.
-
-2026-12-09 12:15pm
-Bargain Hunt
-Eric Knowles remembers the historic day in 1972 when Llanelli defeated the mighty All Blacks at Stradey Park in one of rugby's famous upsets. He meets Roy Bergiers, the Scarlet who scored the game-winning try, and sees Roy's collection of match memorabilia that he's kept all these years. Meanwhile, the red and blue teams vie for victory at an antiques fair in Llandeilo. Expert Kate Bliss is joined by dad and daughter Rob and Charlotte, while Richard Madley captains couple Neil and Pru.
-
-2026-12-09 1:00pm
-BBC News at One
-The latest national and international news, followed by weather.
-
-2026-12-09 1:35pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-09 1:45pm
-BBC News at One
-The latest national and international news, followed by weather.
-
-2026-12-09 2:00pm
-Scam Interceptors
-The team take on the most patronising and manipulative scammer they have ever come across as he seeks to convince a woman in Essex to hand over information for him to get into her bank account.
-
-2026-12-09 2:30pm
-Celebrity Escape to the Country
-Television and radio presenter Angellica Bell, and husband, Michael Underwood, call upon the Escape expertise of Nicki Chapman to find them a family home in rural Devon.
-
-2026-12-09 3:00pm
-Escape to the Country
-It's sun, sea and sand in this episode as Alistair Appleton helps a couple to trade in city life for a coastal home in Cornwall. With golden beaches and a nearby golf club high on their wish list, will they land a hole in one or get stuck in a sandy bunker? Along the way, Alistair encounters a mischievous ice-cream-snatching seagull and visits a regenerative farm focused on nourishing land, body and mind.
-
-2026-12-09 3:45pm
-The Marvellous Miniature Workshop
-Sara Cox and a team of expert model makers bring cherished places from the past back to life in breathtaking miniature.
-
-2026-12-09 4:30pm
-The Finish Line
-Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed. Brian, Caroline, Monique, Ryan and Ayotunde race in podiums across the studio floor to try to win £5,000.
-
-2026-12-09 5:15pm
-Pointless
-A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
-
-2026-12-09 6:00pm
-BBC News at Six
-The latest national and international news, followed by weather.
-
-2026-12-09 6:30pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-09 7:00pm
-The One Show
-Alex Jones and Lauren Laverne bring you the stories that matter from across the country.
-
-2026-12-09 7:30pm
-EastEnders
-The weight of a difficult decision falls on Jack's shoulders. Gemma tries to make peace with her neighbours. One family prepares to bid farewell to Walford.
-
-2026-12-09 8:00pm
-Mary Berry's Christmas Countdown
-Dame Mary Berry is joined by celebrity guests Miranda Hart, Greg James and Alexandra Burke to count down her top 15 festive dishes - the ones you choose to make your Christmas magical.
-
-2026-12-09 9:00pm
-MasterChef: The Professionals
-The semi-finals continue, with just six exceptional chefs still in contention for the title. Their first challenge is set by Andrew Wong, who introduces them to the art of dim sum.
-
 2026-12-09 10:00pm
 BBC News at Ten
 The latest national and international news, with reports from BBC correspondents worldwide.
@@ -415,8 +335,8 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-12 2:30am
-The Climate Question
-More than seven billion people are expected to be living in cities by 2050. So what are mayors doing to protect urban areas from climate change? And how can cities cut their own carbon emissions?
+John Simpson: 60 Years at the BBC
+John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global stories of the era. In a frank, personal and revealing documentary, he reflects on the changing world he has witnessed: the revolution in Iran that seemed destined to fail, his brutal kidnapping in Beirut, the fall of the Berlin Wall, two wars in Iraq, the invasion of Afghanistan and a mind-altering trip up the Amazon.
 
 2026-12-12 3:00am
 BBC News
@@ -439,8 +359,8 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-12 5:30am
-AI Decoded
-Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
+The Interview
+Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.
 
 2026-12-12 6:00am
 Breakfast
@@ -527,8 +447,8 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-13 2:30am
-AI Decoded
-Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
+The Interview
+Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.
 
 2026-12-13 3:00am
 BBC News

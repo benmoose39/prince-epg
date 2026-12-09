@@ -1,75 +1,3 @@
-2026-12-09 5:00am
-Teleshopping
-Shopping from home.
-
-2026-12-09 9:00am
-Find It, Fix It, Flog It
-Henry Cole and Simon O'Brien are in Norfolk to meet upcycler and bike enthusiast Simon. The items they uncover include a filing cabinet, a trunk and a classic bicycle.
-
-2026-12-09 9:15am
-Countdown
-Colin Murray, Rachel Riley and Susie Dent host, with John Thomson in Dictionary Corner, as contestants race against the clock to pit their wits against vowels, consonants and numbers.
-
-2026-12-09 10:00am
-Christmas at Blenheim Palace
-Celebrate Christmas 2022 at Blenheim Palace in Oxfordshire, as they create a breathtaking, Hans Christian Andersen-inspired winter wonderland complete with a mile-long light trail.
-
-2026-12-09 11:00am
-Help! We Bought a Village
-In Normandy, Louise and Paul hit a brick wall at their farmhouse while Tracey and Budo become plaster masters. And will there be calm after the storm at Neil's Spanish village?
-
-2026-12-09 12:00pm
-A Place in the Sun
-Retired teachers Jane and Steven see what their £350k can buy in Orlando, Florida; from condo contenders to lakeside lush. But will any be top of the class and will they put in an offer?
-
-2026-12-09 1:00pm
-A Place in the Sun
-Ben Hillman jets off to Kefalonia in Greece to help Jenny and Richard find the perfect holiday home. For their budget of £250,000 they want a two-bedroom house with plenty of outside space to enjoy the beautiful weather.
-
-2026-12-09 2:00pm
-A Place in the Sun
-Sally's after a family holiday home in Manilva, Spain for £190k. Craig Rowe shows her a quirky townhouse and a place with a tantalising terrace, but did one impress her in La Duquesa?
-
-2026-12-09 3:00pm
-Kirstie and Phil's Love It or List It
-Kirstie and Phil help homeowners decide whether to love their house or sell it. In Poole, Sue and Roy are at an impasse over their chalet bungalow complete with a pool!
-
-2026-12-09 4:00pm
-A Place in the Sun
-Retail manager Jesper and tube driver David can't wait to retire and make the permanent move to the stunning countryside of Valencia. With a budget of £250,000, Jasmine Harman pulls out all the stops to find five exciting options.
-
-2026-12-09 4:30pm
-Come Dine with Me
-The first host, security guard Michelle, serves a 'pineapple paradise' and her first attempt at a vegan meal. Will there be more dystopian dishes than blissful bites?
-
-2026-12-09 5:00pm
-Come Dine with Me
-Mike oozes confidence as he treats his guests to Caribbean food in full Elvis get-up. But will there be suspicious minds when he serves up shop-bought ice cream?
-
-2026-12-09 5:30pm
-Come Dine with Me
-Hippy hairdresser Staar is hoping to chill her guests out with meditation, crystals and a menu of vegan dishes. Her skills as a confident meat-free cook are put to the test as she tries to win over her non-vegan guests.
-
-2026-12-09 6:00pm
-Come Dine with Me
-Super-organised Nesha is determined to impress her guests with some authentic Jamaican cuisine and a classy-but-sexy dress code. She's keen to up the energy levels and deliver on the high standards of cooking she's been bigging up all week.
-
-2026-12-09 6:30pm
-Come Dine with Me
-Events manager Rory tops off the week with an Asian-themed menu. Decked out in his finery, he pulls out all the stops, but will a dessert disaster scupper his chances?
-
-2026-12-09 7:00pm
-Prue and Sandi's South African Adventure
-...Adventure: The pair enjoy Pilanesberg's beauty on a wild safari adventure, where they experience a hot-air balloon ride and thrilling wildlife encounters under the African sky.
-
-2026-12-09 8:00pm
-Stacey Dooley's Australia: Off the Beaten Track
-In the heart of New South Wales, Stacey explores cowboy country. There's bushcraft, bull riders and some pretty mean whip-cracking.
-
-2026-12-09 9:00pm
-24 Hours in Police Custody
-The Fraudster: For years, police suspected his luxurious lifestyle was built on a lie. But couldn't prove it. Would a love of fast cars be his downfall in this gripping game of cat and mouse?
-
 2026-12-09 10:00pm
 Sydney Harbour Cops
 Series 1 Episode 1
@@ -183,8 +111,8 @@ Stand-up comedian Bill Bailey performs live at the Grand Theatre in Swansea and 
 An ancient Japanese clan teaches Snake Eyes the ways of the ninja warrior after he saves the life of their heir apparent. However, when secrets from Snake Eyes' past are revealed, his honour and allegiance get tested.
 
 2026-12-11 2:25am
-UNTOLD: Furries Unzipped
-Ellie Flynn delves into the secretive, often-controversial world of furries: an ever-growing subculture of people with animal alter-egos.
+Unreported World
+Investigating the countless untold stories of people which go unreported and are essentially ignored by the world media. The unreported issues include topics such as climate refugees in Central America and coup-defying protesters in Burma.
 
 2026-12-11 3:00am
 Gogglebox
@@ -311,8 +239,8 @@ The Snowman
 It's Christmas Eve and a little boy decides to make a snowman. During the night, the snowman comes to life and whisks the boy off to the North Pole for a meeting with a very important person.
 
 2026-12-12 9:45am
-Mog's Christmas
-Mog the cat feels a little ignored during the Thomas family's Christmas preparations. When she spots the huge Christmas tree, she freaks out and climbs to the roof, where she refuses to move no matter how hard the family tries.
+	Mog's Christmas
+Mog feels a little ignored during the Thomas family's Christmas preparations. When she spots the huge Christmas tree, she freaks out and climbs to the roof, where she refuses to move no matter how hard the family tries.
 
 2026-12-12 10:15am
 The Snowman and the Snowdog
