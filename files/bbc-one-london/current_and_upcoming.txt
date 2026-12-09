@@ -1,75 +1,3 @@
-2026-12-08 10:00pm
-BBC News at Ten
-The latest national and international news, with reports from BBC correspondents worldwide.
-
-2026-12-08 10:30pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-08 10:40pm
-Tall Tales and Murder
-Ma Baker has Paul, Bridget is stuck with Grinner, and Bunny and Matron are desperate to make the swap with Wesley. Who will survive?
-
-2026-12-08 11:30pm
-	Something in the Water
-Reunited for a destination wedding, five girlfriends decide to rent a boat to spend the day along the coast. However, when they get stranded in open water, they find themselves in a fight for their lives against circling sharks and Mother Nature.
-
-2026-12-09 12:50am
-Michael McIntyre's The Wheel
-Michael McIntyre hosts his hit game show packed with huge stars, big laughs and a giant spinning wheel. Can the contestants answer their way to a fortune?
-
-2026-12-09 1:45am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-09 1:50am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-09 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-09 2:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-09 2:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-09 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-09 3:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-09 3:45am
-Asia Specific
-'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
-
-2026-12-09 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-09 4:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-09 4:45am
-Asia Specific
-'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
-
-2026-12-09 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-09 5:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
 2026-12-09 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -935,6 +863,154 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-15 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-15 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2026-12-15 9:30am
+Morning Live
+Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
+
+2026-12-15 10:45am
+Animal Park
+Down in tiger territory, keepers have a big challenge on their hands. If they get it right, it could result in joy to the world. Will there be cubs for Christmas?
+
+2026-12-15 11:30am
+Homes Under the Hammer
+A trio of rundown flats in Glasgow, London and Bournemouth are given the wow factor by family-developing teams who know how to turn unloved properties into desirable homes.
+
+2026-12-15 12:15pm
+Bargain Hunt
+Charlie Ross lifts the lid on a festive tradition that always makes Christmas go with a bang. Christmas crackers have been topping tables for more than 170 years, but they had their origins in sweet shops.
+
+2026-12-15 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-15 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-15 1:45pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-15 2:00pm
+Hamza's Hidden Wild Isles
+Wildlife cameraman Hamza Yassin spends the summer months revealing hidden natural spectacles that occur throughout the British Isles.
+
+2026-12-15 3:00pm
+Escape to the Country
+Briony May Williams helps a Sheffield couple find their ideal Cornish home.
+
+2026-12-15 3:45pm
+The Marvellous Miniature Workshop
+Sara Cox and a team of expert model makers bring cherished places from the past back to life in breathtaking miniature.
+
+2026-12-15 4:30pm
+The Finish Line
+Joe Pasquale, Luxmy Gopal, Zoe Alcroft, Charlie Brooks and Rav Wilding race in moving podiums in a festive episode of the quiz to try to win £5,000 for their chosen charity.
+
+2026-12-15 5:15pm
+Pointless
+A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
+
+2026-12-15 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2026-12-15 6:30pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-15 7:00pm
+The One Show
+Alex Jones and Roman Kemp bring you the stories that matter from across the country.
+
+2026-12-15 7:30pm
+EastEnders
+Denise faces a different version of her future and sees all decisions have consequences.
+
+2026-12-15 8:00pm
+Inside the Factory
+In this festive special, Paddy McGuinness and Cherry Healey visit a bakery in Cumbria that produces a whopping 28 million mince pies each year.
+
+2026-12-15 9:00pm
+Strike
+Cormoran Strike, an injured war veteran turned private investigator, and secretary Robin Ellacott investigate complex cases. Based on the novels by Robert Galbraith.
+
+2026-12-15 10:10pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2026-12-15 10:40pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-15 10:50pm
+Outnumbered
+In a moment of adversity, Sue and Pete gather all their offspring, including one grandchild, to try to celebrate a traditional family Christmas. Their new house is smaller, the children are bigger, and an uninvited guest overstays their welcome.
+
+2026-12-15 11:35pm
+	Meg 2: The Trench
+Jonas Taylor leads a research team on an exploratory dive into the deepest depths of the ocean. Pitted against colossal, prehistoric sharks and relentless environmental plunderers, they must outrun, outsmart and outswim their merciless predators.
+
+2026-12-16 1:20am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-16 1:25am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2026-12-16 1:30am
+Tech Now
+Adrienne Murray is in Finland's remote forests to see how tech is helping reindeer herders in Lapland keep track of their animals, and Alasdair Keane hits the road with a new electric 4x4.
+
+2026-12-16 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-16 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-16 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-16 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-16 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-16 3:45am
+Asia Specific
+'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
+
+2026-12-16 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-16 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-16 4:45am
+Asia Specific
+'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
+
+2026-12-16 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-16 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
 

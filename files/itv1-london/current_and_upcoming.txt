@@ -1,39 +1,3 @@
-2026-12-08 10:00pm
-ITV News at Ten and Weather
-Includes a national weather forecast and the latest news and weather in your region.
-
-2026-12-08 10:30pm
-ITV News London
-The latest news in London and the South East, plus local weather.
-
-2026-12-08 10:45pm
-The Real Ruth Ellis
-A documentary looking at Ruth Ellis's turbulent life, her love affair with David Blakely, and the infamous crime that led to her being the last woman hanged in Britain.
-
-2026-12-08 11:40pm
-Sorry, I Didn't Know
-Jimmy Akingbola hosts a panel show which takes a tour of Black history across the globe.
-
-2026-12-09 12:05am
-Teleshopping
-Shopping from home.
-
-2026-12-09 3:00am
-Bradley and Barney Walsh: Breaking Dad
-The Australian adventure continues as the boys head to the outback, where they meet a group of local farmers and help them muster their cattle. The pair then make a pit stop at a local bar, where they end up taking part in a pub quiz. The next day it's competition time as father and son go head-to-head in a race on lawnmowers!
-
-2026-12-09 3:25am
-Bradley and Barney Walsh: Breaking Dad
-The boys have reached the final stop on their road trip, and they kick off the day by getting up-close with a giant crocodile. They then head to the beach, where they meet a First Nations family. The next day, Barney has something planned that will get his dad's blood pumping as they are launched into the air on a giant jungle swing! The pair end their epic adventure with a visit to a place that's been on their bucket list - the Great Barrier Reef.
-
-2026-12-09 3:50am
-Unwind with ITV
-Your daily escape designed to calm the mind and encourage relaxation and reflection.
-
-2026-12-09 5:05am
-Deal or No Deal
-Join Stephen Mulhern as Emma gets her opportunity to open the iconic red boxes. But in the game show with only one question, will Emma say 'Deal' or 'No Deal' when faced with The Banker's tempting offers or will she instead choose to take home what's inside her randomly selected box?
-
 2026-12-09 6:00am
 Good Morning Britain
 News, current affairs and lively debate.
@@ -577,4 +541,92 @@ A daily delivery of bespoke Mindfulness content designed to calm the mind and en
 2026-12-15 5:05am
 Fletchers' Country Workshop
 Liz Fletcher showcases her newfound passion for upcycling, crafting and interior design in this Christmas special - Liz developed her love of all things interior while renovating the family farmhouse and cottage.
+
+2026-12-15 6:00am
+Good Morning Britain
+Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
+
+2026-12-15 10:00am
+This Morning
+Featuring a generous morning dose of celebrity interviews, showbiz updates, lifestyle tips and everything else relevant to start the day in an upbeat manner.
+
+2026-12-15 12:30pm
+Loose Women
+A rotating panel comprised of women from the entertainment and journalism worlds discuss issues from a female perspective, from politics and current affairs to all the latest gossip.
+
+2026-12-15 1:30pm
+ITV Lunchtime News
+The latest headlines from around the world. Followed by a national weather forecast and all the news and weather in your region.
+
+2026-12-15 1:55pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-15 2:00pm
+Dickinson's Real Deal
+David and his dealers visit the seaside resort of Weston-super-Mare. The drinks are on Michael Hogben, and Alison Chapman is as good as gold. Mark Stevens says hello to a candlestick phone, and some saucy magazines raise more than few eyebrows.
+
+2026-12-15 3:00pm
+Deal or No Deal
+Join Stephen Mulhern to find out if Jemma can open the right boxes in the right order to be left with 100,000 pounds.
+
+2026-12-15 4:00pm
+Tipping Point
+Contestants play a large coin-drop machine, provided they answer questions correctly. Answer incorrectly and the players could be eliminated. The last contestant standing has an opportunity to win the machine's £10,000 jackpot.
+
+2026-12-15 5:00pm
+The Chase
+Bradley Walsh hosts as Beth from Kenilworth, Sarah from Peterborough, David from Angus and Joe from Oxford hope that they can beat a Chaser and leave with thousands of pounds.
+
+2026-12-15 6:00pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-15 6:30pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2026-12-15 7:30pm
+Tonight
+Featuring national and international news, headline-making investigations, exclusive interviews with celebrities and policymakers, as well as in-depth reporting on a variety of topics.
+
+2026-12-15 8:00pm
+Emmerdale
+In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
+
+2026-12-15 9:00pm
+Coronation Street
+The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
+
+2026-12-15 10:00pm
+ITV News at Ten and Weather
+Includes a national weather forecast and the latest news and weather in your region.
+
+2026-12-15 10:30pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-15 10:45pm
+The Last to Disappear
+Irish lobbyist Alex is told his sister has drowned at a luxury resort in Lapland. But he soon discovers that her death was no accident and may in fact be the latest in a string of murdered women. He makes it his mission to find her killer.
+
+2026-12-15 11:40pm
+The Last to Disappear
+Irish lobbyist Alex is told his sister has drowned at a luxury resort in Lapland. But he soon discovers that her death was no accident and may in fact be the latest in a string of murdered women. He makes it his mission to find her killer.
+
+2026-12-16 12:35am
+Teleshopping
+Shopping from home.
+
+2026-12-16 3:00am
+Romesh Ranganathan's Parents' Evening
+Celebrities are teamed up with their daughters, sons, mums or dads and it's down to the parents to determine what they think their kids know.
+
+2026-12-16 3:50am
+Unwind with ITV
+A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
+
+2026-12-16 5:05am
+Ainsley's Festive Flavours
+Get ready for a festive bonanza packed with Christmas crackers as Ainsley Harriott serves up a sensational selection of fantastic food for the whole family to enjoy and is joined by a VIP Christmas guest list guaranteed to spread festive cheer.
 
