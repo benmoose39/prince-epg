@@ -1,43 +1,3 @@
-2026-12-09 9:00pm
-Detectorists
-The Danebury Metal Detecting Club is in trouble, developers are sniffing around, and after losing out on a big finder's fee, the club is going to need a miracle to help save their beloved scout hall. So when Lance manages to secure a permission to search ten acres of prime, undetected land, it looks like things could be on the up. But when a mysterious relic is unearthed, Lance breaks protocol, threatening his friendship with Andy and the future of the DMDC.
-
-2026-12-09 10:15pm
-Mandy
-Nobody actually likes bread sauce, do they? It tastes like someone's eaten a piece of bread, chewed it up and spat it onto your plate. Merry Christmas.
-
-2026-12-09 10:30pm
-Newsnight
-Featuring extensive coverage of the day's top national and international news stories, along with explanations about the context and potential aftereffects.
-
-2026-12-09 11:00pm
-	Brooklyn
-An Irish immigrant in 1950s New York falls for a tough Italian plumber, but faces temptation from another man when she returns to her homeland for a visit.
-
-2026-12-10 12:45am
-Lucy Worsley's Keys to the Castle
-Uncovering how a twist of fate, the invention of the corridor and a stolen head helped Winston Churchill fulfil his destiny.
-
-2026-12-10 1:45am
-The Great House Revival
-Following six homeowners who have taken on the task of a lifetime: to reclaim and transform their derelict properties on the verge of ruin into comfortable modern homes, fit for the 21st century.
-
-2026-12-10 2:40am
-This Is BBC TWO
-Preview of upcoming programmes from BBC Two.
-
-2026-12-10 6:30am
-Bargain Hunt
-It's a two-horse race as the reds and blues hunt for bargains at an antiques fair at Brighton Racecourse.
-
-2026-12-10 7:15am
-The Marvellous Miniature Workshop
-Sara Cox and a team of expert model makers bring cherished places from the past back to life in breathtaking miniature.
-
-2026-12-10 8:00am
-MasterChef: The Professionals
-The second group of chefs steps out of the MasterChef kitchen and into the competitive world of pop-up dining.
-
 2026-12-10 9:00am
 BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
@@ -141,10 +101,6 @@ Victoria Coren Mitchell hosts the quiz where knowledge only gets you so far. Nei
 2026-12-11 9:00am
 BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-11 12:30pm
-Political Thinking with Nick Robinson
-Nick Robinson has a conversation with, not an interrogation of, the people who shape our political thinking about what shaped theirs.
 
 2026-12-11 1:00pm
 Impossible
@@ -606,7 +562,7 @@ It's the start of semi-finals week, and just eight exceptional professional chef
 Strike
 Cormoran Strike, an injured war veteran turned private investigator, and secretary Robin Ellacott investigate complex cases. Based on the novels by Robert Galbraith.
 
-2026-12-16 3:10am
+2026-12-16 3:05am
 Christmas Hits: The Videos that Sleighed
 From The Pogues to Paul McCartney, Wham! to Mariah Carey, this documentary reveals the magic and mayhem behind the making of the nation's favourite Christmas music videos.
 
@@ -615,6 +571,102 @@ My Life at Christmas with Anita Rani
 Anita Rani and John Major discuss Christmas, faith and his journey from two rooms in Brixton to No 10. With childhood memories, political insights and a carol from Windsor Castle.
 
 2026-12-16 5:05am
+This Is BBC TWO
+Preview of upcoming programmes from BBC Two.
+
+2026-12-16 6:15am
+Homes Under the Hammer
+Drinks are on Dion in Hull, as he discovers a makeshift bar in the garden. Martel is in Stockport, where there's potential for an extra building plot. Jacqui is in Maidstone, looking at a property that's set to be a home for the new buyer.
+
+2026-12-16 7:15am
+The Marvellous Miniature Workshop
+Model makers bring cherished places from the past back to life in breathtaking miniature.
+
+2026-12-16 8:00am
+MasterChef: The Professionals
+The semi-finals continue, with just six exceptional chefs still in contention for the title. Their first challenge is set by Andrew Wong, who introduces them to the art of dim sum.
+
+2026-12-16 9:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-16 11:15am
+Politics Live
+Engaging conversation about the political issues that matter to you.
+
+2026-12-16 1:00pm
+Impossible
+Thirty players compete across the series, scoring points by answering questions correctly. However, they must avoid the impossible answers, otherwise they will be eliminated from the show until the next day.
+
+2026-12-16 1:45pm
+Bridge of Lies
+A quiz show in which a team of four take on the `Bridge of Lies'. Each Bridge crossing has 32 potential steps, including 22 truths and 10 lies, and they must cross the Bridge by stepping on the truths and avoiding the lies.
+
+2026-12-16 2:30pm
+Great Coastal Railway Journeys
+Michael Portillo travels the breathtaking rural coastline of Carmarthenshire and Pembrokeshire in south Wales. From Carmarthen Bay, he tracks up the estuary and River Towy to the historic town of Carmarthen and Middleton Hall.
+
+2026-12-16 3:00pm
+Great Coastal Railway Journeys
+Michael Portillo reaches the most westerly station in Wales, Milford Haven, the biggest energy port in the United Kingdom. He then heads north, visiting Britain's smallest city and its cathedral.
+
+2026-12-16 3:30pm
+Snow Wolf Family and Me
+Gordon Buchanan reunites with his white wolf family as they try to raise their pups and prepare for winter. Gordon walks with wolves as they hunt lemmings, muskox and hares and encounter a rival pack.
+
+2026-12-16 4:30pm
+Antiques Roadshow
+Michael Aspel and the team head for Disraeli's former home, Hughenden Manor in Buckinghamshire. Among the items featured are rare pictures of AA Milne's son - the inspiration for Christopher Robin in the `Winnie the Pooh' books, a previously unknown portrait of Nelson's daughter, and a stash of jewels thought to be paste which turn out to be worth the price of a car.
+
+2026-12-16 5:15pm
+Flog It!
+Paul Martin is joined by experts James Lewis and Christina Trevanion are at the historic Imperial War Museum Duxford in Cambridgeshire. Together the team pick out a selection of antiques and collectibles to be sold at a auction. Among the highlights, Christina hears how an unusual art nouveau Liberty opera coat was miraculously saved from a bonfire, and James unearths a painting by a very famous British artist, or is it?
+
+2026-12-16 6:00pm
+Festive House of Games
+Jim Howick, Matt Morsia, Rebecca Lucy Taylor and Susan Wokoma take on a series of rounds selected by the host, quiz legend Richard Osman. A daily winner is declared following a quick-fire round, and the scores are tallied across the week.
+
+2026-12-16 6:30pm
+Strictly Come Dancing: It Takes Two
+Ellie Taylor is back with all the unmissable news and behind-the-scenes action from Strictly as another of the final couples joins her on the sofa. Also, a brand new Pro Panel are in the studio to break down all the choreography from the weekend.
+
+2026-12-16 7:00pm
+A Mary Berry Christmas
+Dame Mary Berry celebrates the magic of the season's traditions. Along with her special guests - legendary actor Alison Steadman, Commonwealth sprinter and star of Gladiators Harry Aikines-Aryeetey and much-loved broadcaster and presenter Zoe Ball. And central to it all are Mary's exceptional recipes, including pigs in blankets cassoulet, roast king mushrooms with chestnut stuffing, a magnificent cherry and lemon mille-feuille and a show-stopping grand finale of pear and ginger steamed pudding.
+
+2026-12-16 8:00pm
+Mortimer and Whitehouse: Gone Fishing
+To celebrate another year of fishing, Paul and Bob travel to south west France to fish the River Lot and soak up the local French culture. Will Ted manage to make the journey too?
+
+2026-12-16 9:00pm
+Blood Actually: A Murder, They Hope Mystery
+It's Christmas and Gemma has hired a cottage in a quaint village, whilst Terry has been learning to cook the perfect Xmas dinner. Terry spots that the village has a Santa competition, but things take a dark turn when competitors start being killed.
+
+2026-12-16 10:30pm
+Newsnight
+Featuring extensive coverage of the day's top national and international news stories, along with explanations about the context and potential aftereffects.
+
+2026-12-16 11:00pm
+	Psycho
+Classic chiller about the grisly goings-on in a remote motel run by a timid and decidedly odd young man and his domineering mother. The film totally changed Hollywood's perception of the horror genre and broke many of the movie industry's taboos.
+
+2026-12-17 12:45am
+Lucy Worsley's Keys to the Castle
+Lucy Worsley has the keys to Neuschwanstein Castle in Germany to reveal how a tragic king obsessed with fairytales is connected to a secret stash of stolen art.
+
+2026-12-17 1:45am
+The Great House Revival
+Following six homeowners who have taken on the task of a lifetime: to reclaim and transform their derelict properties on the verge of ruin into comfortable modern homes, fit for the 21st century.
+
+2026-12-17 2:40am
+Stacey & Joe's Crafty Christmas
+Stacey, Joe and the Solomon-Swash family return to make Christmas magical in this festive special, hoping to help more people than ever get crafty with ingenious low-cost makes.
+
+2026-12-17 3:40am
+The Great British Winter
+Ellie Harrison is in the iconic landscape of the Lake District, uncovering the perils of our changeable weather, finding out about an extremely rare Arctic winter resident, and enjoying a lakeside spectacle put on by a family of otters.
+
+2026-12-17 4:40am
 This Is BBC TWO
 Preview of upcoming programmes from BBC Two.
 

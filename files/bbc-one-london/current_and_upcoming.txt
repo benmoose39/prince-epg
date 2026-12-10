@@ -1,75 +1,3 @@
-2026-12-09 10:00pm
-BBC News at Ten
-The latest national and international news, with reports from BBC correspondents worldwide.
-
-2026-12-09 10:30pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-09 10:40pm
-UEFA Champions League Football
-Highlights from the sixth round of matches in the UEFA Champions League group stage.
-
-2026-12-10 12:00am
-	Booksmart
-Two high school overachievers decide to cram four years of not-to-be missed fun into one night which turns into a chaotic adventure that no amount of book smarts could prepare them for.
-
-2026-12-10 1:35am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-10 1:40am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-10 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-10 2:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-10 2:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-10 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-10 3:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-10 3:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-10 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-10 4:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-10 4:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-10 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-10 5:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-10 6:00am
-Breakfast
-The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
-
 2026-12-10 9:30am
 Morning Live
 Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
@@ -931,6 +859,154 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-16 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-16 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2026-12-16 9:30am
+Morning Live
+Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
+
+2026-12-16 10:45am
+Animal Park
+Wolves Meg and Terry could be the most enthralling Christmas soap opera storyline ever! Will there be the pitter-patter of tiny wolf paws for Christmas?
+
+2026-12-16 11:30am
+Homes Under the Hammer
+The new owner of a terrace in Crewe isn't put off by the numerous safety bolts on the front door. The seasoned developer turns it into a smart HMO (house in multiple occupation), while a father-and-daughter team modernise a semi in Doncaster. A former estate agent takes two years to extend and transform a Gravesend house into a smart, boutique-style HMO.
+
+2026-12-16 12:15pm
+Bargain Hunt
+Christina Trevanion is in Peterborough, where experts Catherine Southon and Kate Bliss assist the Yuletide teams before heading to Lichfield in Staffordshire for a very merry auction. Christina learns how Charles Dickens and `A Christmas Carol' helped to save the festive season.
+
+2026-12-16 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-16 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-16 1:45pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-16 2:00pm
+Hamza's Hidden Wild Isles
+Wildlife cameraman Hamza Yassin spends the autumn revealing hidden natural spectacles that occur throughout the British Isles.
+
+2026-12-16 3:00pm
+Escape to the Country
+Alistair Appleton helps mother and daughter, Diana and Millie, seek out space to bloom in the Somerset countryside and also meets a couple who have planted their very own vineyard.
+
+2026-12-16 3:45pm
+The Marvellous Miniature Workshop
+Sara Cox and a team of expert model makers bring cherished places from the past back to life in breathtaking miniature.
+
+2026-12-16 4:30pm
+The Finish Line
+Tim Vine, Cheryl Baker, Kéllé Bryan, Will Best and Tia Kofi race in moving podiums in a festive episode of the quiz to try to win £5,000 for their chosen charity.
+
+2026-12-16 5:15pm
+Pointless
+A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
+
+2026-12-16 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2026-12-16 6:30pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-16 7:00pm
+The One Show
+Alex Jones and Clara Amfo bring you the stories that matter from across the country.
+
+2026-12-16 7:30pm
+EastEnders
+A scheme is hatched between two unlikely allies. Lauren tries to cover her tracks. A Walford resident makes a life-changing decision.
+
+2026-12-16 8:00pm
+The Great British Sewing Bee
+In this year's Christmas Sewing Bee, 80s icon Carol Decker, actress Tameka Empson, comedian Nabil Abdulrashid and Megan McKenna put their sewing skills to the test.
+
+2026-12-16 9:00pm
+MasterChef: The Professionals
+The chefs face the biggest challenge of their careers as they cook for some of the most revered names in British gastronomy. And the stakes couldn't be higher.
+
+2026-12-16 10:00pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2026-12-16 10:30pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-16 10:40pm
+	The Duchess
+Following the tumultuous life of the 18th-century Duchess of Devonshire, a bright, popular aristocrat who is trapped in a failed marriage and has to face personal conflicts - including living with her husband's mistress and falling passionately in love with a young politician. Based on Amanda Foreman's bestselling novel `Georgiana, Duchess of Devonshire'.
+
+2026-12-17 12:20am
+The Famous Finish Line
+Roman Kemp hosts this quiz show with sidekick Sarah Greene. Five celebrities, Alex Beresford, Mike Bushell, Charlotte Hawkins, Sarah Keith-Lucas and Maryam Moshiri, race on moving podiums across a star-spangled themed studio to try to win £10,000 for their chosen charity.
+
+2026-12-17 1:05am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-17 1:10am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2026-12-17 1:30am
+The Interview
+Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.
+
+2026-12-17 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-17 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-17 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-17 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-17 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-17 3:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-17 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-17 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-17 4:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-17 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-17 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
 
