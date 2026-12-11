@@ -1,83 +1,3 @@
-2026-12-10 9:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-10 12:15pm
-Politics Live
-Engaging conversation about the political issues that matter to you.
-
-2026-12-10 1:00pm
-Impossible
-Thirty players compete across the series, scoring points by answering questions correctly. However, they must avoid the impossible answers, otherwise they will be eliminated from the show until the next day.
-
-2026-12-10 1:45pm
-Bridge of Lies
-A quiz show in which a team of four take on the `Bridge of Lies'. Each Bridge crossing has 32 potential steps, including 22 truths and 10 lies, and they must cross the Bridge by stepping on the truths and avoiding the lies.
-
-2026-12-10 2:30pm
-Great Coastal Railway Journeys
-A ride to remember caps this leg of Michael Portillo's railway adventure up the west coast of Scotland. Aboard the Jacobite Express, he crosses the awe-inspiring Glenfinnan Viaduct.
-
-2026-12-10 3:00pm
-The Hairy Bikers' Pubs That Built Britain
-Si and Dave take a trip back in time in Cornwall where they discover pubs that were at the centre of an illegal industry in the late 1700's - smuggling! Starting in the tiny fishing village of Polperro they discover a smugglers tunnel and a landlord with criminal connections. Heading inland to Bodmin Moor the Hairy Bikers visit the famous Jamaica Inn where they discover how to make the tipple of the time - rum shrub.
-
-2026-12-10 3:30pm
-The Great British Winter
-Ellie Harrison is in the UK's largest estuarine habitat in Morecambe Bay, Cumbria, as she reveals the lure that the mud and reed beds have here for fishermen and migratory birds during Britain's harsh winters. She also happens across a very unusual and exclusive gentlemen's club of grey seals on Walney Island.
-
-2026-12-10 4:30pm
-Antiques Roadshow
-Michael Aspel and the team set up for business in the grounds of Kedleston Hall in Derbyshire. Amongst the items under scrutiny are a rare mill clock which measured both time and the mill workers' efficiency, a bizarre collection of toasters, and a pair of dusty vases valued at £6,000.
-
-2026-12-10 5:10pm
-Flog It!
-Antiques experts Christina Trevanion and Michael Baggott find great maritime memorabilia, including a ships bell and a diver's knife and Paul Martin meets a Grimsby trawler man on the very vessel he took to sea.
-
-2026-12-10 6:00pm
-Richard Osman's Festive House of Games
-Mathew Baynton, Mel Giedroyc, Harriet Kemsley and Charles Venn test their general knowledge skills for a special festive show in Richard Osman's Festive House of Games.
-
-2026-12-10 6:30pm
-Strictly Come Dancing: It Takes Two
-Ellie Taylor returns with more behind-the-scenes action from the world of Strictly as this week's pro panel drop by to break down all the weekend's performances. There's another visit to the training rooms to see how the couples are coping with their second dances, and costume designer Vicky Gill is back with an exclusive look at some of the weekend's outfits.
-
-2026-12-10 7:00pm
-Nigella: At My Table
-Nigella decamps to the countryside for a cosy Christmas. She throws a party, serving platters of devilled eggs and a sparkling cocktail, and creates a feast of roast duck with orange, soy and ginger alongside garlic and parmesan mashed potato gratin and sour-sweet soused red cabbage with cranberries.
-
-2026-12-10 8:00pm
-Mortimer and Whitehouse: Gone Fishing
-Paul Whitehouse takes Bob Mortimer on the ultimate fishing adventure to the magical country of Norway, where the locals say that cod is God and fishing takes precedence over almost everything else. This is Paul's type of Christmas break, and it will be the first time they have fished together beyond the UK and Ireland.
-
-2026-12-10 9:00pm
-Inside the Factory
-Paddy McGuinness and Cherry Healey are in the festive spirit as they join factory workers in Market Drayton producing gingerbread Santa and reindeer biscuits for Christmas.
-
-2026-12-10 10:00pm
-QI
-Sandi Toksvig presents an Xtra-curricular episode of QI and is joined by Maisie Adam, Tom Allen, Lewis MacLeod and Alan Davies.
-
-2026-12-10 10:30pm
-Newsnight
-Featuring extensive coverage of the day's top national and international news stories, along with explanations about the context and potential aftereffects.
-
-2026-12-10 11:00pm
-	Licorice Pizza
-Alana Kane and Gary Valentine grow up, run around and fall in love in California's San Fernando Valley in the 1970s.
-
-2026-12-11 1:05am
-Why...?
-From shark attacks to collapsing buildings - why do these events happen?
-
-2026-12-11 2:05am
-A Course Called Ireland
-With brothers Joel and Johnny along for the ride, Bill reflects on losing their father young, and how caddying and golf helped bind nine siblings together.
-
-2026-12-11 2:35am
-Eye Investigations
-High-impact investigations and in-depth reporting from the BBC World Service team across the globe.
-
 2026-12-11 3:35am
 This Is BBC TWO
 Preview of upcoming programmes from BBC Two.
@@ -667,6 +587,110 @@ The Great British Winter
 Ellie Harrison is in the iconic landscape of the Lake District, uncovering the perils of our changeable weather, finding out about an extremely rare Arctic winter resident, and enjoying a lakeside spectacle put on by a family of otters.
 
 2026-12-17 4:40am
+This Is BBC TWO
+Preview of upcoming programmes from BBC Two.
+
+2026-12-17 6:30am
+Escape to the Country
+Ginny Buckley helps motorcycle-loving Morag and Mark find a West Sussex home, with charming cottages, bee-friendly gardens and a coastal mystery house among the properties selected.
+
+2026-12-17 7:15am
+The Marvellous Miniature Workshop
+Sara Cox and a team of expert model makers bring cherished places from the past back to life in breathtaking miniature.
+
+2026-12-17 8:00am
+Gardeners' World
+Monty reflects on some of his most memorable moments on Gardeners' World. He looks back at the transformation of Longmeadow, the garden he's shared with the nation for the last 16 years.
+
+2026-12-17 9:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-17 12:15pm
+Politics Live
+Engaging conversation about the political issues that matter to you.
+
+2026-12-17 1:00pm
+Impossible
+Thirty players compete across the series, scoring points by answering questions correctly. However, they must avoid the impossible answers, otherwise they will be eliminated from the show until the next day.
+
+2026-12-17 1:45pm
+Bridge of Lies
+A quiz show in which a team of four take on the `Bridge of Lies'. Each Bridge crossing has 32 potential steps, including 22 truths and 10 lies, and they must cross the Bridge by stepping on the truths and avoiding the lies.
+
+2026-12-17 2:30pm
+Beechgrove
+Brian and Carole decided to grow and compare a range of heritage vegetables alongside their nearest contemporary cousins. While contemporary varieties are usually more disease resistant and uniform, heritage varieties often have more character.
+
+2026-12-17 2:50pm
+	G.I. Blues
+A musically-gifted GI stationed in Germany forms a group with two other soldiers while romancing a cabaret performer.
+
+2026-12-17 4:30pm
+Antiques Roadshow
+Michael Aspel and the team are at Hughenden Manor in Buckinghamshire. Among the items featured are a set of rare Victorian fairground figures, a 17th-century water flagon and a painting of an Irish landscape. On Remembrance Sunday, they uncover the previously secret story of the vital role played by Bomber Command at the manor in World War II.
+
+2026-12-17 5:15pm
+Flog It!
+At the stunning gardens at Tatton Park in Cheshire and from Liverpool's historic docks, Paul Martin is joined by Mark Stacey, Anita Manning and David Fletcher. Anita is captivated by some Belle Epoque hatpins, and David is delighted when he gets to value a Bassett-Lowke train set, a childhood favourite. Meanwhile, Paul takes a closer look at the lost treasures of Liverpool.
+
+2026-12-17 6:00pm
+Festive House of Games
+Jim Howick, Matt Morsia, Rebecca Lucy Taylor and Susan Wokoma take on a series of rounds selected by the host, quiz legend Richard Osman. A daily winner is declared following a quick-fire round, and the scores are tallied across the week.
+
+2026-12-17 6:30pm
+Strictly Come Dancing: It Takes Two
+Ellie Taylor dishes up more exciting gossip as the remaining finalists drop by to discuss the weekend. Vicky Gill is in the studio to reveal some of the weekend's costumes, and Emma Willis, Josh Widdicombe and Johannes Radebe are on the sofa for a chat.
+
+2026-12-17 7:00pm
+Nigel Slater's 12 Tastes of Christmas
+Nigel Slater shares the flavours that for him make Christmas a truly delicious season. As we tick off the days and open our advent calendars, Nigel shows us how to cook for both entertaining and self-indulgence.
+
+2026-12-17 7:30pm
+Naturewatch
+Chris Packham is joined by Kyle Thomas and Megan McCubbin for a lively, curiosity-fuelled exploration of Britain's wildlife, tackling the fascinating, the unexpected and the downright bizarre.
+
+2026-12-17 8:00pm
+Mortimer and Whitehouse: Gone Fishing
+Bob, Paul and Ted head to Devon and Cornwall for the festivities this year. They meet local legend Dawn French, have a bankside consultation with Dr Anand Patel and cook a meal with Paul Ainsworth.
+
+2026-12-17 9:00pm
+Hidden Treasures of the National Trust
+The countdown to Christmas is on as the teams at three unique National Trust houses each race against the clock to deck their halls in time for their dazzling festive openings.
+
+2026-12-17 10:00pm
+The Kumars at No. 42
+A suitably seasonal edition with guests Phil Collins, Anne Robinson and Roy Wood's Army performing I Wish It Could Be Christmas Every Day.
+
+2026-12-17 10:30pm
+Newsnight
+Featuring extensive coverage of the day's top national and international news stories, along with explanations about the context and potential aftereffects.
+
+2026-12-17 11:00pm
+Peelers: The PSNI for Real
+Kathryn investigates after two dead dogs are found in a flat. Sarah and Lee are called to a distressed victim assaulted at her home.
+
+2026-12-17 11:30pm
+Ken Dodd: A Legacy of Happiness
+A star-studded documentary revealing the private man behind one of Britain's greatest comic geniuses, using home movies and extracts from notebooks that he wanted burnt after his death.
+
+2026-12-18 1:15am
+MasterChef: The Professionals
+With just five chefs left in the competition, two formidable challenges will test whether they have what it takes to go all the way, beginning with a foray into the elite world of fine dining.
+
+2026-12-18 2:15am
+Inside the Factory
+In this festive special, Paddy McGuinness and Cherry Healey visit a bakery in Cumbria that produces a whopping 28 million mince pies each year.
+
+2026-12-18 3:15am
+Stacey & Joe
+A tense camping trip, a lost wedding ring and goat yoga, all whilst a possible move from Pickle Cottage takes a big step forward.
+
+2026-12-18 4:15am
+The Great British Sewing Bee
+In this year's Christmas Sewing Bee, 80s icon Carol Decker, actress Tameka Empson, comedian Nabil Abdulrashid and Megan McKenna put their sewing skills to the test.
+
+2026-12-18 5:15am
 This Is BBC TWO
 Preview of upcoming programmes from BBC Two.
 
