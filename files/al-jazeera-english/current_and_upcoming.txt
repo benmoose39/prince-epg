@@ -1,91 +1,3 @@
-2026-12-11 8:00pm
-Al Jazeera World
-A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.
-
-2026-12-11 9:00pm
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-11 10:00pm
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-11 10:30pm
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-11 11:00pm
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-11 11:30pm
-Inside Story
-Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
-
-2026-12-12 12:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-12 1:00am
-Malcolm X: Justice by Any Means
-1:00am
-
-2026-12-12 2:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-12 3:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-12 3:30am
-101 East
-A current affairs programme that focuses on the big issues that impact Asia, its distinct cultures, and varying politics.
-
-2026-12-12 4:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-12 4:30am
-Witness
-After al-Assad's fall, a lawyer uncovers files from a notorious prison that reveals the fate of Syria's disappeared.
-
-2026-12-12 5:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-12 5:30am
-Inside Story
-Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
-
-2026-12-12 6:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-12 6:30am
-The Full Report
-Villages vanish as an ice-rock avalanche sends floods tearing through Nepal's border with China. Al Jazeera visits a community fighting to recover.
-
-2026-12-12 7:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-12 8:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-12 8:30am
-Counting the Cost
-Presenting a weekly report on worldwide developments in business, finance, and economics, all while analysing their potential impact on the public.
-
-2026-12-12 9:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-12 9:30am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
 2026-12-12 10:00am
 Newshour
 A closer look at international news, events, current affairs, and exclusive stories from around the world.
@@ -945,4 +857,152 @@ The host provides deeper insights into the latest news updates, top stories and 
 2026-12-18 5:30am
 Inside Story
 Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2026-12-18 6:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 6:30am
+Witness
+A wide array of compelling stories that aim to inspire and provide insight into some of the world's major events.
+
+2026-12-18 7:00am
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2026-12-18 8:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 8:30am
+Al Jazeera Explains
+The host provides a deeper explanation and valuable context for the complex global stories, breaking news and major events that shape our world.
+
+2026-12-18 9:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 9:30am
+101 East
+A current affairs programme that focuses on the big issues that impact Asia, its distinct cultures, and varying politics.
+
+2026-12-18 10:00am
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2026-12-18 11:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 11:30am
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2026-12-18 12:00pm
+	A Very British Way of Torture
+The full, shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s, including murder, rape and forced castrations.
+
+2026-12-18 1:00pm
+NEWSHOUR: The World Now
+A fast-paced, live global news show capturing the latest developments as they unfold.
+
+2026-12-18 2:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 2:30pm
+People and Power
+Women exploited and parents defrauded. We investigate Georgia's surrogacy Wild West.
+
+2026-12-18 3:00pm
+NEWSHOUR: The Wider Story
+A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.
+
+2026-12-18 4:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 4:30pm
+Making Peace
+Veteran mediator William Ury reflects on decades between enemies and the fragile art of diplomacy holding the world together.
+
+2026-12-18 5:00pm
+NEWS 30min: s in Focus
+A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.
+
+2026-12-18 5:30pm
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2026-12-18 6:00pm
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2026-12-18 7:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 7:30pm
+Counting the Cost
+Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.
+
+2026-12-18 8:00pm
+Al Jazeera World
+A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.
+
+2026-12-18 9:00pm
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2026-12-18 10:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 10:30pm
+UpFront
+Marc Lamont Hill asks historian Alan McPherson how Trump's Venezuela regime change policy fits into a broader history of U.S. meddling in Latin America.
+
+2026-12-18 11:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2026-12-18 11:30pm
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2026-12-19 12:00am
+Newshour
+Latest news and in-depth analysis from around the world.
+
+2026-12-19 1:00am
+	A Very British Way of Torture
+The full, shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s, including murder, rape and forced castrations.
+
+2026-12-19 2:00am
+Newshour
+Latest news and in-depth analysis from around the world.
+
+2026-12-19 3:00am
+News
+Up-to-date news and analysis from around the world.
+
+2026-12-19 3:30am
+101 East
+A current affairs programme that focuses on the big issues that impact Asia, its distinct cultures, and varying politics.
+
+2026-12-19 4:00am
+News
+Up-to-date news and analysis from around the world.
+
+2026-12-19 4:30am
+Witness
+A wide array of compelling stories that aim to inspire and provide insight into some of the world's major events.
+
+2026-12-19 5:00am
+News
+Up-to-date news and analysis from around the world.
+
+2026-12-19 5:30am
+Inside Story
+Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.
 
