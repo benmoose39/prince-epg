@@ -1,46 +1,6 @@
-2026-12-13 4:05pm
-	Columbo: Make Me a Perfect Murder
-When top network programmer Mark McAndrews gets promoted to a New York position, his chief assistant, ambitious Kay Freestone, expects to get his job - especially since they're lovers. However, Mark doesn't think she's ready to handle it.
-
-2026-12-13 6:05pm
-Columbo
-Crumpled detective Lieutenant Columbo finds himself in the unlikeliest of places - the Los Angeles rave scene - when he investigates the supposed suicide of a tabloid reporter and the disappearance of a notorious mobster's son.
-
-2026-12-13 8:00pm
-Columbo
-The family and friends of brilliant naval architect Commodore Otis Swanson have gathered for the company's annual party.
-
-2026-12-13 10:00pm
-Law & Order: Special Victims Unit
-A homeless schizophrenic man kidnaps a boy he thinks is his son and murders a man in the process.
-
-2026-12-13 11:00pm
-Law & Order: Special Victims Unit
-When a man is arrested after attacking his pregnant wife, he wants to have her charged with neglect - for drinking during her pregnancy. On investigating, Benson finds out that this is not the first time that a child has been exposed to the devastating repercussions of the woman's uncontrolled alcoholism.
-
-2026-12-14 12:00am
-NCIS: Hawai'i
-When a Navy deserter accidentally comes out of hiding, his family becomes a target that drives the NCIS team and Charlie 1 to investigate who is after them; Lucy surprises the team by returning to Hawai'i early.
-
-2026-12-14 1:00am
-NCIS: Hawai'i
-When Navy residents discover their vehicles were burglarised, the team connects it to a series of peculiar crimes and tracks down an unlikely bandit; Whistler struggles with an uncooperative confidential informant; Alex weighs his college options.
-
-2026-12-14 1:55am
-Law & Order: Special Victims Unit
-When an eight-year-old beauty queen's body is found in a suitcase on a Manhattan bus, detectives hunt for a paedophile with a fetish for pageants.
-
-2026-12-14 2:55am
-Law & Order: Special Victims Unit
-Detectives search for a suspect with an axe to grind when an engagement party ends in a gruesome quadruple homicide.
-
-2026-12-14 3:50am
-Entertainment News On 5
-A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
-
-2026-12-14 4:00am
-Teleshopping
-Shopping from home.
+2026-12-14 6:00am
+Ideal World Shopping
+Ideal World Shopping - For All Your Shopping Needs.
 
 2026-12-14 9:00am
 Cops
@@ -129,6 +89,10 @@ A rape suspect handles his own defence and proves to be a formidable trial foe f
 2026-12-15 3:50am
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-15 4:00am
+Teleshopping
+Shopping from home.
 
 2026-12-15 6:00am
 Ideal World Shopping
@@ -587,6 +551,82 @@ Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
 2026-12-20 4:00am
+Teleshopping
+Shopping from home.
+
+2026-12-20 6:00am
+Ideal World Shopping
+Ideal World Shopping - For All Your Shopping Needs.
+
+2026-12-20 9:00am
+Law & Order
+The detectives investigate the case of a missing child abducted during a car-jacking.
+
+2026-12-20 9:50am
+Blue Bloods
+Danny and Baez investigate the murder of a single mother whose ex-husband has a history of violence. Mayor Dutton eliminates solitary confinement in prisons.
+
+2026-12-20 10:45am
+Blue Bloods
+A basketball player is found dead of an apparent drug overdose. Danny looks into ties to a local drug gang and Erin revisits the case of a man she may have wrongfully convicted.
+
+2026-12-20 11:45am
+Blue Bloods
+A case turns personal when Danny works to protect a nurse from her violent ex-boyfriend. An acquaintance of Frank's comes forth with a theory regarding the death of an inmate.
+
+2026-12-20 12:35pm
+Blue Bloods
+Eddie's judgement is clouded by her past when she arrests a loathed college acquaintance. Frank is hesitant to mar the spotless record of a member of the force who tested positive for marijuana.
+
+2026-12-20 1:35pm
+Columbo
+A lawyer comes up with a clever plan to murder her husband.
+
+2026-12-20 3:35pm
+Columbo
+Hassan Salah, first secretary of the Surian legation in Los Angeles, wants to see his country hold on to traditional ways. The young King of Suria, however, seems quite open to Western influences and ideas. The ruthless Hassan sees a way to get rid of a dangerous opponent, legation chief of security Youseff Alafa, and blame it on the protesting Surian students who support the King.
+
+2026-12-20 5:05pm
+Columbo
+At tremendous expense to the city, Columbo excavates the area surrounding the newly poured foundation of a building to search for a corpse.
+
+2026-12-20 6:45pm
+Columbo
+An unstable witness, along with the absence of a body and murder weapon, complicate a case against an American war hero.
+
+2026-12-20 8:20pm
+Columbo
+Columbo investigates the murder of a scientist who had uncovered professional espionage, with the help of a child prodigy.
+
+2026-12-20 10:00pm
+Law & Order: Special Victims Unit
+When a District Attorney is found dead, the detectives suspect a prostitute is the killer, but new evidence reveals it is someone closer to home.
+
+2026-12-20 11:00pm
+Law & Order: Special Victims Unit
+When it becomes obvious that a forensics expert raped and murdered a student, the investigation focuses on criminology professor Cragen, arrested decades earlier for similar crimes.
+
+2026-12-21 12:00am
+Law & Order
+A man falls in with the wrong people and his family is killed.
+
+2026-12-21 1:00am
+Law & Order
+A young Arab man is killed as part of what appears to be an American anti-Arab video.
+
+2026-12-21 1:55am
+Law & Order: Special Victims Unit
+Benson and Stabler investigate when a gay university student is found murdered. His lover, the son of a homophobic professor, is their main suspect.
+
+2026-12-21 2:55am
+Law & Order: Special Victims Unit
+When the detectives probe the castration of a serial sex offender, they discover the culprit may have been one of the women he abused. Benson realises she interviewed the man's first victim but refused to believe her story.
+
+2026-12-21 3:50am
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-21 4:00am
 Teleshopping
 Shopping from home.
 

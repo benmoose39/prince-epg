@@ -1,96 +1,40 @@
-2026-12-13 4:15pm
-Welsh First Minister's Questions
-Questions in the Senedd, the Welsh Parliament, to the First Minister, Rhun ap Iorwerth, on Tuesday 8 December.
-
-2026-12-13 5:15pm
-Northern Ireland Assembly
-Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday, 9 November.
-
-2026-12-13 6:00pm
-Select Committees
-Recorded coverage of select committee proceedings.
-
-2026-12-13 11:55pm
-House of Commons
-Coverage of questions in the House of Commons to Heidi Alexander, the transport secretary, and her team of ministers on Thursday 26 March.
-
-2026-12-14 12:55am
-House of Commons
-Coverage of questions in the House of Commons to Stephen Kinnock, the Welsh secretary, and his team of ministers on Wednesday 9 December.
-
-2026-12-14 1:25am
-House of Commons
-Coverage of questions in the House of Commons to John Healey, the chancellor of the exchequer, and his team of ministers on Tuesday 8 December.
-
-2026-12-14 2:25am
-House of Commons
-Coverage of questions in the House of Commons to Shabana Mahmood, the home secretary, and her team of ministers on Monday 7 December.
-
-2026-12-14 3:25am
-Prime Minister's Questions
-Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 9 December.
-
-2026-12-14 4:00am
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from backbench MSPs to John Swinney, the first minister, on Tuesday 8 December.
-
-2026-12-14 4:30am
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 10 December.
-
-2026-12-14 5:00am
-Welsh First Minister's Questions
-Questions in the Senedd, the Welsh Parliament, to the First Minister, Rhun ap Iorwerth, on Tuesday 8 December.
-
-2026-12-14 6:00am
+2026-12-14 6:35am
 Westminster Hall
 House of Commons proceedings in Westminster Hall, from Thursday 10 December.
 
-2026-12-14 9:00am
-Northern Ireland Assembly
-Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday, 9 November.
+2026-12-14 8:40am
+House of Commons
+Coverage of the day's proceedings in the House of Commons on Thursday, 10 December 2026.
 
-2026-12-14 9:45am
+2026-12-14 9:20am
+Northern Ireland Assembly
+Questions in Stormont to the Northern Ireland executive, with the deputy first minister, Emma Little-Pengelly, on Monday 7 December.
+
+2026-12-14 10:05am
 Welsh First Minister's Questions
 Questions in the Senedd, the Welsh Parliament, to the First Minister, Rhun ap Iorwerth, on Tuesday 8 December.
 
-2026-12-14 10:45am
+2026-12-14 11:10am
 Scottish First Minister's Questions
 Questions in the Scottish Parliament from backbench MSPs to John Swinney, the first minister, on Tuesday 8 December.
 
-2026-12-14 11:15am
+2026-12-14 11:45am
 Scottish First Minister's Questions
 Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 10 December.
 
-2026-12-14 11:45am
+2026-12-14 12:20pm
 Prime Minister's Questions
 Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 9 December.
 
-2026-12-14 12:20pm
+2026-12-14 1:05pm
 Select Committees
-Recorded coverage of select committee proceedings.
+Coverage of the Lords Communications and Digital Select Committee session on the impact of the Online Safety Act with evidence from the Children's Commissioner for England, Dame Rachel de Souza, from Tuesday 1 September.
 
 2026-12-14 2:30pm
 House of Commons
-Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 2 November.
+Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 14 December.
 
 2026-12-14 3:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Monday, 14 December 2026.
-
-2026-12-14 4:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Monday, 14 December 2026.
-
-2026-12-14 5:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Monday, 14 December 2026.
-
-2026-12-14 6:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Monday, 14 December 2026.
-
-2026-12-14 7:30pm
 House of Commons
 Coverage of the day's proceedings in the House of Commons on Monday, 14 December 2026.
 
@@ -102,131 +46,75 @@ Questions in the House of Lords to government ministers on Monday 14 December.
 House of Lords
 Coverage of business in the House of Lords on Monday, 14 December 2026.
 
-2026-12-15 12:15am
+2026-12-15 11:15pm
 House of Lords
 Coverage of business in the House of Lords on Monday, 14 December 2026.
 
-2026-12-15 1:15am
-House of Lords
-Coverage of business in the House of Lords on Monday, 14 December 2026.
-
-2026-12-15 2:15am
-House of Lords
-Coverage of business in the House of Lords on Monday, 14 December 2026.
-
-2026-12-15 3:15am
-House of Lords
-Coverage of business in the House of Lords on Monday, 14 December 2026.
-
-2026-12-15 4:15am
-House of Lords
-Coverage of business in the House of Lords on Monday, 14 December 2026.
-
-2026-12-15 7:00am
+2026-12-16 7:00am
 House of Commons
-Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 2 November.
+Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 14 December.
 
-2026-12-15 8:00am
+2026-12-16 8:00am
 House of Commons
 Highlights of proceedings in the House of Commons from Monday 14 December.
 
-2026-12-15 9:30am
+2026-12-16 9:30am
 Select Committees
 Coverage of select committee proceedings on Tuesday 15 December.
 
-2026-12-15 11:30am
+2026-12-16 11:30am
 House of Commons
-Coverage of questions in the House of Commons to Alex Norris, the justice secretary, and his team of ministers on Tuesday 10 November.
+Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.
 
-2026-12-15 12:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Tuesday, 15 December 2026.
-
-2026-12-15 1:30pm
+2026-12-16 12:30pm
 House of Commons
 Coverage of the day's proceedings in the House of Commons on Tuesday, 15 December 2026.
 
-2026-12-15 2:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Tuesday, 15 December 2026.
-
-2026-12-15 3:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Tuesday, 15 December 2026.
-
-2026-12-15 7:30pm
+2026-12-16 7:30pm
 House of Lords
 Coverage of proceedings in the House of Lords on Tuesday 15 December.
 
-2026-12-15 10:00pm
+2026-12-16 10:00pm
 Welsh First Minister's Questions
 Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 15 December.
 
-2026-12-15 11:00pm
+2026-12-16 11:00pm
 Scottish First Minister's Questions
 Questions in the Scottish Parliament from backbench MSPs to John Swinney, the First Minister, on Tuesday 15 December.
 
-2026-12-15 11:30pm
+2026-12-16 11:30pm
 Lords Questions
 Questions in the House of Lords to government ministers on Tuesday 15 December.
+
+2026-12-17 12:15am
+House of Lords
+Coverage of business in the House of Lords on Tuesday, 15 December 2026.
 
 2026-12-16 12:15am
 House of Lords
 Coverage of business in the House of Lords on Tuesday, 15 December 2026.
 
-2026-12-16 1:15am
-House of Lords
-Coverage of business in the House of Lords on Tuesday, 15 December 2026.
-
-2026-12-16 2:15am
-House of Lords
-Coverage of business in the House of Lords on Tuesday, 15 December 2026.
-
-2026-12-16 3:15am
-House of Lords
-Coverage of business in the House of Lords on Tuesday, 15 December 2026.
-
-2026-12-16 4:15am
-House of Lords
-Coverage of business in the House of Lords on Tuesday, 15 December 2026.
-
-2026-12-16 5:15am
-House of Lords
-Coverage of business in the House of Lords on Tuesday, 15 December 2026.
-
 2026-12-16 7:00am
 House of Commons
-Coverage of questions in the House of Commons to Alex Norris, the justice secretary, and his team of ministers on Tuesday 10 November.
+Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.
 
 2026-12-16 8:00am
 House of Commons
 Highlights of proceedings in the House of Commons from Tuesday 15 December.
 
-2026-12-16 9:30am
+2026-12-16 9:15am
 Select Committees
 Coverage of select committee proceedings on Wednesday 16 December.
 
 2026-12-16 11:30am
 House of Commons
-Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 24 June.
+Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.
 
 2026-12-16 12:00pm
 Prime Minister's Questions
 Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
 
 2026-12-16 12:35pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Wednesday, 16 December 2026.
-
-2026-12-16 1:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Wednesday, 16 December 2026.
-
-2026-12-16 2:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Wednesday, 16 December 2026.
-
-2026-12-16 3:30pm
 House of Commons
 Coverage of the day's proceedings in the House of Commons on Wednesday, 16 December 2026.
 
@@ -246,109 +134,57 @@ Questions in the House of Lords to government ministers on Wednesday 16 December
 House of Lords
 Business in the House of Lords on Wednesday 16 December.
 
-2026-12-17 12:20am
+2026-12-17 11:20pm
 House of Lords
 Business in the House of Lords on Wednesday 16 December.
 
-2026-12-17 1:20am
-House of Lords
-Business in the House of Lords on Wednesday 16 December.
-
-2026-12-17 2:20am
-House of Lords
-Business in the House of Lords on Wednesday 16 December.
-
-2026-12-17 3:20am
-House of Lords
-Business in the House of Lords on Wednesday 16 December.
-
-2026-12-17 4:20am
-House of Lords
-Business in the House of Lords on Wednesday 16 December.
-
-2026-12-17 7:00am
+2026-12-18 7:00am
 House of Commons
-Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 24 June.
+Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.
 
-2026-12-17 7:30am
+2026-12-18 7:30am
 Prime Minister's Questions
 Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
 
-2026-12-17 8:05am
+2026-12-18 8:05am
 House of Commons
 Highlights of proceedings in the House of Commons from Wednesday 16 December.
 
-2026-12-17 9:30am
+2026-12-18 9:30am
 House of Commons
-Questions in the House of Commons to the Secretary of State for Digital, Culture, Media and Sport, from Thursday 3 October.
+Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
 
-2026-12-17 10:30am
+2026-12-18 10:30am
 House of Commons
-Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 3 December.
+Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.
 
-2026-12-17 11:30am
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
-
-2026-12-17 12:30pm
+2026-12-18 11:30am
 House of Commons
 Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
 
-2026-12-17 1:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
-
-2026-12-17 2:30pm
-House of Commons
-Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
-
-2026-12-17 5:30pm
+2026-12-18 5:30pm
 Scottish First Minister's Questions
 Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
 
-2026-12-17 6:00pm
+2026-12-18 6:00pm
 Lords Questions
 Questions in the House of Lords to government ministers on Thursday 17 December.
 
-2026-12-17 6:45pm
+2026-12-18 6:45pm
 House of Lords
 Coverage of business in the House of Lords on Thursday, 17 December 2026.
 
-2026-12-17 7:45pm
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-17 8:45pm
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-17 9:45pm
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-17 10:45pm
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-17 11:45pm
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-18 12:45am
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-18 2:00am
+2026-12-19 2:00am
 House of Commons
-Questions in the House of Commons to the Secretary of State for Digital, Culture, Media and Sport, from Thursday 3 October.
+Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
 
-2026-12-18 3:00am
+2026-12-19 3:00am
 House of Commons
-Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 3 December.
+Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.
 
-2026-12-18 4:00am
+2026-12-19 4:00am
 House of Commons
-Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
+Coverage of the day's proceedings in the House of Commons including a general debate ahead of the Christmas adjournment, on Thursday 17 December.
 
 2026-12-18 6:00am
 Westminster Hall
@@ -452,17 +288,97 @@ Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Io
 
 2026-12-20 2:30am
 House of Commons
-Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 2 November.
+Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 14 December.
 
 2026-12-20 3:30am
 House of Commons
-Coverage of questions in the House of Commons to Alex Norris, the justice secretary, and his team of ministers on Tuesday 10 November.
+Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.
 
 2026-12-20 4:30am
 House of Commons
-Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 24 June.
+Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.
 
 2026-12-20 5:00am
 House of Commons
-Questions in the House of Commons to the Secretary of State for Digital, Culture, Media and Sport, from Thursday 3 October.
+Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
+
+2026-12-20 6:00am
+Westminster Hall
+House of Commons proceedings in Westminster Hall, from Wednesday 16 December.
+
+2026-12-20 11:00am
+House of Lords
+Coverage of a private notice question in the House of Lords.
+
+2026-12-20 11:45am
+House of Commons
+Coverage of a debate in the House of Commons.
+
+2026-12-20 12:25pm
+Senedd Cymru - Welsh Parliament
+Coverage of a debate in the Welsh Parliament.
+
+2026-12-20 1:10pm
+Scottish Parliament
+Coverage of a statement in the Scottish Parliament.
+
+2026-12-20 1:55pm
+House of Lords
+Coverage of a debate in the House of Lords.
+
+2026-12-20 2:40pm
+House of Commons
+Coverage of a statement in the House of Commons.
+
+2026-12-20 3:25pm
+Prime Minister's Questions
+Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
+
+2026-12-20 4:00pm
+Scottish First Minister's Questions
+Questions in the Scottish Parliament from backbench MSPs to John Swinney, the First Minister, on Tuesday 15 December.
+
+2026-12-20 4:30pm
+Scottish First Minister's Questions
+Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
+
+2026-12-20 5:00pm
+Welsh First Minister's Questions
+Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 15 December.
+
+2026-12-20 6:00pm
+Select Committees
+Recorded coverage of select committee proceedings.
+
+2026-12-20 11:55pm
+House of Commons
+Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
+
+2026-12-21 12:55am
+House of Commons
+Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.
+
+2026-12-21 1:25am
+House of Commons
+Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.
+
+2026-12-21 2:25am
+House of Commons
+Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 14 December.
+
+2026-12-21 3:25am
+Prime Minister's Questions
+Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
+
+2026-12-21 4:00am
+Scottish First Minister's Questions
+Questions in the Scottish Parliament from backbench MSPs to John Swinney, the First Minister, on Tuesday 15 December.
+
+2026-12-21 4:30am
+Scottish First Minister's Questions
+Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
+
+2026-12-21 5:00am
+Welsh First Minister's Questions
+Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 15 December.
 
