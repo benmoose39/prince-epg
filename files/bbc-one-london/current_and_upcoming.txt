@@ -1,159 +1,3 @@
-2026-12-14 6:00am
-Breakfast
-The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
-
-2026-12-14 9:30am
-Morning Live
-Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
-
-2026-12-14 10:45am
-Animal Park
-It's the most wonderful time of the year as Kate Humble and Ben Fogle return for a magical Christmas series celebrating 25 years together on Animal Park.
-
-2026-12-14 11:30am
-Homes Under the Hammer
-We see the culmination of a five year project in Cheshire, but will a couple be able to create their dream home? Martin meets a first-time developer in east London who has an inspiring attitude. Jacqui is fighting against overgrown shrubbery.
-
-2026-12-14 12:15pm
-Bargain Hunt
-Panto characters and Christmas-loving teams light up the festive celebrations in Norwich, while Roo Irvine delves into the traditions behind the Christmas turkey.
-
-2026-12-14 1:00pm
-BBC News at One
-The latest national and international news, followed by weather.
-
-2026-12-14 1:35pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-14 1:45pm
-BBC News at One
-The latest national and international news, followed by weather.
-
-2026-12-14 2:00pm
-Hamza's Hidden Wild Isles
-Wildlife cameraman Hamza Yassin spends the spring revealing hidden natural spectacles across the UK - badgers, adders and nightingales offer memorable and intimate encounters.
-
-2026-12-14 3:00pm
-Escape to the Country
-Ginny Buckley helps motorcycle-loving Morag and Mark find a West Sussex home, with charming cottages, bee-friendly gardens and a coastal mystery house among the properties selected.
-
-2026-12-14 3:45pm
-The Marvellous Miniature Workshop
-Model makers bring cherished places from the past back to life in breathtaking miniature.
-
-2026-12-14 4:30pm
-The Finish Line
-Christopher Biggins, Rachel Riley, Danny O'Carroll, Joel Mawhinney and Emily Campbell race in moving podiums in a festive episode of the quiz to try to win £5,000 for their chosen charity.
-
-2026-12-14 5:15pm
-Pointless
-A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
-
-2026-12-14 6:00pm
-BBC News at Six
-The latest national and international news, followed by weather.
-
-2026-12-14 6:30pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-14 7:00pm
-The One Show
-Alex Jones and Roman Kemp bring you the stories that matter from across the country.
-
-2026-12-14 7:30pm
-EastEnders
-Denise begins to reassess what's important. Fresh doubts leave Max and Linda at a crossroads. Gemma is determined to make a good impression on Yolande.
-
-2026-12-14 8:00pm
-Panorama
-Current affairs programme, featuring interviews and investigative reports on all aspects of life in Britain.
-
-2026-12-14 9:00pm
-Strike
-Cormoran Strike, an injured war veteran turned private investigator, and secretary Robin Ellacott investigate complex cases. Based on the novels by Robert Galbraith.
-
-2026-12-14 10:00pm
-BBC News at Ten
-The latest national and international news, with reports from BBC correspondents worldwide.
-
-2026-12-14 10:30pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-14 10:40pm
-Have I Got News for You
-Another fantastic guest hosts, with guests comedian and actor Ross Noble, and playwright and producer Lucy Prebble joining team captains Ian Hislop and Paul Merton as they delve into the news.
-
-2026-12-14 11:10pm
-Two Doors Down
-Married couple Eric and Beth Baird deal with difficult family members and insufferable neighbours on Latimer Crescent, trying to avert one disaster to another.
-
-2026-12-14 11:40pm
-Michael McIntyre's The Wheel
-Michael McIntyre hosts his hit game show packed with huge stars, big laughs and a giant spinning wheel. Can the contestants answer their way to a fortune?
-
-2026-12-15 12:40am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-15 12:45am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-15 1:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-15 1:30am
-Talking Business
-Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
-
-2026-12-15 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-15 2:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-15 2:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-15 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-15 3:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-15 3:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-15 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-15 4:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-15 4:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-15 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-15 5:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
 2026-12-15 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -999,6 +843,154 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-21 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-21 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2026-12-21 9:30am
+Morning Live
+Top tips and best bits from series 8.
+
+2026-12-21 10:30am
+Animal Park
+Ryan, the park's registrar, is charged with a vital role - to check in on how the youngest residents of the park are faring on the run-up to Christmas. The park is involved in breeding programmes that help some of the most threatened animals.
+
+2026-12-21 11:15am
+Homes Under the Hammer
+Dion is in Pudsey, West Yorkshire, to see an end terrace divided up into two one-bed flats. He's also in Willenhall in the West Midlands to see a three-bed end terrace bought by a first time developer. We also return to Rochdale to see a commercial building Martel first visited back in 2019.
+
+2026-12-21 12:15pm
+Bargain Hunt
+It's a battle of the dad-and-daughter duos on from West Sussex, with experts Nick Hall and Stephanie Connell, and their game-changing bonus buys.
+
+2026-12-21 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-21 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-21 1:45pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-21 2:00pm
+	Kung Fu Panda
+Po might just be the laziest, clumsiest panda in the Valley of Peace, but he secretly dreams of becoming a kung fu legend. When the villainous snow leopard Tai Lung threatens Po's homeland, the hapless panda is chosen to fulfil an ancient prophecy and defend the Valley from attack. Training under Master Shifu, Po embarks on an epic high-kicking adventure as he sets out to thwart Tai Lung's evil plans. A DreamWorks animation.
+
+2026-12-21 3:30pm
+	Nativity Rocks!
+The staff and students at St. Bernadette's Primary School audition for a coveted place in a spectacular rock musical competition.
+
+2026-12-21 5:05pm
+Pointless Celebrities
+A celebrity edition of the general knowledge quiz in which four teams try to come up with the answers that no-one else could think of. Presented by Alexander Armstrong and co-host Richard Osman, with contestants Jamie Laing, James Argent, Griff Rhys Jones, Nina Wadia, Lee Latchford Evans, Claire Richards, Sindhu Vee and Tiff Stevenson.
+
+2026-12-21 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2026-12-21 6:20pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-21 6:30pm
+Celebrity Escape to the Country
+The forecast looks bright for recently retired BBC weather presenter Carol Kirkwood as she enlists the help of Nicki Chapman to find her a forever home in rural south Devon.
+
+2026-12-21 7:30pm
+EastEnders
+It's tense between the Fox-Brannings following Denise's decision. Peter acts on impulse. Linda is stressed by last-minute wedding plans.
+
+2026-12-21 8:00pm
+The Other Bennet Sister
+As the Bennets gather for an eventful reunion at Netherfield Park, Mary finds herself facing down the past and wondering about the future.
+
+2026-12-21 8:30pm
+Creature Comforts
+How do hamsters cope with indigestion? Why do dogs hate wearing Christmas hats? What happens when a partridge is chased out of its pear tree, and why do corgis find Christmas unbearably emotional?
+
+2026-12-21 9:00pm
+Cracking Job Gromit: Aardman at 50
+9:00pm
+
+2026-12-21 10:00pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2026-12-21 10:30pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-21 10:40pm
+Gavin & Stacey
+It's five years since Nessa was down on one knee, declaring her love for Smithy and asking him to marry her. And a lot has happened in those five years. In Barry, Bryn's packing the Picasso in readiness for a trip to Essex.
+
+2026-12-22 12:15am
+Have I Got News for You
+Team captains Paul Merton and Ian Hislop are joined by a variety of guest hosts and panellists from the worlds of comedy, journalism and current affairs for a compilation that looks back at the big news of 2026.
+
+2026-12-22 12:45am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-22 12:50am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2026-12-22 1:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-22 1:30am
+Talking Business
+Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
+
+2026-12-22 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-22 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-22 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-22 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-22 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-22 3:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-22 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-22 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-22 4:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-22 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-22 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
 
