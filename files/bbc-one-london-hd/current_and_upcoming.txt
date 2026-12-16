@@ -1,75 +1,3 @@
-2026-12-15 11:35pm
-	Meg 2: The Trench
-Jonas Taylor leads a research team on an exploratory dive into the deepest depths of the ocean. Pitted against colossal, prehistoric sharks and relentless environmental plunderers, they must outrun, outsmart and outswim their merciless predators.
-
-2026-12-16 1:20am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-16 1:25am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-16 1:30am
-Tech Now
-Adrienne Murray is in Finland's remote forests to see how tech is helping reindeer herders in Lapland keep track of their animals, and Alasdair Keane hits the road with a new electric 4x4.
-
-2026-12-16 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-16 2:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-16 2:45am
-BBC Sport
-Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
-
-2026-12-16 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-16 3:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-16 3:45am
-Asia Specific
-'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
-
-2026-12-16 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-16 4:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-16 4:45am
-Asia Specific
-'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
-
-2026-12-16 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-16 5:30am
-Business Today
-Bringing the latest business news and up to date informed analysis from London and around the world.
-
-2026-12-16 6:00am
-Breakfast
-The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
-
-2026-12-16 9:30am
-Morning Live
-Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
-
-2026-12-16 10:45am
-Animal Park
-Wolves Meg and Terry could be the most enthralling Christmas soap opera storyline ever! Will there be the pitter-patter of tiny wolf paws for Christmas?
-
 2026-12-16 11:30am
 Homes Under the Hammer
 The new owner of a terrace in Crewe isn't put off by the numerous safety bolts on the front door. The seasoned developer turns it into a smart HMO (house in multiple occupation), while a father-and-daughter team modernise a semi in Doncaster. A former estate agent takes two years to extend and transform a Gravesend house into a smart, boutique-style HMO.
@@ -100,7 +28,7 @@ Alistair Appleton helps mother and daughter, Diana and Millie, seek out space to
 
 2026-12-16 3:45pm
 The Marvellous Miniature Workshop
-Model makers bring cherished places from the past back to life in breathtaking miniature.
+Sara Cox and a team of expert model makers bring cherished places from the past back to life in breathtaking miniature.
 
 2026-12-16 4:30pm
 The Finish Line
@@ -903,6 +831,150 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2026-12-22 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-22 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2026-12-22 9:30am
+Morning Live
+Top tips and best bits from series 8.
+
+2026-12-22 10:30am
+Animal Park
+On today's programme we are catching up with the fennec fox kits that were born last summer. Named Dot and Other, they are the first fennec fox babies to make it this far, thanks to the incredible efforts of the keepers hand-rearing them.
+
+2026-12-22 11:15am
+Homes Under the Hammer
+Martin encounters a Grade II listed property in Wiltshire with a dodgy-looking extension that the new owner will surely have to rectify. Owain is in north London, where he falls in love with the mid-century charm of a terraced house. Jacqui is in Wembley looking around a tidy little flat.
+
+2026-12-22 12:15pm
+Bargain Hunt
+West is best on today's programme, which comes from a huge indoor antiques fair in Exeter. Eric Knowles is at the helm, alongside experts Izzie Balmer and Serhat Ahmet.
+
+2026-12-22 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-22 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-22 1:40pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-22 2:00pm
+The Repair Shop
+It's festive season at The Repair Shop, and this year the team of experts are back spreading joy and creating more Christmas magic with their festive fixes. First through the barn doors are two giant fibre-glass puffins that were gifted to a very special children's bookshop. The puffins have welcomed generations of children and been at the centre of the bookshop's Christmas celebrations for over 50 years.
+
+2026-12-22 2:55pm
+	Kung Fu Panda 2
+Po must unlock secrets of his past in order to defeat a formidable villain who plans to wipe out kung fu and conquer China. A DreamWorks animation.
+
+2026-12-22 4:20pm
+Shaun the Sheep
+Shaun makes a wish that changes everything, with unexpected consequences.
+
+2026-12-22 4:35pm
+	Paddington
+A young Peruvian bear with a passion for all things British travels to London in search of a home. Finding himself lost and alone at Paddington Station, he begins to realise that city life is not all he had imagined - until he meets the kindly Brown family, who offer him a temporary haven.
+
+2026-12-22 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2026-12-22 6:20pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-22 6:30pm
+Celebrity Escape to the Country
+Briony May Williams is on the case to find crime-busting former police detective Rav Wilding a new character-filled home in the Kent countryside.
+
+2026-12-22 7:30pm
+EastEnders
+Tension grows within the Beales and the Brannings. Kim remains firm on her position. Linda deals with an unexpected development.
+
+2026-12-22 8:00pm
+The Secret Diary of Adrian Mole Aged 13¾
+A lively New Year's Eve party makes Adrian vow to never drink alcohol. He discovers he is an intellectual, which explains his chaotic home life and distaste for punk. At school, he falls for the new girl Pandora, only to have his heart broken. At home, cracks begin to show in his parents' marriage as Pauline develops a flirtatious relationship with the insurance salesman next door.
+
+2026-12-22 8:30pm
+The Secret Diary of Adrian Mole Aged 13¾
+Looking for a distraction from Pandora's betrayal, Adrian meets and befriends old-age pensioner Bert Baxter and attracts the unwanted attention of bully Barry Kent. At home, Adrian's mum, Pauline, continues her journey of reinvention. Pauline's increased independence puts her marriage under strain, a situation not helped by her growing flirtation with the next-door neighbour.
+
+2026-12-22 9:00pm
+The Cleaner
+Wicky joins his girlfriend on a Dolomites hiking holiday. After a cleaner vanishes, his crime scene instincts kick in, and he suspects a hotel cover-up.
+
+2026-12-22 10:00pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2026-12-22 10:35pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-22 10:45pm
+Raye's This Symphony May Contain Hope
+Four-act concert film shot at Royal Albert Hall with 117 musicians, reimagining RAYE's album.
+
+2026-12-23 12:50am
+Michael McIntyre's The Wheel
+Michael McIntyre hosts his hit game show packed with huge stars, big laughs and a giant spinning wheel. Can the contestants answer their way to a fortune?
+
+2026-12-23 1:50am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2026-12-23 1:55am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2026-12-23 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-23 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-23 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2026-12-23 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-23 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-23 3:45am
+Asia Specific
+'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
+
+2026-12-23 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2026-12-23 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2026-12-23 4:45am
+Asia Specific
+'Asia Specific' brings you essential insights and conversations on the stories and trends shaping Asia Pacific, unpacked by those who know it best.
+
+2026-12-23 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2026-12-23 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
 

@@ -1,27 +1,3 @@
-2026-12-15 11:40pm
-The Last to Disappear
-Irish lobbyist Alex is told his sister has drowned at a luxury resort in Lapland. But he soon discovers that her death was no accident and may in fact be the latest in a string of murdered women. He makes it his mission to find her killer.
-
-2026-12-16 12:35am
-Teleshopping
-Shopping from home.
-
-2026-12-16 3:00am
-Romesh Ranganathan's Parents' Evening
-Celebrities are teamed up with their daughters, sons, mums or dads and it's down to the parents to determine what they think their kids know.
-
-2026-12-16 3:50am
-Unwind with ITV
-A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
-
-2026-12-16 5:05am
-Ainsley's Festive Flavours
-Get ready for a festive bonanza packed with Christmas crackers as Ainsley Harriott serves up a sensational selection of fantastic food for the whole family to enjoy and is joined by a VIP Christmas guest list guaranteed to spread festive cheer.
-
-2026-12-16 6:00am
-Good Morning Britain
-Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
-
 2026-12-16 10:00am
 This Morning
 Featuring a generous morning dose of celebrity interviews, showbiz updates, lifestyle tips and everything else relevant to start the day in an upbeat manner.
@@ -513,4 +489,92 @@ A daily delivery of bespoke Mindfulness content designed to calm the mind and en
 2026-12-22 5:05am
 Mistletoe Murders
 With time running out to prove her friend's innocence, Emily puts her own secret past on the line to find the real tree farm killer, raising suspicion from Detective Sam Wilner.
+
+2026-12-22 6:00am
+Good Morning Britain
+Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
+
+2026-12-22 10:00am
+This Morning
+Featuring a generous morning dose of celebrity interviews, showbiz updates, lifestyle tips and everything else relevant to start the day in an upbeat manner.
+
+2026-12-22 12:30pm
+Loose Women
+A rotating panel comprised of women from the entertainment and journalism worlds discuss issues from a female perspective, from politics and current affairs to all the latest gossip.
+
+2026-12-22 1:30pm
+ITV Lunchtime News
+The latest headlines from around the world. Followed by a national weather forecast and all the news and weather in your region.
+
+2026-12-22 1:35pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-22 1:45pm
+	It's a Wonderful Life
+George Bailey has so many problems he is thinking about ending it all - and it's Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence - who then shows George what his town would have looked like if it hadn't been for all his good deeds over the years.
+
+2026-12-22 4:15pm
+In for a Penny
+Stephen Mulhern is back with a bonkers Christmas special - get ready for lots of festive funnies as Stephen surprises unsuspecting members of the public across the UK with his ridiculous games! This episode features a festive Weigh to Go, a hilarious Get Your Skates On, and viewers being asked to identify the mystery Celebrity Santa Claus in Santa Who Who Who - there is all of that and some players getting absolutely covered in gravy as they attempt to win 1000 pounds.
+
+2026-12-22 5:00pm
+Tipping Point: Lucky Stars
+Ben Shephard hosts a special seasonal edition of the quiz in which three celebrities take on a magnificent machine in the hope of winning 20,000 pounds for charity - gracing us with their Christmas presence are comedian Julian Clary, legendary actress Stephanie Beacham, and reality TV favourite Jamie Laing, and all of them are eager to land their charities a Christmas gift to remember.
+
+2026-12-22 6:00pm
+Fletchers' Christmas Country Workshop
+6:00pm
+
+2026-12-22 7:00pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-22 7:15pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2026-12-22 7:30pm
+Emmerdale
+In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
+
+2026-12-22 8:00pm
+Coronation Street
+The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
+
+2026-12-22 8:30pm
+Midsomer Murders
+After a pet detective turns up dead inside the kennel of a dog he was searching for, Barnaby and Winter are drawn into the world of dognapping, cat seduction, and animal investigation.
+
+2026-12-22 10:30pm
+ITV News at Ten and Weather
+Includes a national weather forecast and the latest news and weather in your region.
+
+2026-12-22 10:40pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-22 10:45pm
+Inside M&S at Christmas
+With exclusive access to Marks and Spencer headquarters, stores and staff in the build-up to Christmas, the iconic retailer is preparing to launch hundreds of new products in a bid to stand out from rivals that include an authentic premium panettone and a festive makeover for Colin the Caterpillar.
+
+2026-12-22 11:45pm
+Sorry, I Didn't Know
+Jimmy Akingbola hosts the classic panel show with team leaders Chizzy Akudolu and Eddie Kadi to take viewers on a tour of Black British history - this edition sees Shazia Mirza, Lucy Porter, Curtis Walker and Tyler West join the team leaders.
+
+2026-12-23 12:10am
+Teleshopping
+Shopping from home.
+
+2026-12-23 3:00am
+Unwind with ITV
+A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
+
+2026-12-23 4:15am
+Mistletoe Murders
+After a string of suspicious accidents, Emily goes undercover in the local choir to investigate; Sam, however, remains sceptical; Violet takes on more responsibility at the shop.
+
+2026-12-23 5:05am
+Mistletoe Murders
+When the choir attacks escalate, Emily and Sam grow closer as they work together to find the culprit; Emily helps Violet out of a precarious situation by tapping into her dark past.
 
