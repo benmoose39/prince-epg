@@ -1,31 +1,3 @@
-2026-12-17 4:00am
-Teleshopping
-Shopping from home.
-
-2026-12-17 9:00am
-Cops
-A man accused of burglary claims he's simply been hallucinating from bad gas station food.
-
-2026-12-17 9:25am
-NCIS
-NCIS feverishly investigates a global terrorist group that is recruiting teens via the Internet, following a deadly bombing overseas that results in an emotional and surprising loss for the team.
-
-2026-12-17 10:15am
-NCIS
-Gibbs fights for his life aboard a Navy hospital ship after being shot, while DiNozzo and Joanna Teague travel to Shanghai to try and take down the Calling.
-
-2026-12-17 11:15am
-NCIS
-Gibbs calls on the team to assist DEA Agent Luis Mitchell with a case that keeps going cold, but DiNozzo discovers there is more to Gibbs' personal connection to the agent and his desire to help him succeed. Also, the team gossips about Gibbs' new look after he replaces his standard military haircut and polo shirt for a modern cut and tailored dress shirt.
-
-2026-12-17 12:10pm
-Law & Order
-When a homeless migrant is murdered, evidence leads Cosgrove and Shaw to a mysterious cover-up at a construction site; Price and Maroun push a key witness to testify, knowing that speaking out could lead to legal consequences.
-
-2026-12-17 1:10pm
-Law & Order
-When an ex-con is found beaten to death, Cosgrove and Shaw arrest an unlikely culprit; Maroun must put her personal feelings for the suspect aside and take the lead in court when she and Price can't agree on the best trial strategy.
-
 2026-12-17 2:05pm
 Law & Order
 After a teenager is killed, Cosgrove and Shaw discover what lengths kids will go to these days to become Internet famous; Price and Maroun take a risk to go after who they believe is the real criminal in the case, but wind up back where they started.
@@ -89,6 +61,10 @@ Benson and Stabler investigate the near-fatal beating of a psychiatrist who may 
 2026-12-18 3:55am
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-18 4:00am
+Teleshopping
+Shopping from home.
 
 2026-12-18 6:00am
 Ideal World Shopping
