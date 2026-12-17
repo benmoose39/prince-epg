@@ -1,35 +1,3 @@
-2026-12-16 7:30pm
-
-Mark Pougatch presents live EFL Carabao Cup quarter-final coverage as Liverpool, ten-time winners of this competition, host Bournemouth at Anfield. Liverpool manager Andoni Iraola faces his former club for the second time this season after leading his side to a 1-0 victory against the Cherries back in September.
-
-2026-12-16 10:25pm
-ITV News at Ten and Weather
-Includes a national weather forecast and the latest news and weather in your region.
-
-2026-12-16 11:00pm
-ITV News London
-The latest news in London and the South East, plus local weather.
-
-2026-12-16 11:15pm
-	Live Free or Die Hard
-Assigned to bring in a computer hacker, NYPD detective McClane finds himself caught up in a deadly game of cat and mouse with a set of cyber terrorists led by Thomas Gabriel.
-
-2026-12-17 1:25am
-Teleshopping
-Shopping from home.
-
-2026-12-17 3:00am
-Tonight
-Christmas is just around the corner and festive spending is in full swing. With toys, tech and jewellery on most Christmas wish lists, it's not just Santa's elves working hard at this time of year. Fraudsters are busy producing an increasing number of cheap and often dangerous counterfeit items. Reporter Alex Beresford finds out if we are putting saving cash ahead of our safety.
-
-2026-12-17 3:25am
-Unwind with ITV
-A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
-
-2026-12-17 3:50am
-	It's a Wonderful Life
-George Bailey has so many problems he is thinking about ending it all - and it's Christmas! As the angels discuss George, we see his life in flashback. As George is about to jump from a bridge, he ends up rescuing his guardian angel, Clarence - who then shows George what his town would have looked like if it hadn't been for all his good deeds over the years.
-
 2026-12-17 6:00am
 Good Morning Britain
 Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
@@ -537,4 +505,92 @@ After a string of suspicious accidents, Emily goes undercover in the local choir
 2026-12-23 5:05am
 Mistletoe Murders
 When the choir attacks escalate, Emily and Sam grow closer as they work together to find the culprit; Emily helps Violet out of a precarious situation by tapping into her dark past.
+
+2026-12-23 6:00am
+Good Morning Britain
+Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
+
+2026-12-23 10:00am
+This Morning
+Featuring a generous morning dose of celebrity interviews, showbiz updates, lifestyle tips and everything else relevant to start the day in an upbeat manner.
+
+2026-12-23 12:30pm
+Loose Women
+A rotating panel comprised of women from the entertainment and journalism worlds discuss issues from a female perspective, from politics and current affairs to all the latest gossip.
+
+2026-12-23 1:30pm
+ITV Lunchtime News
+The latest headlines from around the world. Followed by a national weather forecast and all the news and weather in your region.
+
+2026-12-23 1:40pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-23 1:50pm
+	Uncle Buck
+A bungling bachelor becomes a last-minute babysitter. Buck's brother's three children are foisted on him when the parents are called away from home indefinitely. Although he seems to be an unsuitable guardian, Buck turns out to have an unexpected knack for parenting, but he must work hard to prove himself, especially when he needs to save his eldest niece from her unsavoury boyfriend.
+
+2026-12-23 3:45pm
+Celebrity Catchphrase
+Stephen Mulhern hosts a festive special of the classic game show with Samantha Barks, Dame Kelly Holmes, and Dermot O'Leary all trying to 'say what they see' for their charities.
+
+2026-12-23 4:45pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-23 5:05pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2026-12-23 5:20pm
+	Red One
+When a villain kidnaps Santa Claus from the North Pole, an E.L.F. (Extremely Large and Formidable) operative joins forces with the world's most accomplished tracker to find him and save Christmas.
+
+2026-12-23 7:30pm
+Emmerdale
+In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
+
+2026-12-23 8:00pm
+Coronation Street
+The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
+
+2026-12-23 8:30pm
+Vera
+A special Christmas episode of the crime drama. The apparent suicide of a disgraced television personality sees Vera heading to Holy Island to look into the case.
+
+2026-12-23 10:30pm
+ITV News at Ten and Weather
+Includes a national weather forecast and the latest news and weather in your region.
+
+2026-12-23 10:40pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-23 10:50pm
+	The Fall Guy
+Battle-scarred stuntman Colt Seavers springs back into action when a movie star suddenly disappears. As the mystery deepens, he soon finds himself ensnared in a sinister plot that pushes him to the edge of a fall more dangerous than any stunt.
+
+2026-12-24 1:00am
+PREM Rugby Unleashed
+Action from Round Seven of the season, featuring Newcastle Red Bulls v Bath, Gloucester v Saracens, Leicester Tigers v Sale Sharks, Northampton Saints v Exeter Chiefs and Bristol Bears v Harlequins.
+
+2026-12-24 1:25am
+Teleshopping
+Shopping from home.
+
+2026-12-24 3:00am
+Tonight
+Featuring national and international news, headline-making investigations, exclusive interviews with celebrities and policymakers, as well as in-depth reporting on a variety of topics.
+
+2026-12-24 3:25am
+Unwind with ITV
+A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
+
+2026-12-24 4:20am
+Mistletoe Murders
+The murder of the town Scrooge leads Emily and other shopkeepers to a Christmas Carol-themed scavenger hunt orchestrated by the victim; Emily tries to keep Sam at arm's length.
+
+2026-12-24 5:10am
+Mistletoe Murders
+As Christmas draws closer, Emily continues to solve the scavenger hunt while also tracking a killer; Violet plans a surprise for Sam; Emily's mysterious past complicates her future.
 
