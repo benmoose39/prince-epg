@@ -1,52 +1,48 @@
-2026-12-17 11:20pm
-House of Lords
-Business in the House of Lords on Wednesday 16 December.
-
-2026-12-18 7:00am
-House of Commons
-Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.
-
-2026-12-18 7:30am
+2026-12-17 7:20am
 Prime Minister's Questions
 Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
 
-2026-12-18 8:05am
+2026-12-17 7:55am
 House of Commons
-Highlights of proceedings in the House of Commons from Wednesday 16 December.
+Coverage of the day's proceedings in the House of Commons on Wednesday, 16 December 2026.
 
-2026-12-18 9:30am
+2026-12-17 9:30am
 House of Commons
 Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
 
-2026-12-18 10:30am
-House of Commons
-Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.
-
-2026-12-18 11:30am
+2026-12-17 10:30am
 House of Commons
 Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
 
-2026-12-18 5:30pm
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
-
-2026-12-18 6:00pm
-Lords Questions
-Questions in the House of Lords to government ministers on Thursday 17 December.
-
-2026-12-18 6:45pm
-House of Lords
-Coverage of business in the House of Lords on Thursday, 17 December 2026.
-
-2026-12-19 2:00am
-House of Commons
-Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
-
-2026-12-19 3:00am
+2026-12-17 12:00pm
 House of Commons
 Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.
 
-2026-12-19 4:00am
+2026-12-17 1:00pm
+House of Commons
+Coverage of the day's proceedings in the House of Commons on Thursday, 17 December 2026.
+
+2026-12-17 5:30pm
+Scottish First Minister's Questions
+Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
+
+2026-12-17 6:00pm
+Lords Questions
+Questions in the House of Lords to government ministers on Thursday 17 December.
+
+2026-12-17 6:45pm
+House of Lords
+Coverage of business in the House of Lords on Thursday, 17 December 2026.
+
+2026-12-18 2:00am
+House of Commons
+Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
+
+2026-12-18 3:00am
+House of Commons
+Coverage of the announcement of future Commons business and questions to Alan Campbell, the leader of the Commons, on Thursday 17 December.
+
+2026-12-18 4:00am
 House of Commons
 Coverage of the day's proceedings in the House of Commons including a general debate ahead of the Christmas adjournment, on Thursday 17 December.
 
