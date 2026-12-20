@@ -1,27 +1,3 @@
-2026-12-20 1:10pm
-Scottish Parliament
-Coverage of a statement in the Scottish Parliament.
-
-2026-12-20 1:55pm
-House of Lords
-Coverage of a debate in the House of Lords.
-
-2026-12-20 2:40pm
-House of Commons
-Coverage of a statement in the House of Commons.
-
-2026-12-20 3:25pm
-Prime Minister's Questions
-Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
-
-2026-12-20 4:00pm
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from backbench MSPs to John Swinney, the First Minister, on Tuesday 15 December.
-
-2026-12-20 4:30pm
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
-
 2026-12-20 5:00pm
 Welsh First Minister's Questions
 Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 15 December.
