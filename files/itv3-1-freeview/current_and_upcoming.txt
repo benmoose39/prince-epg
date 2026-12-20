@@ -1,15 +1,3 @@
-2026-12-19 9:00pm
-Midsomer Murders
-In the quiet rural village of Ferne Basset, an elderly resident is found drowned after a violent attack. Meanwhile, a local amateur dramatic production of `Amadeus' reveals a hitherto unseen world of intrigue and passion.
-
-2026-12-19 11:00pm
-Vera
-A special Christmas episode of the crime drama. The apparent suicide of a disgraced television personality sees Vera heading to Holy Island to look into the case.
-
-2026-12-20 12:50am
-Agatha Christie's Poirot
-Now confined to a wheelchair, Poirot calls on his old friend Captain Hastings for assistance as they return to Styles, the country house that was the scene of their first murder investigation.
-
 2026-12-20 9:00pm
 Midsomer Murders
 When the body of arrogant local beauty Melissa Townsend is discovered by the pool at her manor house, DCI Barnaby uncovers a seedy world of adultery and deceit within the affluent rural community.
@@ -97,4 +85,16 @@ When a wealthy banker disappears on a walk from his country mansion to the villa
 2026-12-26 3:50am
 Agatha Christie's Poirot
 Poirot takes a holiday at a stylish Devon hotel, only to find himself in the middle of another mystery when a guest is found murdered. Suspicion falls on the victim's husband and several other guests, and Poirot is forced to use all his powers of observation and human insight in order to solve the complex case.
+
+2026-12-26 9:00pm
+Vera
+DCI Vera Stanhope is called to a quiet country lane where a young man has been found dead following a collision with a car - on closer inspection, it becomes clear that this is not an accident and is way more than a hit-and-run.
+
+2026-12-26 11:00pm
+Midsomer Murders
+In the tranquil village of Midsomer Worthy, the local writers' circle is eagerly anticipating a visit from a best-selling novelist, but the aspiring authors are about to witness a sequence of gruesome events far stranger than any fiction.
+
+2026-12-27 12:50am
+Midsomer Murders
+In the quiet rural village of Ferne Basset, an elderly resident is found drowned after a violent attack. Meanwhile, a local amateur dramatic production of `Amadeus' reveals a hitherto unseen world of intrigue and passion.
 

@@ -1,39 +1,3 @@
-2026-12-19 6:00pm
-Select Committees
-Recorded coverage of select committee proceedings.
-
-2026-12-19 11:55pm
-Prime Minister's Questions
-Coverage of questions in the House of Commons to Andy Burnham, the prime minister, on Wednesday 16 December.
-
-2026-12-20 12:30am
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from backbench MSPs to John Swinney, the First Minister, on Tuesday 15 December.
-
-2026-12-20 1:00am
-Scottish First Minister's Questions
-Questions in the Scottish Parliament from party leaders to John Swinney, the first minister, on Thursday 17 December.
-
-2026-12-20 1:30am
-Welsh First Minister's Questions
-Questions in the Senedd, the Welsh Parliament, to the first minister, Rhun ap Iorwerth, on Tuesday 15 December.
-
-2026-12-20 2:30am
-House of Commons
-Coverage of questions in the House of Commons to Angela Rayner, the housing, communities and local government secretary, and her team of ministers on Monday 14 December.
-
-2026-12-20 3:30am
-House of Commons
-Coverage of questions to justice secretary Alex Norris on Tuesday 15 December.
-
-2026-12-20 4:30am
-House of Commons
-Coverage of questions in the House of Commons to Bridget Phillipson, the women and equalities minister, and her team on Wednesday 16 December.
-
-2026-12-20 5:00am
-House of Commons
-Coverage of questions in the House of Commons to Lisa Nandy, the digital, culture, media and sport secretary, and her team of ministers on Thursday 17 December.
-
 2026-12-20 6:00am
 Westminster Hall
 House of Commons proceedings in Westminster Hall, from Wednesday 16 December.
@@ -211,6 +175,22 @@ Joins BBC News
 BBC Parliament joins the BBC's rolling news channel.
 
 2026-12-26 12:00am
+Joins BBC News
+BBC Parliament joins the BBC's rolling news channel.
+
+2026-12-26 6:00am
+Joins BBC News
+BBC Parliament joins the BBC's rolling news channel.
+
+2026-12-26 12:00pm
+Joins BBC News
+BBC Parliament joins the BBC's rolling news channel.
+
+2026-12-26 6:00pm
+Joins BBC News
+BBC Parliament joins the BBC's rolling news channel.
+
+2026-12-27 12:00am
 Joins BBC News
 BBC Parliament joins the BBC's rolling news channel.
 
