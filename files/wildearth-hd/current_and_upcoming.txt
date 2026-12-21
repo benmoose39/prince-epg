@@ -1,27 +1,3 @@
-2026-12-20 6:30pm
-SafariLIVE Sunrise
-Jump on board a real LIVE safari from Africa as the sun is rising. Follow and interact with the real life stories of some of Africa's most iconic animals.
-
-2026-12-20 9:30pm
-KenyaLIVE Morning
-Explore the Masai Mara and Kenyan National Parks. From big cats to sweeping plains, discover the daily rhythm of Africa's wild heart.
-
-2026-12-20 10:30pm
-KenyaLIVE Afternoon
-The Masai Mara and Kenyan National Parks, LIVE each afternoon. From prowling predators to vast herds, experience Africa's most iconic wilderness.
-
-2026-12-20 11:30pm
-SafariLIVE Sunset
-Join a safari LIVE and ask the guide questions in real time. As the sun goes down, the wild cats wake up and go on the hunt. All completely LIVE and unscripted.
-
-2026-12-21 2:30am
-Safari
-Go beyond the drive with Safari+: the best wildlife moments, behind-the-scenes access and expert insight from the bush.
-
-2026-12-21 3:00am
-SafariLIVE Sunrise
-Jump on board a real LIVE safari from Africa as the sun is rising. Follow and interact with the real life stories of some of Africa's most iconic animals.
-
 2026-12-21 6:00am
 KenyaLIVE Morning
 Explore the Masai Mara and Kenyan National Parks. From big cats to sweeping plains, discover the daily rhythm of Africa's wild heart.
@@ -427,6 +403,74 @@ Escape to Nature
 Relaxing sights and sounds from the African wilderness that offer a peaceful escape to nature.
 
 2026-12-27 3:00am
+SafariLIVE Sunrise
+Jump on board a real LIVE safari from Africa as the sun is rising. Follow and interact with the real life stories of some of Africa's most iconic animals.
+
+2026-12-27 6:00am
+KenyaLIVE Morning
+Explore the Masai Mara and Kenyan National Parks. From big cats to sweeping plains, discover the daily rhythm of Africa's wild heart.
+
+2026-12-27 7:00am
+Safari
+Naturalist John Ross views the giraffe, zebra and other uniquely adapted, hooved animals in Africa, each of which has evolved and developed its own means of surviving, mating, eating and rearing offspring.
+
+2026-12-27 7:30am
+Escape to Nature
+Relaxing sights and sounds from the African wilderness that offer a peaceful escape to nature.
+
+2026-12-27 9:00am
+LIVE at the Waterhole
+Sit down and relax at the edge of some of Africa's best waterholes. Watch the animals as they come in for their daily drink and bath whilst interacting with a safari expert in real time.
+
+2026-12-27 11:00am
+Escape to Nature
+Relaxing sights and sounds from the African wilderness that offer a peaceful escape to nature.
+
+2026-12-27 12:30pm
+Safari
+Naturalist John Ross ventures to the Japanese Alps to observe snow monkeys, to the California/Oregon border to look at the rare bald eagle and great hornbill, and to arid landscapes to visit the desert tortoise, while examining their adaptations.
+
+2026-12-27 1:00pm
+KenyaLIVE Afternoon
+The Masai Mara and Kenyan National Parks, LIVE each afternoon. From prowling predators to vast herds, experience Africa's most iconic wilderness.
+
+2026-12-27 2:00pm
+SafariLIVE Sunset
+Join a safari LIVE and ask the guide questions in real time. As the sun goes down, the wild cats wake up and go on the hunt. All completely LIVE and unscripted.
+
+2026-12-27 5:00pm
+Safari
+The plight of Japan's snow monkeys, including their harsh lives in winter and the problem of deforestation.
+
+2026-12-27 5:30pm
+Safari
+Go beyond the drive with Safari+: the best wildlife moments, behind-the-scenes access and expert insight from the bush.
+
+2026-12-27 6:00pm
+Safari
+An examination of the life and habitat of one of the planet's most dangerous predators, the Alaskan brown bear.
+
+2026-12-27 6:30pm
+SafariLIVE Sunrise
+Jump on board a real LIVE safari from Africa as the sun is rising. Follow and interact with the real life stories of some of Africa's most iconic animals.
+
+2026-12-27 9:30pm
+KenyaLIVE Morning
+Explore the Masai Mara and Kenyan National Parks. From big cats to sweeping plains, discover the daily rhythm of Africa's wild heart.
+
+2026-12-27 10:30pm
+KenyaLIVE Afternoon
+The Masai Mara and Kenyan National Parks, LIVE each afternoon. From prowling predators to vast herds, experience Africa's most iconic wilderness.
+
+2026-12-27 11:30pm
+SafariLIVE Sunset
+Join a safari LIVE and ask the guide questions in real time. As the sun goes down, the wild cats wake up and go on the hunt. All completely LIVE and unscripted.
+
+2026-12-28 2:30am
+Safari
+The plight of Japan's snow monkeys, including their harsh lives in winter and the problem of deforestation.
+
+2026-12-28 3:00am
 SafariLIVE Sunrise
 Jump on board a real LIVE safari from Africa as the sun is rising. Follow and interact with the real life stories of some of Africa's most iconic animals.
 
