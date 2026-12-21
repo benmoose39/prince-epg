@@ -1,38 +1,42 @@
-2026-12-21 6:00am
-Sabah Al Arabiya
-Arabic.
+2026-12-21 7:00am
+Al Arabiya News
+Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
+
+2026-12-21 7:30am
+Market Pulse
+7:30am
 
 2026-12-21 8:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 8:30am
-Business
-An insight into the changes and happenings in the business and economic sectors of the Arab world.
-
 2026-12-21 9:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 9:33am
-Tafa'olcom
-Events and updates from social media collated and presented by Sarah Al Dandarawi.
+2026-12-21 9:30am
+Al Aswaq Al Arabiya 2
+9:30am
 
 2026-12-21 10:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 10:32am
-Political Memory
-Interviews with former VIPs about past events and decisions that impacted the society greatly.
+2026-12-21 10:30am
+Power Lunch
+Focusing on real-time market coverage, breaking news and up-to-the-instant stock moving information; delving into the economy, the markets, real estate, media and technology.
 
 2026-12-21 11:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 12:29pm
-Kalam Fi Alfan
-12:29pm
+2026-12-21 11:30am
+Closing Bell
+A guide through the most important hour of the Wall Street trading day; taking a close-up look at how the markets are moving, what's driving them and how investors are reacting; coverage includes reports from the CME Group, NASDAQ and the NYSE.
+
+2026-12-21 12:30pm
+Sports News
+We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
 2026-12-21 1:00pm
 Al Arabiya News
@@ -46,9 +50,9 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 3:36pm
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
+2026-12-21 3:05pm
+Tafa'olcom
+Events and updates from social media collated and presented by Sarah Al Dandarawi.
 
 2026-12-21 4:00pm
 Al Arabiya News
@@ -59,30 +63,22 @@ Sports News
 We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
 2026-12-21 5:00pm
-Panorama
-A political talk show with current affairs.
+Hour Of Discussion
+Special report.
 
 2026-12-21 6:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 6:30pm
+2026-12-21 7:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 7:00pm
-Al Arabiya Al Layla
-Top stories, breaking news, and current affairs from the Arab region and around the world.
+2026-12-21 8:00pm
+Outside The Box
+Special report.
 
 2026-12-21 9:00pm
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
-2026-12-21 9:05pm
-Tafa'olcom
-Events and updates from social media collated and presented by Sarah Al Dandarawi.
-
-2026-12-21 9:30pm
 Sports News
 We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
@@ -90,43 +86,43 @@ We look into news and updates from the world of sports that feature some of the 
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-21 10:29pm
-Kalam Fi Alfan
-10:29pm
-
 2026-12-21 11:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
+
+2026-12-21 11:30pm
+Bila Tahaffoth
+Former intelligence officers and covert operatives reveal the classified operations that shaped the course of modern history.
 
 2026-12-22 12:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-22 12:09am
-Panorama
-A political talk show with current affairs.
+2026-12-22 12:05am
+Hour Of Discussion
+Special report.
 
 2026-12-22 1:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-22 1:32am
-Political Memory
-Interviews with former VIPs about past events and decisions that impacted the society greatly.
+2026-12-22 1:30am
+Bila Tahaffoth
+Former intelligence officers and covert operatives reveal the classified operations that shaped the course of modern history.
 
 2026-12-22 2:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-22 2:38am
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
+2026-12-22 2:05am
+Outside The Box
+Special report.
 
 2026-12-22 3:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-22 3:33am
+2026-12-22 3:05am
 Sports News
 We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
@@ -134,17 +130,9 @@ We look into news and updates from the world of sports that feature some of the 
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-22 4:30am
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
 2026-12-22 5:00am
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
-2026-12-22 5:40am
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
+Sabah Al Arabiya
+Arabic.
 
 2026-12-22 6:00am
 Sabah Al Arabiya
@@ -294,29 +282,29 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 Wa Ratel Al Quran
 A guide to the Holy Quran's teachings.
 
-2026-12-23 6:00am
+2026-12-23 5:00am
 Sabah Al Arabiya
 Arabic.
+
+2026-12-23 7:00am
+Al Arabiya News
+Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
+
+2026-12-23 7:30am
+Market Pulse
+7:30am
 
 2026-12-23 8:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-23 8:30am
-Business
-An insight into the changes and happenings in the business and economic sectors of the Arab world.
-
 2026-12-23 9:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-23 9:05am
-Tafa'olcom
-Events and updates from social media collated and presented by Sarah Al Dandarawi.
-
 2026-12-23 9:30am
-Business
-An insight into the changes and happenings in the business and economic sectors of the Arab world.
+Al Aswaq Al Arabiya 2
+9:30am
 
 2026-12-23 10:00am
 Al Arabiya News
@@ -324,7 +312,7 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 
 2026-12-23 10:30am
 Power Lunch
-The business team gathers and rounds up all GCC market activities with analysts from different markets sharing their views live.
+Focusing on real-time market coverage, breaking news and up-to-the-instant stock moving information; delving into the economy, the markets, real estate, media and technology.
 
 2026-12-23 11:00am
 Al Arabiya News
@@ -332,11 +320,11 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 
 2026-12-23 11:30am
 Closing Bell
-Experts guide viewers in stock trading and in recognizing patterns of movement.
+A guide through the most important hour of the Wall Street trading day; taking a close-up look at how the markets are moving, what's driving them and how investors are reacting; coverage includes reports from the CME Group, NASDAQ and the NYSE.
 
-2026-12-23 12:29pm
-Kalam Fi Alfan
-12:29pm
+2026-12-23 12:30pm
+Sports News
+We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
 2026-12-23 1:00pm
 Al Arabiya News
@@ -350,9 +338,9 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-23 3:30pm
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
+2026-12-23 3:05pm
+Tafa'olcom
+Events and updates from social media collated and presented by Sarah Al Dandarawi.
 
 2026-12-23 4:00pm
 Al Arabiya News
@@ -363,116 +351,96 @@ Sports News
 We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
 2026-12-23 5:00pm
-Panorama
-A political talk show with current affairs.
+Hour Of Discussion
+Special report.
 
 2026-12-23 6:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-23 6:30pm
+2026-12-23 7:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-23 7:00pm
-Al Arabiya Al Layla
-Top stories, breaking news, and current affairs from the Arab region and around the world.
+2026-12-23 8:00pm
+Outside The Box
+Special report.
 
 2026-12-23 9:00pm
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
-2026-12-23 9:05pm
-Tafa'olcom
-Events and updates from social media collated and presented by Sarah Al Dandarawi.
-
-2026-12-23 9:30pm
-Sports News
-We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
+Fil Marma
+The host discusses the football clubs and national team of Saudi Arabia, interviews various football players and discusses their profiles and achievements.
 
 2026-12-23 10:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-23 10:28pm
-Kalam Fi Alfan
-10:28pm
-
 2026-12-23 11:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
+
+2026-12-23 11:24pm
+Qabil Lil Jadal
+11:24pm
 
 2026-12-24 12:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 12:09am
-Panorama
-A political talk show with current affairs.
+2026-12-24 12:05am
+Hour Of Discussion
+Special report.
 
 2026-12-24 1:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 1:31am
-Mysteries In The Archives
-Discover and rediscover known or unpublished images that bear witness to history.
+2026-12-24 1:30am
+Sijal
+A political talk show critiquing ideas and key figures in the political arena with direct, satirical commentary.
 
 2026-12-24 2:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 2:31am
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
+2026-12-24 2:05am
+Outside The Box
+Special report.
 
 2026-12-24 3:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 3:27am
-Sports News
-We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
+2026-12-24 3:05am
+Fil Marma
+The host discusses the football clubs and national team of Saudi Arabia, interviews various football players and discusses their profiles and achievements.
 
 2026-12-24 4:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 4:30am
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
 2026-12-24 5:00am
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
-2026-12-24 5:34am
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
-
-2026-12-24 6:00am
 Sabah Al Arabiya
 Arabic.
+
+2026-12-24 7:00am
+Al Arabiya News
+Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
+
+2026-12-24 7:30am
+Market Pulse
+7:30am
 
 2026-12-24 8:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 8:30am
-Business
-An insight into the changes and happenings in the business and economic sectors of the Arab world.
-
 2026-12-24 9:00am
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 9:05am
-Tafa'olcom
-Events and updates from social media collated and presented by Sarah Al Dandarawi.
-
 2026-12-24 9:30am
-Business
-An insight into the changes and happenings in the business and economic sectors of the Arab world.
+Al Aswaq Al Arabiya 2
+9:30am
 
 2026-12-24 10:00am
 Al Arabiya News
@@ -480,7 +448,7 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 
 2026-12-24 10:30am
 Power Lunch
-The business team gathers and rounds up all GCC market activities with analysts from different markets sharing their views live.
+Focusing on real-time market coverage, breaking news and up-to-the-instant stock moving information; delving into the economy, the markets, real estate, media and technology.
 
 2026-12-24 11:00am
 Al Arabiya News
@@ -488,11 +456,11 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 
 2026-12-24 11:30am
 Closing Bell
-Experts guide viewers in stock trading and in recognizing patterns of movement.
+A guide through the most important hour of the Wall Street trading day; taking a close-up look at how the markets are moving, what's driving them and how investors are reacting; coverage includes reports from the CME Group, NASDAQ and the NYSE.
 
-2026-12-24 12:28pm
-Kalam Fi Alfan
-12:28pm
+2026-12-24 12:30pm
+Sports News
+We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
 2026-12-24 1:00pm
 Al Arabiya News
@@ -506,9 +474,9 @@ Be at the forefront of top stories, breaking news, current affairs and all there
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 3:31pm
-Wa Ratel Al Quran
-A guide to the Holy Quran's teachings.
+2026-12-24 3:05pm
+Tafa'olcom
+Events and updates from social media collated and presented by Sarah Al Dandarawi.
 
 2026-12-24 4:00pm
 Al Arabiya News
@@ -519,44 +487,36 @@ Sports News
 We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
 
 2026-12-24 5:00pm
-Panorama
-A political talk show with current affairs.
+Hour Of Discussion
+Special report.
 
 2026-12-24 6:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 6:30pm
+2026-12-24 7:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 7:00pm
-Al Arabiya Al Layla
-Top stories, breaking news, and current affairs from the Arab region and around the world.
+2026-12-24 8:00pm
+Outside The Box
+Special report.
 
 2026-12-24 9:00pm
-Al Arabiya News
-Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
-
-2026-12-24 9:05pm
-Tafa'olcom
-Events and updates from social media collated and presented by Sarah Al Dandarawi.
-
-2026-12-24 9:30pm
-Sports News
-We look into news and updates from the world of sports that feature some of the biggest sportspersons on the planet.
+Fil Marma
+The host discusses the football clubs and national team of Saudi Arabia, interviews various football players and discusses their profiles and achievements.
 
 2026-12-24 10:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
 
-2026-12-24 10:27pm
-Kalam Fi Alfan
-10:27pm
-
 2026-12-24 11:00pm
 Al Arabiya News
 Be at the forefront of top stories, breaking news, current affairs and all there is to know in the Arab region and around the world.
+
+2026-12-24 11:24pm
+Political Memory
+Interviews with former VIPs about past events and decisions that impacted the society greatly.
 
 2026-12-25 12:00am
 Al Arabiya News
