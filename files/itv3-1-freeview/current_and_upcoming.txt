@@ -1,11 +1,3 @@
-2026-12-21 11:00pm
-McDonald and Dodds
-When a young woman dies in a busy park in broad daylight, the uncovering of her identity leads DS Dodds to confront secrets from his own past.
-
-2026-12-22 12:50am
-Agatha Christie's Marple
-Miss Marple is drawn into a web of deceit, dark magic and death while supposedly holidaying on the Caribbean island of St Honore. Along with the help of business tycoon Jason Rafiel, Marple sets to work unravelling the truth and capturing the island's dangerous killer.
-
 2026-12-22 9:00pm
 Vera
 With her caustic wit and singular charm, DCI Vera Stanhope and her trusted right-hand man face a series of captivating murder mysteries set against the breathtaking Northumberland landscape.
@@ -93,4 +85,20 @@ When a man's naked body is found at the centre of a crop circle and more corpses
 2026-12-28 12:50am
 Midsomer Murders
 When a village postman is brutally murdered, DCI Barnaby uncovers a hotbed of adultery within the remote hamlet of Goodman's Land. As more murders rock the community, WPC Nash attempts to untangle the web of sexual liaisons in a bid to catch the killer.
+
+2026-12-28 9:00pm
+Vera
+DCI Vera Stanhope investigates when the body of the co-owner of a chip shop is found in his own freezer - a seemingly successful entrepreneur and dedicated family man, Vera uncovers secrets, lies and some unforgivable behaviour.
+
+2026-12-28 11:00pm
+Agatha Christie's Marple
+When Miss Marple accompanies Lady Virginia Revel to a weekend party at country estate Chimneys, she finds herself in the middle of an important diplomatic gathering. The strange array of guests clashes over dinner and that night Count Ludwig of Austria is found dead. When Miss Marple and Chief Inspector Finch discover a coded message she realises the secret of Chimneys is even darker than she imagined.
+
+2026-12-29 12:50am
+Midsomer Murders
+The revival of a traditional festival at Midsomer Parva ends in tragedy when the curate, the Rev Alex Dakin, is burnt alive inside a straw effigy of a woman. Then his gay lover the priest, the Rev Jim Hale, dies too.
+
+2026-12-29 2:55am
+Agatha Christie's Poirot
+After revolution overthrows Prince Ali Yusuf, his friend hides priceless jewels in the tennis racquet belonging to English schoolgirl Jennifer Sutcliffe. By rights, the jewels should belong to the prince's cousin, Princess Shaista, a pupil at Meadowbank School. However, no one knows where they are. Poirot finds out that things and people are not quite as they seem.
 
