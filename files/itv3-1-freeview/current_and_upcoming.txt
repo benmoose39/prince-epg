@@ -1,11 +1,3 @@
-2026-12-22 11:00pm
-McDonald and Dodds
-Two detectives with seemingly nothing in common are thrown together. Wildly ambitious DCI McDonald and the shy DS Dodds forge a rumbustious friendship and entertaining, effective partnership as they take on puzzling cases.
-
-2026-12-23 12:50am
-Agatha Christie's Marple
-Miss Marple is shocked at the brutal murder of her old friend Father Gorman. When she receives a list of names through the post, sent by Gorman moments before his death, she vows to seek justice for her friend. A clue leads her to The Pale Horse, an inn run by three modern-day witches who claim to be able to kill by black magic.
-
 2026-12-23 9:00pm
 Midsomer Murders
 Midsomer is buzzing with excitement at the arrival of the annual Paramount Dance Extravaganza. Behind the sequins and smiles are deep running feuds and passions, and when the stakes are high, the desire to win has outweighed everything.
@@ -97,4 +89,20 @@ The revival of a traditional festival at Midsomer Parva ends in tragedy when the
 2026-12-29 2:55am
 Agatha Christie's Poirot
 After revolution overthrows Prince Ali Yusuf, his friend hides priceless jewels in the tennis racquet belonging to English schoolgirl Jennifer Sutcliffe. By rights, the jewels should belong to the prince's cousin, Princess Shaista, a pupil at Meadowbank School. However, no one knows where they are. Poirot finds out that things and people are not quite as they seem.
+
+2026-12-29 9:00pm
+Vera
+DCI Vera Stanhope nets two cases when an ex-prisoner's body is discovered on the banks of the Tyne, and must find out if the former inmate been served cold justice, or whether his death runs deeper.
+
+2026-12-29 11:00pm
+Agatha Christie's Marple
+Miss Marple tries to stop a court hearing when she discovers important new evidence about the `Blue Geranium' murder case. Months before, Marple is attending a tense gathering at a village golf club when the dead body of a strange young man is discovered. Soon after, a wealthy and unpopular local woman is found dead in bed. Did she really die of shock when the geranium in her wallpaper turned blue?
+
+2026-12-30 12:50am
+Midsomer Murders
+A reclusive couple are found dead, victims of a supposedly botched burglary which shocks the occupants of the village of Dunstan. Then, a guest is murdered at the wedding at one of Jones' oldest friends. Could this spate of killings be connected to a mystery of a fatal road accident, and the disappearance of a teenager 20 years ago?
+
+2026-12-30 3:45am
+Agatha Christie's Poirot
+When Poirot suspects that the son of an old friend and his fashion-model girlfriend are in danger, his investigation is helped by Hastings' new hobby of photography.
 

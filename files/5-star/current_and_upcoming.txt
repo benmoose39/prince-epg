@@ -1,31 +1,3 @@
-2026-12-22 11:00pm
-999: Emergency Call Out
-Police Constable Ben and paramedic Lisa head to north Kent, where a stolen car has crashed on a residential street. An unconscious woman has been found in the street after being spotted in the back of a stranger's car.
-
-2026-12-23 12:00am
-Ambulance: Code Red
-A 41-year-old man is thrown 10 feet in the air after a motorbike accident, leaving him critically injured. A 5-year-old girl suffers a terrifying seizure, possibly caused by sepsis.
-
-2026-12-23 1:00am
-Motorway Cops: Catching Britain's Speeders
-Multiple units race to catch a group of potential car thieves. And police respond to a 999 call about a motorbike driving the wrong way into oncoming traffic.
-
-2026-12-23 2:00am
-GPs: Behind Closed Doors
-Dr Pelly meets a young lad who has fallen down the stairs and landed on his head. Dr Ahmad is concerned for a young woman with stomach pains. Dr Edge has a moving consultation with a disabled patient, and Dr Ramshaw offers some contraceptive advice.
-
-2026-12-23 2:50am
-Skin A&E
-A footballing dad brings a hat-trick of lipomas for Dr Emma and there's a big dilemma for Dr Adil's patient when he comes in with a lump that's next to a treasured Pink tattoo.
-
-2026-12-23 3:35am
-Car Pound Cops: Give Me My Car Back!
-Following the dramatic work of recovery crews as they trace, track and tow vehicles driven illegally on Britain's roads. With access to two recovery companies, featuring the action from the moment they are called in, to the trucks arriving on scene.
-
-2026-12-23 4:00am
-Teleshopping
-Shopping from home.
-
 2026-12-23 6:00am
 Teleshopping
 Shopping from home.
@@ -262,11 +234,11 @@ Relive your favourite holiday movie moments with this special festive extravagan
 	Christmas With the Coopers
 When four generations of the Cooper clan come together for their annual Christmas Eve celebration, a series of unexpected visitors and unlikely events turn the night upside down.
 
-2026-12-25 11:20am
+2026-12-25 11:25am
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
-2026-12-25 11:25am
+2026-12-25 11:30am
 	Christmas With the Coopers
 When four generations of the Cooper clan come together for their annual Christmas Eve celebration, a series of unexpected visitors and unlikely events turn the night upside down.
 
@@ -274,11 +246,11 @@ When four generations of the Cooper clan come together for their annual Christma
 	A Christmas Carol
 It's Christmas Eve 1850, and the melancholy Scrooge finds himself alone at home when he sees before him the ghost of Jacob Marley, his long-time friend and business partner who died seven years earlier. Marley warns Scrooge that he will repent, even in death, for all the suffering he has caused others, and he has only one chance to escape his fate.
 
-2026-12-25 1:40pm
+2026-12-25 1:45pm
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
-2026-12-25 1:45pm
+2026-12-25 1:50pm
 	A Christmas Carol
 It's Christmas Eve 1850, and the melancholy Scrooge finds himself alone at home when he sees before him the ghost of Jacob Marley, his long-time friend and business partner who died seven years earlier. Marley warns Scrooge that he will repent, even in death, for all the suffering he has caused others, and he has only one chance to escape his fate.
 
@@ -294,21 +266,21 @@ A daily round-up of showbiz news and gossip from around the world, focusing on c
 	The Man Who Invented Christmas
 Using real-life inspiration and his vivid imagination, author Charles Dickens brings Ebenezer Scrooge, Tiny Tim and other classic characters to life in `A Christmas Carol', forever changing the holiday season into the celebration known today.
 
-2026-12-25 4:40pm
+2026-12-25 4:45pm
 The Best Christmas Day Telly Ever
 Questioning which iconic films, sitcoms, music and entertainment make up the perfect Christmas Day TV. With contributors including Ricky Tomlinson, Sonny Jay, Debbie McGee and Sian Welby.
 
-2026-12-25 6:40pm
-	Mrs. Henderson Presents
-The lights may have gone out all over Europe for the second time, but there's a gleam in Mrs Henderson's eye. She does her bit to raise morale by buying a London theatre and turning it into the world-famous Windmill, complete with its nude revue.
+2026-12-25 6:50pm
+	Big
+A shy adolescent boy's secret wish to be big backfires when a fairground machine transforms him overnight into a 35-year-old man.
 
-2026-12-25 7:40pm
+2026-12-25 7:50pm
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
-2026-12-25 7:45pm
-	Mrs. Henderson Presents
-The lights may have gone out all over Europe for the second time, but there's a gleam in Mrs Henderson's eye. She does her bit to raise morale by buying a London theatre and turning it into the world-famous Windmill, complete with its nude revue.
+2026-12-25 7:55pm
+	Big
+A shy adolescent boy's secret wish to be big backfires when a fairground machine transforms him overnight into a 35-year-old man.
 
 2026-12-25 9:00pm
 	The Best Exotic Marigold Hotel
@@ -394,15 +366,15 @@ A mysterious time portal provides a gateway into an parallel universe. A crack t
 	The Count of Monte Cristo
 Remake of the classic adventure tale of romance and revenge. A handsome sailor is unjustly accused of being a political traitor, betrayed by his best friend over a girl and imprisoned for 13 years in a rat-infested fortress. When he finally makes good his escape, the determined man plans to exact sweet revenge on his persecutors.
 
-2026-12-26 3:25pm
+2026-12-26 3:20pm
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
-2026-12-26 3:30pm
+2026-12-26 3:25pm
 	The Count of Monte Cristo
 Remake of the classic adventure tale of romance and revenge. A handsome sailor is unjustly accused of being a political traitor, betrayed by his best friend over a girl and imprisoned for 13 years in a rat-infested fortress. When he finally makes good his escape, the determined man plans to exact sweet revenge on his persecutors.
 
-2026-12-26 5:00pm
+2026-12-26 4:55pm
 	The Medallion
 Eddie is an indomitable Hong Kong cop who, after a near-fatal accident involving a mysterious medallion, is suddenly transformed into a Highbinder - an immortal warrior with superhuman powers. Eddie enlists the help of fellow agent Nicole to determine the secret of the medallion and face down the evil Highbinders who so desperately want it back.
 
@@ -418,11 +390,11 @@ Eddie is an indomitable Hong Kong cop who, after a near-fatal accident involving
 	Jupiter Ascending
 A genetically engineered hunter informs an ordinary woman of her destiny as the next recipient of an extraordinary inheritance that could alter the balance of the cosmos.
 
-2026-12-26 7:45pm
+2026-12-26 7:40pm
 Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
-2026-12-26 7:50pm
+2026-12-26 7:45pm
 	Jupiter Ascending
 A genetically engineered hunter informs an ordinary woman of her destiny as the next recipient of an extraordinary inheritance that could alter the balance of the cosmos.
 
@@ -442,7 +414,7 @@ Rebellious pilot Jake Pentecost and his estranged sister must lead a brave new g
 TVs 30 Most Controversial Moments
 Charts the most complained about programmes in British TV history. From talent contests to reality shows, soap operas and even the news, explores what causes viewers to complain in huge numbers.
 
-2026-12-27 1:10am
+2026-12-27 1:15am
 The Most Embarrassing TV Moments
 Excruciating and hilarious TV moments, including Richard Madeley's infamous impression of Ali G, Tom Cruise's sofa bombing, and an IT worker's legendary 'accidental' news interview.
 
@@ -511,16 +483,20 @@ Justin and Paul chase down a gang of suspected car thieves. It takes seven inter
 The Whirlwind Jimmy White, finalist last year, takes on former World No.2 Stephen Maguire for a place in the Semi-Finals of the British Open.
 
 2026-12-27 11:00pm
+101 Near Misses
+Counting up from one to 101, a look at near misses everywhere. Witnessing everyday people who came close to coming a cropper by being in the wrong place at the wrong time.
+
+2026-12-28 12:00am
 The Most Embarrassing Reality TV Moments
 The toe-curling world of reality TV where tantrums and meltdowns are considered de rigueur, including Tiffany on Celebrity Big Brother, Rebecca Loos on The Farm and more!
 
-2026-12-28 1:00am
+2026-12-28 2:00am
 The Beckhams' Billions: How Did They Get So Rich?
 The inside story of the Beckham brand reinvention and how in a world where fame can fade overnight they found a way to turn celebrity into lasting power and wealth.
 
-2026-12-28 2:30am
-Claudia Winkleman: Behind the Fringe
-We celebrate the queen of British TV, talking to her friends and colleagues as we explore her career and brand - from young TV pundit to Strictly and Traitors host.
+2026-12-28 3:30am
+Car Pound Cops: Give Me My Car Back!
+Following the dramatic work of recovery crews as they trace, track and tow vehicles driven illegally on Britain's roads. With access to two recovery companies, featuring the action from the moment they are called in, to the trucks arriving on scene.
 
 2026-12-28 3:55am
 Entertainment News On 5
@@ -603,6 +579,106 @@ The TV Rich List 2026: Who Earns the Most?
 Who are Britain's wealthiest television stars and who's earned a super-sized fortune? This show counts down the 30 richest, ranked in order of their estimated net worth.
 
 2026-12-29 4:00am
+Teleshopping
+Shopping from home.
+
+2026-12-29 6:00am
+Teleshopping
+Shopping from home.
+
+2026-12-29 7:00am
+Shop: Must Have Ideas
+Discover the very latest must-haves for your home and garden with Must Have Ideas.
+
+2026-12-29 7:30am
+eFOLDi Mobility Scooters
+Award-winning eFOLDi lightweight electric folding mobility scooters.
+
+2026-12-29 8:00am
+Fare Dodgers: At War With The Law
+Revenue Protection officer Sam from South Western is verbally abused on a train to Feltham when a man without a ticket insists on confronting her throughout his journey.
+
+2026-12-29 9:00am
+Fare Dodgers: At War With The Law
+At Vauxhall station, one the capital's fare-dodging ultra-hot spots, a team of six revenue protection officers set a trap to block rush hour fare dodgers.
+
+2026-12-29 10:00am
+Fare Dodgers: At War With The Law
+Follow revenue protection teams as they confront fare evaders on UK rail networks, reclaiming millions lost to fare evasion. Witness the sophisticated scams they uncover.
+
+2026-12-29 11:00am
+Traffic Cops
+Following a tip-off about a suspected disqualified driver, officers search for and arrest the driver of a van who, when questioned, says he has no recollection of being disqualified.
+
+2026-12-29 12:00pm
+Traffic Cops
+Derbyshire's Road Crime Team hunt down organised crime gangs stealing cars. Following a spike in car thefts, officers are on the lookout for cross-border gangs stealing high end cars.
+
+2026-12-29 1:00pm
+Police Interceptors
+Kev and Pete pursue a runaway car into a pitch-black farmer's field, Jacko takes part in a major heroin bust, and rookie police dog Elsa chases a runaway burglar through the streets of Middlesbrough.
+
+2026-12-29 2:00pm
+Police Interceptors
+Interceptor Paul `the mustard' Faulkner has a close shave with a stolen vehicle, Sergeant Kev Salter's stake out proves well done, Liam Sewell has a front row seat in a pirouetting pursuit and Spike unearths a bumper crop.
+
+2026-12-29 3:00pm
+Call the Bailiffs: Time To Pay Up
+From commercial disputes to last-minute debt recoveries, the agents face another challenging day including debts related to an air conditioning unit and a home care provider.
+
+2026-12-29 4:00pm
+Call the Bailiffs: Time To Pay Up
+From early-morning stakeouts to high-value commercial debts, agents track a debtor who owes service charges and help a hotel guest claim compensation for lost luggage.
+
+2026-12-29 5:00pm
+Call the Bailiffs: Time To Pay Up
+Specialist Enforcement Agent Lewis must contend with the friends of a debtor when he pursues thousands of pounds in unpaid commercial rent.
+
+2026-12-29 6:00pm
+GPs: Behind Closed Doors
+Dr Claire Taylor offers comfort to Gohar, a partially-sighted lady whose eyes were severely damaged by a chemical burn when she was a child, while the reception staff have one eye open for whoever keeps stealing their pens.
+
+2026-12-29 7:00pm
+	San Andreas
+After a devastating earthquake hits California, a rescue-helicopter pilot and his ex-wife attempt to leave Los Angeles and head to San Francisco to find and rescue their estranged daughter.
+
+2026-12-29 8:00pm
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-29 8:05pm
+	San Andreas
+After a devastating earthquake hits California, a rescue-helicopter pilot and his ex-wife attempt to leave Los Angeles and head to San Francisco to find and rescue their estranged daughter.
+
+2026-12-29 9:10pm
+	Cold Pursuit
+Nels Coxman's quiet life as a snowplow driver comes crashing down when his beloved son dies under mysterious circumstances. His search for the truth soon becomes a quest for revenge against a psychotic drug lord named Viking and his sleazy henchmen. Transformed from upstanding citizen to coldblooded vigilante, Coxman unwittingly sets off a chain of events that includes a kidnapping, a series of deadly misunderstandings and a turf war between Viking and a rival boss.
+
+2026-12-29 10:10pm
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-29 10:15pm
+	Cold Pursuit
+Nels Coxman's quiet life as a snowplow driver comes crashing down when his beloved son dies under mysterious circumstances. His search for the truth soon becomes a quest for revenge against a psychotic drug lord named Viking and his sleazy henchmen. Transformed from upstanding citizen to coldblooded vigilante, Coxman unwittingly sets off a chain of events that includes a kidnapping, a series of deadly misunderstandings and a turf war between Viking and a rival boss.
+
+2026-12-29 11:25pm
+Britain's Worst Weather Disasters
+Powerful documentary exploring some of our most dangerous weather events, from devastating floods and ferocious storms to deep-freeze blizzards and record-breaking heat.
+
+2026-12-30 12:55am
+Police Interceptors
+The Interceptors are outnumbered and outmuscled when they stop a coach load of cage fighters following an anonymous tip that there are drugs on board, and Kev and Andy pull over a Peugeot but the occupants are in no mood to hang around.
+
+2026-12-30 1:50am
+The Most Embarrassing TV Moments
+Excruciating and hilarious TV moments, including Richard Madeley's infamous impression of Ali G, Tom Cruise's sofa bombing, and an IT worker's legendary 'accidental' news interview.
+
+2026-12-30 3:35am
+Car Pound Cops: Give Me My Car Back!
+Following the dramatic work of recovery crews as they trace, track and tow vehicles driven illegally on Britain's roads. With access to two recovery companies, featuring the action from the moment they are called in, to the trucks arriving on scene.
+
+2026-12-30 4:00am
 Teleshopping
 Shopping from home.
 
