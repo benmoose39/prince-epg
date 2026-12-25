@@ -1,35 +1,3 @@
-2026-12-24 11:00pm
-Law & Order: Special Victims Unit
-The entire squad race against the clock to solve the puzzles and uncover the clues scattered throughout the city by a serial killer who is taunting them to find him and the next victims on his list.
-
-2026-12-25 12:00am
-Law & Order: Special Victims Unit
-Detectives probe the alleged rape of a teenage girl by a group of army cadets. However, further revelations in the press suggest that the girl is lying about the assault.
-
-2026-12-25 1:00am
-Law & Order: Special Victims Unit
-When the police suspect a young boy is being abused by his mother, they take him into custody, but lack of evidence means he must be returned home again. The same boy turns up dead the next day.
-
-2026-12-25 2:00am
-Law & Order: Special Victims Unit
-The detectives investigate when the conviction of a group of high-school bullies for torturing and murdering one of their own gang escalates the abuse at their exclusive private school.
-
-2026-12-25 3:00am
-Cops
-A stabbing victim has his throat slashed while waiting for his wife. A man is shocked to learn that his rental box truck was reported stolen. Spice is found in a nervous passenger's purse.
-
-2026-12-25 3:30am
-Cops
-Officers spot two suspects on a city bus and a prolonged stand-off occurs. A wanted man's friends lie to Deputies about his whereabouts. Deputies find meth in a one-armed man's truck.
-
-2026-12-25 3:55am
-Entertainment News On 5
-A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
-
-2026-12-25 4:00am
-Teleshopping
-Shopping from home.
-
 2026-12-25 6:00am
 Ideal World Shopping
 Ideal World Shopping - For All Your Shopping Needs.
@@ -583,6 +551,98 @@ Entertainment News On 5
 A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
 
 2026-12-31 4:00am
+Teleshopping
+Shopping from home.
+
+2026-12-31 9:00am
+Cops
+A stolen car and its occupants roll into a canal and are fished out by Deputies. A shoplifting trio is caught with stolen goods. A trip to the mechanic ends in an arrest.
+
+2026-12-31 9:25am
+Law & Order
+A student is accused of killing his teacher; when the suspect's age puts the case in limbo, Price and Maroun put the school's policies on trial; Shaw's attempts to connect with the suspect backfire.
+
+2026-12-31 10:15am
+Law & Order
+When the dean of a swanky prep school is murdered, Shaw and Riley must dig into the toxic system of pressure on the students to succeed; Brady's son asks for a favour.
+
+2026-12-31 11:10am
+Law & Order
+When tragedy strikes the family of a prominent judge, Brady must determine if the murder is connected to any of the judge's rulings; Baxter steps in when a key witness refuses to testify; Maroun tries to protect another witness's privacy.
+
+2026-12-31 12:10pm
+Law & Order Toronto: Criminal Intent
+The death of an executive at a major grocery chain sends our detectives into the cutthroat business of selling food and corporate corruption.
+
+2026-12-31 1:10pm
+Law & Order Toronto: Criminal Intent
+The discovery of a young woman's remains leads our detectives to the toxic workplace from which she was wrongfully dismissed.
+
+2026-12-31 2:05pm
+Law & Order Toronto: Criminal Intent
+When a local hockey star is found dead on the ice, Graff and Bateman must untangle a hazing scandal that led to the player's suspension days before his death.
+
+2026-12-31 3:05pm
+Law & Order Toronto: Criminal Intent
+The death of a prominent rapper-turned-producer sends Graff and Bateman on the tail of a frenzied serial killer at large in the city.
+
+2026-12-31 4:05pm
+Law & Order Toronto: Criminal Intent
+The neighbours of a respected defence attorney become the prime suspects in her murder.
+
+2026-12-31 5:05pm
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2026-12-31 5:10pm
+NCIS
+Torres must rely on old case notes and contacts after a marine's murder is linked to a former dirt bike gang he joined for a year-long undercover operation.
+
+2026-12-31 6:10pm
+NCIS
+After a marine sergeant is found murdered in a national park, the team partner with May Dawson, a mounted police sergeant, to solve a string of related crimes in the park.
+
+2026-12-31 7:05pm
+NCIS
+The stress of the wedding is too much for Delilah, and the NCIS team investigate the death of a young, healthy petty officer aboard a Navy destroyer.
+
+2026-12-31 8:05pm
+NCIS
+Gibbs, McGee and Torres travel to a remote area of Paraguay, controlled by a group of violent rebels, in an attempt to locate a missing Navy Seal.
+
+2026-12-31 9:00pm
+Blue Bloods
+Jamie and Joe search for an undocumented teenage girl who has been sex-trafficked; a woman in witness protection is murdered; Frank calls out the district attorney's office for instituting a new rule that classifies armed robbery as a misdemeanour.
+
+2026-12-31 10:00pm
+Law & Order: Special Victims Unit
+The team races against time to locate a kidnapped 18-year-old girl. The case is complicated when detectives receive a dubious offer of help from a man who claims to have had psychic visions of the missing teenager.
+
+2026-12-31 11:00pm
+Law & Order: Special Victims Unit
+A woman urges the detectives to charge her underage daughter's boyfriend with statutory rape. When the woman is found dead, the young lovers become prime suspects in her murder.
+
+2027-01-01 12:00am
+NCIS: Hawai'i
+Following a devastating ambush with a deadly bioweapon, the NCIS team must track down a mysterious terrorist group before they can strike again.
+
+2027-01-01 1:00am
+NCIS
+When a trio of combat vets are found murdered in a D.C. motel room, NCIS tracks down a suspect who refuses to talk to anyone but Sam Hanna.
+
+2027-01-01 1:55am
+Law & Order: Special Victims Unit
+The detectives and the district attorney get played first by the teenage murderer of a young boy, and then by the victim's father, who uses his professional expertise to escape punishment for avenging his son's death.
+
+2027-01-01 2:55am
+Law & Order: Special Victims Unit
+When a twelve-year-old girl is hospitalised with pregnancy complications, it turns out the father of the unborn child is a cult leader.
+
+2027-01-01 3:55am
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2027-01-01 4:00am
 Teleshopping
 Shopping from home.
 

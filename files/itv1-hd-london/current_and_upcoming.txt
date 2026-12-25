@@ -1,23 +1,3 @@
-2026-12-24 9:35pm
-	Love Actually
-Weaving in and out of the love lives of eight loosely inter-related couples. The bachelor Prime Minister falls for his personal assistant, his brother-in-law is flirting with one of his colleagues, a writer heads off to France and pursues an affair with a maid, and an 11-year-old boy asks his father for advice on matters of the heart.
-
-2026-12-25 12:05am
-Accidental Tourist
-Stephen Mulhern is thrust out of his comfort zone to see if he can truly unearth the adventurer within. Ant and Dec send Stephen somewhere he has never been before, in an effort to help to test his resolve and push his boundaries.
-
-2026-12-25 1:00am
-	Fred Claus
-Santa's bitter big brother has to find his Christmas spirit before the season is ruined for the whole world.
-
-2026-12-25 2:50am
-Unwind with ITV
-A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
-
-2026-12-25 3:40am
-	Chitty Chitty Bang Bang
-The classic musical fantasy, based on the story by Ian Fleming about an eccentric inventor who rescues a derelict racing car and takes his two children on a memorable outing. The refurbished car has the remarkable ability to fly and float on water, advantages that are coveted by a greedy small-time prince who will stop at nothing to capture the vehicle and its owners.
-
 2026-12-25 6:00am
 Royal Carols: Together at Christmas 2026
 6:00am
@@ -493,4 +473,88 @@ A daily delivery of bespoke Mindfulness content designed to calm the mind and en
 2026-12-31 5:05am
 Fletchers' Family Farm
 On the farm of Kelvin Fletcher and his family in the Peak District as they open up their world to celebrate and explore their wonderful farming life.
+
+2026-12-31 6:00am
+Good Morning Britain
+Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
+
+2026-12-31 10:00am
+	Harry Potter and the Prisoner of Azkaban
+Harry, Hermione and Ron return for a third year at Hogwarts School of Witchcraft and Wizardry, but the school is under lockdown as notorious murderer Sirius Black has escaped from the jail of Azkaban and apparently has a score to settle with Harry. Hermione has a trick up her sleeve for getting to all her classes on time, which comes in handy in solving the latest mystery for the magical students.
+
+2026-12-31 12:35pm
+ITV Lunchtime News
+The latest headlines from around the world. Followed by a national weather forecast and all the news and weather in your region.
+
+2026-12-31 12:40pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-31 12:45pm
+Lingo
+Pals Jack and Isaac from Colwyn Bay, Lisanne and mum Carole from Lancashire, and mates Bryony and Alison from Peterborough and Chester take on the fast-paced word game hosted by Adil Ray.
+
+2026-12-31 1:50pm
+Tipping Point: Lucky Stars
+Footballing legend John Barnes, singer-songwriter Charlotte Church, and comedian Stephen Bailey put their wits to the test to discover if any of them have what it takes to master the machine.
+
+2026-12-31 2:50pm
+The Chase
+Bradley Walsh hosts as Denise from Middlesex, Bertie from Buckinghamshire, Amanda from Merseyside and Paul from Northumberland work together as a team to face one of the country's finest quiz brains - watch as they try to take a Chaser down for thousands of pounds.
+
+2026-12-31 3:50pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2026-12-31 4:05pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2026-12-31 4:25pm
+	Harry Potter and the Deathly Hallows: Part 1
+Following Dumbledore's death, Lord Voldemort and his cronies have taken over the Ministry of Magic and are hellbent on killing Harry Potter. As a result, the good wizards of the Order of the Phoenix arrive at Harry's home and whisk him to safety, but the Death Eaters are hot on his trail. Harry, Hermione and Ron set out on a epic quest to destroy all the locate and destroy all the horcruxes.
+
+2026-12-31 7:00pm
+Emmerdale
+In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
+
+2026-12-31 8:00pm
+Coronation Street
+The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
+
+2026-12-31 9:00pm
+	The Full Monty
+Unemployed friends Gaz and Dave stumble upon a local Chippendales-style show and decide to start their own strip act in order to make some quick cash, and to take their minds off the dole. They recruit four equally diverse performers and end up promising to do `The Full Monty' for their audience.
+
+2026-12-31 10:45pm
+The 1% Club
+Lee Mack presents the game show where the questions aren't about general knowledge but logic, brainpower and common sense. 100 contestants begin each edition, who'll face the final question, which only 1 per cent of the population can get right.
+
+2026-12-31 11:50pm
+ITV News
+The latest national and international news.
+
+2027-01-01 12:10am
+	Rush Hour 3
+Polar-opposite policemen Detective Carter and Inspector Lee are dispatched to the City of Lights when an assassin is hired to hit the Triad's mythical leader.
+
+2027-01-01 1:45am
+70 Up: The Victorians
+In 1964, ITV asked a group of seven-year-olds about the future. A year later, the same team asked some of the oldest people in Britain about the past. Seventy Up was broadcast once in 1965 and never shown again. The people in it had been born into Queen Victoria's imperial Britain - when life expectancy was under fifty and workhouses took in the old and destitute.
+
+2027-01-01 2:10am
+7 Up: The Story
+In 1964, ITV broadcast a film about fourteen seven-year-olds. Those children are now seventy. 7 Up set out to prove that Britain was divided by the class system - that these children's futures had been decided by the street they were born on.
+
+2027-01-01 2:35am
+70 Up
+Across seven decades, viewers have witnessed fourteen children transform from primary school pupils into adolescence, adulthood and now old age.
+
+2027-01-01 3:55am
+Unwind with ITV
+A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
+
+2027-01-01 5:05am
+Fletchers' Christmas Country Workshop
+5:05am
 

@@ -1,27 +1,3 @@
-2026-12-24 11:00pm
-	Shaun of the Dead
-Shaun's humdrum existence takes a turn for the interesting when the undead take over London. Leaping into action, Shaun gathers his loved ones in the safest place he knows. Shaun, his mum and her boyfriend, his girlfriend, Liz, and his flatmates Ed and Pete fight off a fate worse than death from the local pub.
-
-2026-12-25 12:45am
-Bill Bailey: Thoughtifier
-From polar bear raves to AI sea shanties and the collapse of the teaspoon industry, Bill leads a magical, musical mystery tour of the human mind in his 2025 stand-up at Edinburgh Playhouse.
-
-2026-12-25 1:40am
-Celebrity Gogglebox
-The best moments of Series 8 as favourite famous faces tune in for Rivals, I Kissed a Girl, The Piano, Obsession, First Dates, Office Romance, Swipe Right for Sperm and lots more.
-
-2026-12-25 2:35am
-Gordon Ramsay's 24 Hours to Hell and Back
-Gordon visits Bayou on the Vine, a family-run Cajun restaurant in Kansas City, Missouri, where he redecorates the premises with a jazz theme and upgrades the menu.
-
-2026-12-25 3:25am
-Alpine Hotel at Christmas
-A look at the luxury and opulence of the festive season at Switzerland's Gstaad Palace hotel, and the process required to provide a first-class Christmas for the ultimate five-star experience.
-
-2026-12-25 4:15am
-A Very British Hotel
-Brown's, London's oldest luxury hotel, invites viewers behind the scenes for the very first time as it gears up for its busiest and most magical season.
-
 2026-12-25 5:10am
 Hotel Chocolat at Christmas
 In the countdown to the festive season, an exclusive look inside the chocolate maker's inventing room and its 'chocolate imaginarium'. There's also a special alcoholic mint drink.
@@ -577,4 +553,100 @@ George explores New Zealand and Australia's remote and awe-inspiring homes. On G
 2026-12-31 5:15am
 Kirstie and Phil's Love It or List It
 In Cowbridge, Amy and Louis need help with a home that, on the surface, looks picture perfect, but its dysfunctional layout has made Amy long for pastures new. Louis believes Kirstie can come up with a plan to turn it into a forever family home.
+
+2026-12-31 6:10am
+Cheers
+Carla's son Gino decides to enter the priesthood, Cliff tries out his stand-up comedy act.
+
+2026-12-31 6:35am
+Cheers
+A secret from Frasier's past shocks the Drs. Crane at Frederick's birthday concert.
+
+2026-12-31 7:05am
+Everybody Loves Raymond
+Debra persuades Ray to hire Gianni to do some DIY work in their kitchen, but they both soon regret it due to their friend's laziness.
+
+2026-12-31 7:30am
+Everybody Loves Raymond
+After Amy invites her brother Peter to stay for dinner, he makes himself at home on the couch and never leaves.
+
+2026-12-31 7:55am
+Frasier
+Frasier's fear that he is entering middle age causes him to hesitate before asking out a young saleswoman.
+
+2026-12-31 8:25am
+Frasier
+Frasier, Niles, Martin and Daphne go on an outrageous road trip, which leads to near disaster for Daphne.
+
+2026-12-31 9:00am
+Four in a Bed
+This week's competition begins at The Courtyard in Falkirk, mum and daughter Melissa and Fiona's cosy pub. The pair take pride in their welcoming atmosphere, but you can't please everyone, with one pair feeling frosty about their fridge-less room.
+
+2026-12-31 9:30am
+Four in a Bed
+Visit two is to Cliff and Monika's Finn Village, in idyllic countryside near Loch Lomond, where visitors can get back to nature. It seems though that too much nature can be a bad thing, as one guest learns in their jungle-themed room.
+
+2026-12-31 10:05am
+Four in a Bed
+At Ami and Mark's plush glampsite in Kent, the BandBers are hailing their huts. But alarm bells are ringing for one pair in their bell tent.
+
+2026-12-31 10:35am
+Four in a Bed
+Sue hosts the week's final visit, at her Victorian town house B&B, Brooklands Guest House, in Penrith. The vintage decor is a hit with most of the guests, but things turn bittersweet after a marmalade tasting when discussion turns to payment day.
+
+2026-12-31 11:05am
+Four in a Bed
+It's payment day, and the hoteliers have scores of scores to settle before the scores are revealed and they find out which BandB has scored the win this week.
+
+2026-12-31 11:40am
+Channel 4 News Summary
+Channel 4's midday news summary.
+
+2026-12-31 11:45am
+	Cleopatra
+Cleopatra uses both her political wiles and her body to first woo Julius Caesar and then Marc Antony to protect and even expand her realm. As history tells us, she was to meet an untimely end.
+
+2026-12-31 4:30pm
+Channel 4 News
+Includes sport and weather.
+
+2026-12-31 4:45pm
+	Sleepless in Seattle
+A recently engaged woman becomes obsessed with meeting the grieving widower she heard on a late night radio show. Sam, the widower, receives hundreds of letters following the radio phone-in which was instigated by his son Jonah.
+
+2026-12-31 6:45pm
+	The Theory of Everything
+During the 1960s, Cambridge University student and future physicist Stephen Hawking falls in love with arts student Jane Wilde. Their relationship leads him through personal and scientific challenges.
+
+2026-12-31 9:00pm
+The Last Leg
+Adam, Josh and Alex host their big New Year bash with guests Ross Kemp, Phil Wang, Lou Sanders, Alison Hammond, Fatiha El-Ghorri and resident barman Spencer Jones, plus music from Hot Chip.
+
+2026-12-31 11:00pm
+Gogglebox
+A bumper edition at Christmas with the biggest TV of the year, including Celebrity Traitors, Bradley Walsh's Million Pound Shot and The Graham Norton Show (Prince William).
+
+2027-01-01 12:55am
+	East Is East
+In England during the 1970s, a traditional Pakistani shop owner loses control of his Anglicised offspring.
+
+2027-01-01 2:35am
+The Piano
+Claudia, Mika and Jamie Cullum light up King's Cross at a sparkling reunion and a special return from Lang Lang before the station comes together for a joyous Santa Claus Is Coming to Town.
+
+2027-01-01 3:40am
+Location, Location, Location
+Kirstie and Phil look back on two sets of house hunters who were willing to take on a property project in their quest for the perfect home, in west London and the Scottish Borders.
+
+2027-01-01 4:35am
+Kirstie and Phil's Love It or List It
+In Lincoln, Kirstie and Phil help Carly and Eric end their five-year debate over their two-bed bungalow. But with the pair going off-piste, will they love or list it?
+
+2027-01-01 5:30am
+A Place in the Sun
+Tony and Hendrik hunt for their dream holiday home on Portugal's Setúbal Peninsula for £330k. Can Danni Menzies find the perfect one for all their family to enjoy?
+
+2027-01-01 5:55am
+Cheers
+Rebecca regrets hiring Woody's cousin Russell to play piano at the bar, Cliff gets a new uniform.
 

@@ -1,55 +1,3 @@
-2026-12-24 11:10pm
-Not Going Out
-A family Christmas party turns sour when Lucy announces that she has got tickets to see Jason Donovan in panto. Lee loathes panto, especially given Jason Donovan was Lucy's teenage crush. That night, while Lee and Lucy turn their backs on each other in bed, Lee has an unsettling dream in which he is dressed as Buttons and his whole life has turned into a pantomime.
-
-2026-12-24 11:50pm
-Midnight Mass
-A celebration of the First Mass of the Nativity with carols, readings and the traditional blessing of the crib, live from Clifton Cathedral. Led by the dean, Monsignor Canon Liam Slattery.
-
-2026-12-25 1:05am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-25 1:10am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-25 1:30am
-Review
-BBC News remembers some of those who have left us this year.
-
-2026-12-25 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-25 2:30am
-AI Decoded
-AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.
-
-2026-12-25 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-25 3:30am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-25 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-25 4:30am
-Review
-BBC News reflects on significant events for the royal family this year.
-
-2026-12-25 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-25 5:30am
-John Simpson: 60 Years at the BBC
-John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global stories of the era. In a frank, personal and revealing documentary, he reflects on the changing world he has witnessed: the revolution in Iran that seemed destined to fail, his brutal kidnapping in Beirut, the fall of the Berlin Wall, two wars in Iraq, the invasion of Afghanistan and a mind-altering trip up the Amazon.
-
 2026-12-25 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -829,4 +777,124 @@ Twenty-four hours a day, the latest national and international stories as they b
 2026-12-31 5:30am
 TechXplore
 The BBC's sport-loving tech presenter Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.
+
+2026-12-31 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2026-12-31 9:05am
+Tabby McTat
+Busker Fred and his cat Tabby McTat entertain and delight passersby with music across London. One day Fred falls, injures his leg, and is whisked away in an ambulance, leaving Tabby alone on the city's streets.
+
+2026-12-31 9:30am
+Superworm
+Superworm is a long, strong worm with amazing skills and a big heart, who keeps on saving the day. But what happens when he gets too full of himself and starts to ignore his friends? An animated comedy for all the family, based on the picture book written by Julia Donaldson and illustrated by Axel Scheffler.
+
+2026-12-31 9:55am
+	Peter Rabbit
+Peter Rabbit and his three sisters -- Flopsy, Mopsy and Cotton-Tail -- enjoy spending their days in Mr. McGregor's vegetable garden. When one of McGregor's relatives suddenly moves in, he's less than thrilled to discover a family of rabbits in his new home. A battle of wills soon breaks out as the new owner hatches scheme after scheme to get rid of Peter -- a resourceful rabbit who proves to be a worthy and wily opponent.
+
+2026-12-31 11:20am
+Homes Under the Hammer
+A pair of brothers tackle their first project together in Stoke, and they're ready to roll up their sleeves to get stuck in. Martel is in Aberdeen to see a flat in need of a facelift. And in Suffolk, we get reacquainted with an old friend of the show who loves tackling a bungalow.
+
+2026-12-31 12:20pm
+Bargain Hunt
+Join Christina Trevanion for today's show as she heads to Exeter. With the expert help of Richard Madley and Ben Cooper, the reds and the blues battle it out to see who can buy the three most profitable items to take to auction. Christina also travels to the south west coast to learn about the history of the sea shanty.
+
+2026-12-31 1:20pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2026-12-31 1:40pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-31 1:50pm
+Wallace & Gromit: A Matter of Loaf and Death
+Wallace and Gromit have opened a new bakery and business is booming, not least because a deadly Cereal Killer has murdered all the other bakers in town. Gromit is worried that they may be next but Wallace does not care as he has fallen in love.
+
+2026-12-31 2:20pm
+	A Shaun the Sheep Movie: Farmageddon
+When an alien possessing strange powers crash-lands near Mossy Bottom Farm, Shaun the Sheep quickly makes a new friend. Together they must run from a dangerous organisation who wants to capture the intergalactic visitor.
+
+2026-12-31 3:40pm
+	How to Train Your Dragon: The Hidden World
+All seems well on the island of Berk as Vikings and dragons live together in peace and harmony. Now a Viking leader, Hiccup finds himself increasingly attracted to Astrid, while his beloved dragon Toothless meets an enchanting creature who captures his eye. When the evil Grimmel launches a devious plan to wipe out all the dragons, Hiccup must unite both clans to find Caldera, a hidden land that holds the key to saving Toothless and his flying friends.
+
+2026-12-31 5:15pm
+Pointless Celebrities
+A celebrity special edition of the general knowledge quiz in which four teams try to come up with the answers that no-one else could think of. Presented by Alexander Armstrong and co-host Richard Osman and featuring Rosie Jones, Suzi Ruffell, Anjli Mohindra, Meera Syal, Kye Whyte, Dan Powell, Mark Stacey and Catherine Southon.
+
+2026-12-31 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2026-12-31 6:20pm
+BBC London News
+News, sport and weather from London.
+
+2026-12-31 6:30pm
+Celebrity Escape to the Country
+Well-known celebrity faces are helped to find their dream home in the countryside.
+
+2026-12-31 7:15pm
+Here We Go
+Comedy with Jim Howick, Katherine Parkinson, Tom Basden and Alison Steadman. Rachel has ambitious plans for a New Year's Eve party, and Paul has got hold of some unlicensed fireworks.
+
+2026-12-31 7:45pm
+EastEnders
+As Walford prepares to welcome the New Year, anticipation builds across the Square.
+
+2026-12-31 8:15pm
+	Dungeons & Dragons: Honour Among Thieves
+A charming thief and a band of unlikely adventurers embark on an epic quest to retrieve a long lost relic, but their charming adventure goes dangerously awry when they run afoul of the wrong people.
+
+2026-12-31 10:20pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2026-12-31 10:30pm
+The Graham Norton Show
+Star of stage and screen Andrew Scott, Emmy-winning star of 'The Crown', Claire Foy, Northern Irish actor Jamie Dornan, and actress and comedian Michelle de Swarte join Graham on his sofa.
+
+2026-12-31 11:30pm
+The Big NYE Party with Steps and Blue
+Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!
+
+2027-01-01 12:00am
+New Year's Eve Fireworks
+Live coverage of London's spectacular fireworks display on the River Thames as Big Ben strikes midnight and crowds gather to welcome in the new year.
+
+2027-01-01 12:10am
+The Big NYE Party with Steps and Blue
+Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!
+
+2027-01-01 12:45am
+Forty Glastonbury Gems
+With Glastonbury Festival taking a well-deserved fallow year break in 2026, this deep dive into the archives revisits 40 precious performances from Worthy Farm.
+
+2027-01-01 3:25am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-01 3:30am
+Clive Myrie's African Adventure
+Clive gets onto the anti-poaching front line protecting South Africa's magnificent rhino and tries to stay upright as he takes to the ocean with a surf school for street kids.
+
+2027-01-01 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-01 4:30am
+Adventures in Conservation: Snow Leopards
+In Adventures in Conservation, Michaela Strachan journeys to Uzbekistan's remote mountains to track the elusive snow leopard, she joins park rangers to lay camera traps and collect vital data.
+
+2027-01-01 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-01 5:30am
+TechXplore
+As football fever sweeps the globe, Paul Carter discovers how technology is transforming the beautiful game and leaving a legacy for future generations.
 
