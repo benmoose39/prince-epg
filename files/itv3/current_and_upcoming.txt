@@ -1,31 +1,3 @@
-2026-12-25 11:00pm
-Agatha Christie's Poirot
-Poirot investigates the murder of a shady American businessman stabbed in his compartment on the Orient Express when it is blocked by a blizzard in the Serbian mountains.
-
-2026-12-26 12:50am
-Agatha Christie's Poirot
-When a wealthy banker disappears on a walk from his country mansion to the village post office, Poirot bets Inspector Japp that he can solve the mystery without leaving his apartment.
-
-2026-12-26 1:55am
-Agatha Christie's Poirot
-When Belgian film star Marie Marvelle receives threatening letters demanding her famous diamond, the Western Star, she decides to visit her old friend Hercule Poirot in London to seek his help.
-
-2026-12-26 2:50am
-Agatha Christie's Poirot
-Poirot takes a holiday at a stylish Devon hotel, only to find himself in the middle of another mystery when a guest is found murdered. Suspicion falls on the victim's husband and several other guests, and Poirot is forced to use all his powers of observation and human insight in order to solve the complex case.
-
-2026-12-26 4:30am
-The Royal
-Christmas brings its unique brand of chaos to the hospital as it hosts a festive broadcast from the wards, Mr Harper is forced to join in with the festive spirit and Dr Ormerod witnesses a miracle.
-
-2026-12-26 5:25am
-On the Buses
-Inspector Blake demands that all bus crews pass a first-aid test or be suspended.
-
-2026-12-26 5:50am
-Unwind with ITV
-A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
-
 2026-12-26 6:00am
 On the Buses
 An outing on the number 14 goes horribly wrong.
@@ -457,4 +429,72 @@ When Edna the clippie is thrown out of her lodgings, Stan takes her in - and liv
 2027-01-01 5:30am
 Unwind with ITV
 A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
+
+2027-01-01 6:00am
+The Darling Buds of May
+When Ma Larkin wins a holiday for two in Paris, Pop sees it as an ideal opportunity for a much deserved honeymoon.
+
+2027-01-01 7:05am
+The Darling Buds of May
+Pop and Ma Larkin are summoned to the twins' school and advised that the disruptive Zinnia and Petunia would be better suited to a boarding school.
+
+2027-01-01 8:10am
+The Darling Buds of May
+The twins are found safe and sound after running away from boarding school, Pop becomes involved with the renovation of the school - much to the delight of the headmistress, and Primrose asks Charley for some advice about love.
+
+2027-01-01 9:20am
+	Mutiny on the Buses
+The second spin-off from the popular comedy series finds Stan wanting to get married. The rest of his family frown at the suggestion as they depend on his earnings, so he decides to teach his brother-in-law how to follow in his footsteps and drive a bus. The resultant comic set-piece is a treacherous spin through Windsor Safari Park.
+
+2027-01-01 11:05am
+Carry On Laughing
+Lord Peter Flimsey investigates the disappearance of the body of King Ramitupum.
+
+2027-01-01 11:35am
+Carry On Laughing
+The First World War is about to break out.
+
+2027-01-01 12:10pm
+	Carry on Camping
+A pair of likely lads trick their girlfriends into accompanying them to a nudist colony, but it turns out to be a family campsite. After they are persuaded to stay, the boys manage to find more mischief to occupy themselves when a coachload of teenage schoolgirls arrives at the site.
+
+2027-01-01 1:55pm
+	Goodbye, Mr. Chips
+Chronicling the life of a much-loved schoolteacher at a public school in the 1920s. Mr Chips finds teaching a tough job at first, but on finding love he gradually becomes a kind and gentle tutor adored by all who know him.
+
+2027-01-01 3:55pm
+	Goodnight Mister Tom
+World War II tale in which a curmudgeonly widower living in a small village takes in a nine-year-old evacuee from London. The widower soon realises that his young charge has been damaged both mentally and physically at the hands of his strict mother. He sets about undoing the damage, teaching the youngster to read, write and draw, but as his tenth birthday looms, the child is summoned back to the city.
+
+2027-01-01 6:00pm
+Midsomer Murders
+The peace of idyllic Badger's Drift is shattered by an inexplicable murder. It falls to DCI Barnaby and Sergeant Troy to hunt down the killer. Their investigation uncovers a web of sinister events, some long buried in the past.
+
+2027-01-01 8:00pm
+Midsomer Murders
+When the dead body of Muriel Harrap is found late one night at the Lawnside residential home, everyone assumes she died of natural causes. It is not until another seemingly healthy resident dies and rumours of fraud and deception emerge that Alice Bly feels the compulsion to ask her favourite nephew, DCI Tom Barnaby, to investigate.
+
+2027-01-01 10:05pm
+Agatha Christie's Poirot
+Poirot investigates the murder of a shady American businessman stabbed in his compartment on the Orient Express when it is blocked by a blizzard in the Serbian mountains.
+
+2027-01-01 11:55pm
+The Road to Coronation Street
+December 9th 1960. Granada Studios, Manchester. With minutes to go until the live transmission of Episode One, creator Tony Warren is being sick in the toilets, actress Pat Phoenix is missing and so is the cat from the opening shot. This is the epic story of one man's struggle to make a program that no one wanted.
+
+2027-01-02 1:40am
+On the Buses
+An outing on the number 14 goes horribly wrong.
+
+2027-01-02 2:10am
+The Upper Hand
+Ex-footballer Charlie Burrows leaves London with his daughter to start a new life in the country, keeping house for a female executive with a son.
+
+2027-01-02 2:45am
+Unwind with ITV
+A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
+
+2027-01-02 3:00am
+Teleshopping
+Shopping from home.
 

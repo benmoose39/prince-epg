@@ -1,51 +1,3 @@
-2026-12-25 11:05pm
-Mrs Brown's Boys
-It's the festive season once again and Father Damien has organised a Christmas decoration contest. Agnes is keen to enter but is soon distracted when Dermot and Buster give her a `wifi assistant' and she has trouble figuring out what to do with it.
-
-2026-12-25 11:35pm
-	The Notebook
-Duke and Allie Calhoun are living out their twilight years in a retirement home. She is suffering from Alzheimer's Disease but he insists on daily readings to her from a notebook, a record of how they met and married. In flashback, the film tells the story of the couple when they were young.
-
-2026-12-26 1:30am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-26 1:35am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-26 2:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-26 2:30am
-Talking Movies
-Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.
-
-2026-12-26 3:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-26 3:30am
-Review
-BBC News looks back at some of the biggest stories of the year.
-
-2026-12-26 4:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-26 4:30am
-The Travel Show
-As 2026 draws to a close, and the colder weather has well and truly arrived in the northern hemisphere, we've decided to delve into our archive to bring you some of our favourite winter warmers. From exploring Santa's grotto in Finland, to feasting on some of the UK's most popular puddings, we're revisiting some of the stories that have brought us cheer, comfort and joy through those cold winter months.
-
-2026-12-26 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-26 5:30am
-AI Decoded
-AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.
-
 2026-12-26 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -817,4 +769,132 @@ Twenty-four hours a day, the latest national and international stories as they b
 2027-01-01 5:30am
 TechXplore
 As football fever sweeps the globe, Paul Carter discovers how technology is transforming the beautiful game and leaving a legacy for future generations.
+
+2027-01-01 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2027-01-01 9:00am
+The Snail and the Whale
+A restless young snail has ambitions to travel the world, but the other snails think she should stay put. Based on the picture book written by Julia Donaldson and illustrated by Axel Scheffler.
+
+2027-01-01 9:25am
+The Highway Rat
+A greedy rat tyrannises animals along the highway and steals their food at every opportunity. However, what the rat really wants are cakes and anything sugary, and it's his sweet tooth that could finally lead him to a sticky outcome.
+
+2027-01-01 9:50am
+	Peter Rabbit 2: The Runaway
+Despite his efforts, Peter can't seem to shake his reputation for mischief among the other rabbits. Once he adventures out of the garden Peter finds himself in a world where mischief is appreciated, but soon his family come to bring him home.
+
+2027-01-01 11:15am
+	The Boy, the Mole, the Fox and the Horse
+The unlikely friendship of a boy, a mole, a fox, and a horse travelling together in the boy's search for home.
+
+2027-01-01 11:50am
+The Baddies
+A fairy-tale comedy about a troll, a ghost and a witch who proclaim themselves the baddest of them all, delighting in tormenting everyone they meet and boasting about their wicked deeds.
+
+2027-01-01 12:15pm
+The Archbishop of Canterbury's New Year Message
+The New Year's Day Message by the Archbishop of Canterbury, Sarah Mullally, from St John's Chatham.
+
+2027-01-01 12:20pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-01 12:40pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-01 12:45pm
+	Oliver!
+Endearing film version of Lionel Bart's successful stage musical based on Dickens's tale of the fluctuating fortunes of an orphan boy. Ron Moody stands out as the wily old scrounger Fagin in a series of well-crafted set-pieces and atmospheric musical numbers, and a tribe of child stars brings the 19th-century London underworld vividly to life.
+
+2027-01-01 3:10pm
+David Attenborough's 100 Years on Planet Earth
+On the day of Sir David Attenborough's 100th birthday, a celebration honouring one of the most influential figures in broadcasting and natural history storytelling.
+
+2027-01-01 4:40pm
+Wallace & Gromit: Vengeance Most Fowl
+Wallace invents a 'smart gnome' that has a mind of its own - or does it? It falls to Gromit to take on the dastardly Feathers McGraw once more... or Wallace may never invent again!
+
+2027-01-01 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2027-01-01 6:20pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-01 6:30pm
+Gladiators
+Bradley and Barney Walsh host this special edition of the iconic series, which sees celebrities Sara Pascoe, AJ Odudu, Chris Ramsey and George Clarke take on the mighty Gladiators.
+
+2027-01-01 7:30pm
+EastEnders
+The new year gets off to a dramatic start as a pivotal day unfolds in Walford. Lives collide and difficult truths come to light.
+
+2027-01-01 8:00pm
+The Traitors
+Claudia Winkelman greets 23 players as they arrive at a beautiful castle in the Scottish Highlands to take on the ultimate game of detection, backstabbing and trust.
+
+2027-01-01 9:05pm
+The Traitors: Uncloaked
+Ed Gamble unpacks all the latest drama from the first episode of series 5 with former players and celebrity fans of the show.
+
+2027-01-01 9:30pm
+Doctor Foster
+It's been ten years since Dr Gemma Foster's life was torn apart by infidelity, betrayals and the devastating disappearance of her son Tom. She's finally ready to put the past behind her and is about to be married to the love of her life, Callum. But with the wedding day fast approaching, she can't help but sense something feels wrong. Will her carefully laid plans go tragically awry?
+
+2027-01-01 10:30pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2027-01-01 10:50pm
+Mrs Brown's Boys
+There is a storm blowing in Finglas and it claims its first victim when the pipes in Winnie and Sharon's house burst. Thank goodness Mrs Brown is on hand to offer a roof over their heads, but before long there is a storm brewing in the Brown household too, as Agnes and Cathy discover living with best friends isn't the picnic they had imagined.
+
+2027-01-01 11:25pm
+U2: Live on the BBC at Tate Modern
+Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.
+
+2027-01-02 12:25am
+	You're Cordially Invited
+A woman planning her sister's ideal wedding and the father of a bride-to-be discover their destination weddings at a remote resort are double-booked. When both parties decide to share the small venue, chaos ensues and disaster awaits.
+
+2027-01-02 2:10am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-02 2:15am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2027-01-02 2:30am
+BBC News
+Four astronauts. One historic mission. Watch as the crew of Artemis II wave goodbye to earth, their family and friends to make a mark in the story of space travel.
+
+2027-01-02 3:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-02 3:30am
+Fighting For Freedom: Bilal Fawaz
+The extraordinary story of the British champion boxer who remains without a British passport after living in the country for more than two decades.
+
+2027-01-02 4:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-02 4:30am
+The Travel Show
+Zoologist and nature enthusiast Lira Valencia heads to Brazil's coast to explore human-wildlife coexistence, including the fishermen who have developed a unique relationship with dolphins.
+
+2027-01-02 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-02 5:30am
+The Climate Question
+The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.
 
