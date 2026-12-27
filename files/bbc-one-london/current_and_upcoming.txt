@@ -1,67 +1,3 @@
-2026-12-26 8:00pm
-Call the Midwife: Sisters in Arms
-When Dr Kit is called to a difficult delivery, Marianne is forced into an impossible situation. The midwives are thrilled to be invited to a dance.
-
-2026-12-26 9:00pm
-Ludwig
-Puzzle setter John 'Ludwig' Taylor's life is upended when his identical twin, DCI James Taylor, disappears. John reluctantly assumes his identity in order to track him down.
-
-2026-12-26 10:00pm
-Ghosts
-It's coming up to Christmas, and Mike's mum is staying. Betty quickly overstays her welcome, but Alison and Mike don't quite have the heart to tell her. Just as she decides to leave of her own volition, Betty suspects something is terribly wrong.
-
-2026-12-26 10:30pm
-BBC Weekend News
-National and international news, followed by weather.
-
-2026-12-26 10:45pm
-Match of the Day
-Highlights and key analysis from all the day's games in the Premier League.
-
-2026-12-27 12:10am
-	Mrs Brown's Boys D'Movie
-When Agnes' livelihood is threatened by a developer, she embarks on a campaign to save her stall.
-
-2026-12-27 1:45am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-27 1:50am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-27 2:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-27 2:30am
-AI Decoded
-AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.
-
-2026-12-27 3:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-27 3:30am
-Review
-BBC News reflects on significant events for the royal family this year.
-
-2026-12-27 4:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-27 4:30am
-China's Greatest Treasures
-Alastair Sooke travels from north to south, to understand how Chinese aesthetics and philosophy are reflected in the design of traditional gardens.
-
-2026-12-27 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-27 5:30am
-Talking Business
-Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
-
 2026-12-27 6:00am
 BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
@@ -845,4 +781,128 @@ Twenty-four hours a day, the latest national and international stories as they b
 2027-01-02 5:30am
 The Climate Question
 The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.
+
+2027-01-02 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2027-01-02 10:00am
+Saturday Kitchen Live
+Matt Tebbutt is joined by chefs Paul Ainsworth and Sophie Wyburd, and by special guest Chris McCausland. Drinks expert Helen McGinn picks the wines to go with the studio dishes, and there are some great moments from the BBC food archive.
+
+2027-01-02 11:30am
+Celebrity MasterChef
+The country's most formidable food critics swap their pens for pans as William Sitwell, Leyla Kazim, Tom Parker Bowles and Jimi Famurewa return to the MasterChef kitchen for a festive showdown.
+
+2027-01-02 12:30pm
+The Football Interview
+The biggest names in sport and entertainment join host Kelly Somers for bold, in-depth conversations about the nation's favourite sport.
+
+2027-01-02 12:45pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2027-01-02 12:55pm
+Bargain Hunt
+Eric Knowles presents today's show from Epsom in Surrey, with the reds and the blues led by Thomas Forrester and Gary Pe. The teams are eager to make a profit at the auction, but who will win? Meanwhile, Eric hails one of London's hackney cabs to take him across the capital.
+
+2027-01-02 1:55pm
+	Bumblebee
+On the run in the year 1987, Bumblebee the Autobot finds refuge in a junkyard in a small California beach town. When 17-year-old Charlie revives him, she quickly learns that this is no ordinary yellow Volkswagen.
+
+2027-01-02 3:45pm
+Final Score
+Jason Mohammad and guests bring you all the goals, latest drama, analysis, reaction and interviews.
+
+2027-01-02 5:10pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2027-01-02 5:20pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-02 5:30pm
+The Hit List
+Marvin and Rochelle Humes host this high-tempo upbeat music quiz, where contestants must name hit songs and artists from every decade and every style of music as quickly as possible. The teams attempting to win £10,000 are dad and daughter Ella and Adam from Ipswich, friends Sam and Comfort from London, and friends Philip and Gearoid from Belfast. Get ready to play along and shout out the answers at the telly!
+
+2027-01-02 6:15pm
+Big Night of Musicals by the National Lottery
+Jason Manford hosts a joyful celebration of musical theatre, with show-stopping performances and special guests from across the West End and the UK's leading touring productions. In a world first, Sam Ryder delivers an incredible performance of Gethsemane (I Only Want to Say) from Jesus Christ Superstar ahead of his debut in the show this summer.
+
+2027-01-02 7:15pm
+The Weakest Link
+Fresh from being crowned a champion himself, Romesh Ranganathan hosts this Traitors special. Eight former residents of the castle face general knowledge questions to try to win money for charity.
+
+2027-01-02 8:00pm
+The Traitors
+As the sun rises over the castle, the players arrive at breakfast, but has everyone survived the night? They attempt to increase the prize pot in a mission that forces them to make tough decisions, but whose priority is the money? And who is more focused on safety from murder? The game suddenly becomes very real as the first dramatic banishment takes place. Will the Faithful catch a Traitor, or will they unwittingly sacrifice one of their own?
+
+2027-01-02 9:10pm
+The Traitors: Uncloaked
+Ed Gamble dissects all the drama from each episode of series 5 of The Traitors.
+
+2027-01-02 9:40pm
+Rambling
+Following a chance meeting, mismatched pair Gerry and Cat develop an improbable friendship as they walk the breathtaking, and occasionally sodden, landscapes of rural Scotland.
+
+2027-01-02 10:10pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2027-01-02 10:25pm
+Match of the Day
+Highlights and key analysis from all the day's games in the Premier League.
+
+2027-01-02 11:55pm
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-03 12:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 12:30am
+TechXplore
+The BBC's sport-loving tech presenter Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.
+
+2027-01-03 1:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 1:30am
+The Engineers
+Three biomedical engineers at the forefront of their profession worldwide come to London to join presenter Caroline Steel and discuss their trailblazing work, answering questions from an audience at the Royal Geographical Society.
+
+2027-01-03 2:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 2:30am
+The Climate Question
+The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.
+
+2027-01-03 3:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 3:30am
+The President's Path
+Caitríona Perry, Sumi Somaskanda and Katty Kay discuss the state of the 2024 US election, what's on their minds, and how they're gearing up for election night.
+
+2027-01-03 4:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 4:30am
+Clive Myrie's African Adventure
+Clive gets a restyle at one of the world's biggest second-hand markets, learns Ghanaian grooves from Beyonce video star Dance God Lloyd and learns the art of fantasy coffins.
+
+2027-01-03 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 5:30am
+Talking Business
+Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
 
