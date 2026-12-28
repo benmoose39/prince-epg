@@ -1,31 +1,3 @@
-2026-12-28 6:00am
-Teleshopping
-Shopping from home.
-
-2026-12-28 6:30am
-Teleshopping
-Shopping from home.
-
-2026-12-28 7:00am
-Teleshopping
-Shopping from home.
-
-2026-12-28 7:30am
-Teleshopping
-Shopping from home.
-
-2026-12-28 8:00am
-Teleshopping
-Shopping from home.
-
-2026-12-28 8:30am
-Teleshopping
-Shopping from home.
-
-2026-12-28 9:00am
-Murder Maps
-Dramatised account of 19th-century serial killer Mary Ann Cotton, aka the Black Widow, who travelled around north-east England and murdered men for their life insurance.
-
 2026-12-28 10:00am
 Murder Maps
 The case of Dr Ruxton, a physician who lived a quiet, respectable life in Lancaster, until in 1935 he beat, strangled and stabbed his wife and housemaid to death.
@@ -39,6 +11,14 @@ Knight Rider
 Michael and KITT enter an alternative race to flush out a saboteur intent on nobbling the competition. With the help of a feisty photojournalist, Michael discovers that the whole plot is an elaborate way of getting pictures.
 
 2026-12-28 1:00pm
+	Force 10 From Navarone
+During World War II, the survivors of Navarone, consisting of an odd assortment of military experts, team up on a mission to destroy a vital enemy bridge in the Balkans. Unbeknownst to them, there is a traitor in their midst.
+
+2026-12-28 1:56pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2026-12-28 2:01pm
 	Force 10 From Navarone
 During World War II, the survivors of Navarone, consisting of an odd assortment of military experts, team up on a mission to destroy a vital enemy bridge in the Balkans. Unbeknownst to them, there is a traitor in their midst.
 
@@ -215,6 +195,14 @@ Taking the viewer back in time with a look at news headlines from this week, bac
 Oscar-winning special effects abound, as the crew of the Nostromo, a deep-space tow-craft, intercepts a distress call from a deserted planet. On landing, they find a crashed spaceship and some strange eggs.
 
 2026-12-29 11:30pm
+	Universal Soldier: Regeneration
+A genetically engineered warrior is brought back from retirement to combat terrorists who threaten to unleash the nuclear power of Chernobyl.
+
+2026-12-30 12:26am
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2026-12-30 12:31am
 	Universal Soldier: Regeneration
 A genetically engineered warrior is brought back from retirement to combat terrorists who threaten to unleash the nuclear power of Chernobyl.
 
@@ -414,15 +402,15 @@ Taking the viewer back in time with a look at news headlines from this week, bac
 	Gunpoint
 Action-packed Wild West tale set on the New Mexico border. A Colorado sheriff pursues a ruthless gang who have robbed a train and kidnapped a dance hall girl.
 
-2026-12-31 3:00pm
+2026-12-31 2:55pm
 	Gunsmoke
 A gun-for-hire takes a job on a ranch and becomes involved in a dispute between the owner and a local rival. However, the gunman switches his allegiance as he begins to delve deeper into the affair.
 
-2026-12-31 3:56pm
+2026-12-31 3:51pm
 This Week Back Then
 Taking the viewer back in time with a look at news headlines from this week, back then.
 
-2026-12-31 4:01pm
+2026-12-31 3:56pm
 	Gunsmoke
 A gun-for-hire takes a job on a ranch and becomes involved in a dispute between the owner and a local rival. However, the gunman switches his allegiance as he begins to delve deeper into the affair.
 
@@ -466,11 +454,11 @@ On a tough, all-male prison colony planet, Ripley realises that she and her fell
 	The Wild Geese
 A tale of a team of crack mercenaries brought out of retirement to help rescue a kidnapped African leader. While the `Wild Geese' are fighting and dying in the African sun, sinister figures in the corridors of power are working to seal their fate.
 
-2027-01-01 12:21am
+2027-01-01 12:23am
 This Week Back Then
 Taking the viewer back in time with a look at news headlines from this week, back then.
 
-2027-01-01 12:26am
+2027-01-01 12:28am
 	The Wild Geese
 A tale of a team of crack mercenaries brought out of retirement to help rescue a kidnapped African leader. While the `Wild Geese' are fighting and dying in the African sun, sinister figures in the corridors of power are working to seal their fate.
 
@@ -527,42 +515,54 @@ Teleshopping
 Shopping from home.
 
 2027-01-01 9:00am
-Good News from GREAT!
-An uplifting round-up of good news stories from the UK and around the world.
+Raiders of the Lost Art
+Painted for Paul Gauguin's arrival in Arles, Vincent van Gogh's iconic works have been on an epic voyage ever since. Stay tuned for their remarkable tale.
 
-2027-01-01 9:10am
+2027-01-01 9:30am
 Murder Maps
 Discover how police ingenuity and early forensics brought killers to justice in this true crime series that explores notorious murder cases in depth.
 
-2027-01-01 10:10am
-Good News from GREAT!
-An uplifting round-up of good news stories from the UK and around the world.
-
-2027-01-01 10:20am
+2027-01-01 10:30am
 Murder Maps
 The murders of two teenagers along the banks of the River Thames lead to one of Britain's most massive manhunts, and ultimately to the capture of Alfred Whiteway.
 
-2027-01-01 11:20am
+2027-01-01 11:30am
 Murder Maps
 In 1955, London nightclub manager Ruth Ellis confesses to the murder of her abusive lover, then becomes the last woman to be executed in Britain.
 
-2027-01-01 12:20pm
+2027-01-01 12:30pm
 	No Name on the Bullet
 Wild West tale about a hired killer whose arrival in a town promotes fear and suspicion within the community. No-one knows the identity of his target and, as they wait for the hit man to make his move, the townspeople become increasingly paranoid.
 
-2027-01-01 1:16pm
+2027-01-01 1:26pm
 This Week Back Then
 Taking the viewer back in time with a look at news headlines from this week, back then.
 
-2027-01-01 1:21pm
+2027-01-01 1:31pm
 	No Name on the Bullet
 Wild West tale about a hired killer whose arrival in a town promotes fear and suspicion within the community. No-one knows the identity of his target and, as they wait for the hit man to make his move, the townspeople become increasingly paranoid.
 
-2027-01-01 2:05pm
+2027-01-01 2:10pm
 	The Culpepper Cattle Company
 A boy's journey to manhood on a gruelling cattle drive in the wake of the American Civil War. The 16-year-old persuades the boss of a cattle drive to let him join the arduous and violent trek from Texas to Colorado. However, his dreams of peaceful open spaces are shattered when a vicious gun battle leaves three drovers dead.
 
-2027-01-01 4:15pm
+2027-01-01 3:08pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-01 3:13pm
+	The Culpepper Cattle Company
+A boy's journey to manhood on a gruelling cattle drive in the wake of the American Civil War. The 16-year-old persuades the boss of a cattle drive to let him join the arduous and violent trek from Texas to Colorado. However, his dreams of peaceful open spaces are shattered when a vicious gun battle leaves three drovers dead.
+
+2027-01-01 4:05pm
+	Duel
+Engrossing thriller in which a travelling salesman is menaced by a truck. Forced to take a detour along an isolated stretch of road, the lone motorist gradually becomes the target of a psychotic truck driver, whose identity remains hidden behind the windscreen of his souped-up rig. Tension mounts as the hapless salesman's plight grows steadily more desperate.
+
+2027-01-01 5:03pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-01 5:08pm
 	Duel
 Engrossing thriller in which a travelling salesman is menaced by a truck. Forced to take a detour along an isolated stretch of road, the lone motorist gradually becomes the target of a psychotic truck driver, whose identity remains hidden behind the windscreen of his souped-up rig. Tension mounts as the hapless salesman's plight grows steadily more desperate.
 
@@ -570,25 +570,45 @@ Engrossing thriller in which a travelling salesman is menaced by a truck. Forced
 	The Day of the Jackal
 An international hit man and quick-change artist is hired by a secret organisation to assassinate Charles de Gaulle.
 
+2027-01-01 7:01pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-01 7:06pm
+	The Day of the Jackal
+An international hit man and quick-change artist is hired by a secret organisation to assassinate Charles de Gaulle.
+
 2027-01-01 9:00pm
 	RoboCop
 When crime fighter Murphy is shot down by a tough crime lord, his mangled remains are used to create the ultimate crimefighter - an indestructible cyborg. As he becomes active again, his memory also starts to wake up.
 
-2027-01-01 11:20pm
-	Rambo: Last Blood
-War veteran John Rambo tries to find some semblance of peace by raising horses on a ranch in Arizona. But when a vicious Mexican cartel kidnaps a teenage girl, Rambo embarks on a bloody and personal quest to rescue her and punish those responsible.
-
-2027-01-02 12:16am
+2027-01-01 9:56pm
 This Week Back Then
 Taking the viewer back in time with a look at news headlines from this week, back then.
 
-2027-01-02 12:21am
+2027-01-01 10:01pm
+	RoboCop
+When crime fighter Murphy is shot down by a tough crime lord, his mangled remains are used to create the ultimate crimefighter - an indestructible cyborg. As he becomes active again, his memory also starts to wake up.
+
+2027-01-01 11:10pm
 	Rambo: Last Blood
 War veteran John Rambo tries to find some semblance of peace by raising horses on a ranch in Arizona. But when a vicious Mexican cartel kidnaps a teenage girl, Rambo embarks on a bloody and personal quest to rescue her and punish those responsible.
 
-2027-01-02 1:15am
+2027-01-02 12:08am
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-02 12:13am
+	Rambo: Last Blood
+War veteran John Rambo tries to find some semblance of peace by raising horses on a ranch in Arizona. But when a vicious Mexican cartel kidnaps a teenage girl, Rambo embarks on a bloody and personal quest to rescue her and punish those responsible.
+
+2027-01-02 1:05am
 Murder Maps
 Discover how police ingenuity and early forensics brought killers to justice in this true crime series that explores notorious murder cases in depth.
+
+2027-01-02 2:05am
+Good News from GREAT!
+An uplifting round-up of good news stories from the UK and around the world.
 
 2027-01-02 2:15am
 Murder Maps
@@ -615,10 +635,6 @@ Coast Guard Alaska
 The team tackle back-to-back cases, including a man who falls on a charter vessel and a woman with a serious back injury.
 
 2027-01-02 5:40am
-Good News from GREAT!
-An uplifting round-up of good news stories from the UK and around the world.
-
-2027-01-02 5:50am
 Good News from GREAT!
 An uplifting round-up of good news stories from the UK and around the world.
 
@@ -655,18 +671,38 @@ Murder Maps
 Re-examining the notorious crimes of Jack the Ripper, the most famous serial killer in history.
 
 2027-01-02 10:10am
+Good News from GREAT!
+An uplifting round-up of good news stories from the UK and around the world.
+
+2027-01-02 10:20am
 Murder Maps
 Re-examining the notorious crimes of Jack the Ripper, the most famous serial killer in history, the man who murdered five women on the streets of Whitechapel and got away with it.
 
-2027-01-02 11:10am
+2027-01-02 11:20am
 Murder Maps
 In December 1910, the murder of three City of London Police officers and the wounding of two others was, and continues to be, one of the largest multiple murders of police officers on duty carried out in Great Britain.
 
-2027-01-02 12:10pm
+2027-01-02 12:20pm
 	The Nevadan
 A federal agent goes under cover to retrieve stolen gold.
 
-2027-01-02 2:00pm
+2027-01-02 1:18pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-02 1:23pm
+	The Nevadan
+A federal agent goes under cover to retrieve stolen gold.
+
+2027-01-02 2:05pm
+Johnson County War
+Three brothers are caught up in a range war between Wyoming cattle barons and homesteaders.
+
+2027-01-02 3:00pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-02 3:05pm
 Johnson County War
 Three brothers are caught up in a range war between Wyoming cattle barons and homesteaders.
 
@@ -686,7 +722,23 @@ Three brothers are caught up in a range war between Wyoming cattle barons and ho
 Blackbeard
 The true story of Blackbeard the Pirate, the most infamous and fearsome seafarer of them all.
 
+2027-01-02 6:56pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-02 7:01pm
+Blackbeard
+The true story of Blackbeard the Pirate, the most infamous and fearsome seafarer of them all.
+
 2027-01-02 7:50pm
+Blackbeard
+Charting the rise to power and final death at the hands of the British navy of the most audacious and charismatic pirate in history - the Englishman born Edward Teach, who became known as Blackbeard. Charming but fearless, Blackbeard terrorised American waters in the early eighteenth century, plundering his way to notoriety and finally driving the colonial government to hunt him down, ending the golden age of piracy.
+
+2027-01-02 8:46pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-02 8:51pm
 Blackbeard
 Charting the rise to power and final death at the hands of the British navy of the most audacious and charismatic pirate in history - the Englishman born Edward Teach, who became known as Blackbeard. Charming but fearless, Blackbeard terrorised American waters in the early eighteenth century, plundering his way to notoriety and finally driving the colonial government to hunt him down, ending the golden age of piracy.
 
@@ -706,6 +758,14 @@ A widowed farmer, with a brave but brutal military past, decides not to join up 
 	Last Knights
 A fallen swordsman leads a small army of warriors against a sadistic ruler to avenge his dishonoured master.
 
+2027-01-03 1:56am
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-03 2:01am
+	Last Knights
+A fallen swordsman leads a small army of warriors against a sadistic ruler to avenge his dishonoured master.
+
 2027-01-03 3:25am
 The Baron
 After a long-lost antique sword reappears, Mannering finds himself in direct competition with a rival antiques dealer.
@@ -719,10 +779,6 @@ Coast Guard Alaska
 Here, a fishing vessel runs ashore, and high winds cause problems for the crew.
 
 2027-01-03 5:40am
-Good News from GREAT!
-An uplifting round-up of good news stories from the UK and around the world.
-
-2027-01-03 5:50am
 Good News from GREAT!
 An uplifting round-up of good news stories from the UK and around the world.
 
@@ -770,7 +826,23 @@ Amelia Dyer was perhaps the most prolific killer in British history, and her vic
 	Operation Cross Eagles
 A commando unit is sent to kidnap an important German commander in exchange for an American general.
 
+2027-01-03 1:06pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-03 1:11pm
+	Operation Cross Eagles
+A commando unit is sent to kidnap an important German commander in exchange for an American general.
+
 2027-01-03 2:00pm
+	Midway
+Six months after the Japanese attack on Pearl Harbor, the naval forces there get wind of their enemy's secret plan to attack the US base on the strategic island of Midway. Under-prepared and outnumbered, the Americans daringly launch a counter-offensive.
+
+2027-01-03 2:56pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-03 3:01pm
 	Midway
 Six months after the Japanese attack on Pearl Harbor, the naval forces there get wind of their enemy's secret plan to attack the US base on the strategic island of Midway. Under-prepared and outnumbered, the Americans daringly launch a counter-offensive.
 
@@ -778,35 +850,67 @@ Six months after the Japanese attack on Pearl Harbor, the naval forces there get
 	Journey's End
 Led by young officer Stanhope, whose mental health is rapidly disintegrating, a group of British soldiers await their fate in an Aisne dugout during the end of World War I.
 
+2027-01-03 5:46pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-03 5:51pm
+	Journey's End
+Led by young officer Stanhope, whose mental health is rapidly disintegrating, a group of British soldiers await their fate in an Aisne dugout during the end of World War I.
+
 2027-01-03 7:10pm
 	Thirteen Days
 Tense political thriller set during the two-week Cuban missile crisis in October 1962, when America discovered that the Soviet Union was building secret nuclear missile bases on the island. President JFK was under extraordinary pressure to find a solution that would satisfy the military and the public and, most importantly, avoid a nuclear war that could lead to mutual destruction.
 
-2027-01-03 10:25pm
+2027-01-03 8:08pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-03 8:13pm
+	Thirteen Days
+Tense political thriller set during the two-week Cuban missile crisis in October 1962, when America discovered that the Soviet Union was building secret nuclear missile bases on the island. President JFK was under extraordinary pressure to find a solution that would satisfy the military and the public and, most importantly, avoid a nuclear war that could lead to mutual destruction.
+
+2027-01-03 10:10pm
 Wanted: Dead or Alive
 Josh Randall is a veteran of the Civil War turned bounty hunter. He wanders the Wild West capturing outlaws.
 
-2027-01-04 12:45am
+2027-01-03 11:06pm
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-03 11:11pm
+	Wanted: Dead or Alive
+A modern-day bounty hunter joins forces with his former CIA superiors to track down an Arab terrorist.
+
+2027-01-04 12:30am
 	Mercenary: Absolution
 Recruited by his old boss to take out an Afghan drug dealer, a veteran mercenary uncovers a human trafficking conspiracy.
 
-2027-01-04 2:50am
+2027-01-04 1:26am
+This Week Back Then
+Taking the viewer back in time with a look at news headlines from this week, back then.
+
+2027-01-04 1:31am
+	Mercenary: Absolution
+Recruited by his old boss to take out an Afghan drug dealer, a veteran mercenary uncovers a human trafficking conspiracy.
+
+2027-01-04 2:35am
 The Baron
 A stolen gold medallion is discovered on a dead airline steward, which links him to one of the biggest art smuggling rings in the world.
 
-2027-01-04 3:35am
+2027-01-04 3:25am
 The Baron
 After tracking down a thief who stole his Fabergé bauble, Mannering agrees to help British intelligence take down a ring of art thieves hiding behind diplomatic immunity.
 
-2027-01-04 4:20am
+2027-01-04 4:10am
 Coast Guard Alaska
 This time around, two new recruits are put through a tough regime.
 
-2027-01-04 5:05am
+2027-01-04 4:55am
 Coast Guard Alaska
 This time around, the crew are called to the rescue of a 76 year old hunter, known locally as TJ.
 
-2027-01-04 5:50am
+2027-01-04 5:40am
 Good News from GREAT!
 An uplifting round-up of good news stories from the UK and around the world.
 
