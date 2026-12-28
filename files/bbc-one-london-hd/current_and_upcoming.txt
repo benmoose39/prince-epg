@@ -1,55 +1,3 @@
-2026-12-27 9:55pm
-A Tale of Two Cities
-Lucie and Charles journey to Paris in search of her long-lost father. The two grow closer, until Charles' past rears its head. Back in London, Lucie is drawn to the troubled Sydney Carton. Thérèse Defarge plots revenge against the Marquis.
-
-2026-12-27 10:55pm
-BBC Weekend News
-National and international news, followed by weather.
-
-2026-12-27 11:15pm
-BBC London News
-News, sport and weather from London.
-
-2026-12-27 11:20pm
-	The Good, the Bad and the Ugly
-The Good is Blondie, a wandering gunman with a strong personal sense of honour; the Bad is Angel Eyes, a sadistic hit man who always hits his mark; and the Ugly is Tuco, a Mexican bandit who's always only looking out for himself. Against the backdrop of the Civil War, they search for a fortune in gold buried in a graveyard. Each knows only a portion of the gold's exact location, so they must work together.
-
-2026-12-28 2:15am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-28 2:20am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-28 2:30am
-China's Greatest Treasures
-BBC art historian Alastair Sooke discovers how historic fashion design still resonates with people in China today, and how it has become a way in which people can celebrate their identity.
-
-2026-12-28 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-28 3:30am
-TechXplore
-The BBC's sport-loving tech presenter Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.
-
-2026-12-28 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-28 4:30am
-Clive Myrie's African Adventure
-Clive experiences the South African crazes for car spinning and car wash parties and meets the granddaughter of Nelson Mandela, the man who inspired him to become a journalist.
-
-2026-12-28 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-28 5:30am
-China's Greatest Treasures
-Historian Alastair Sooke discovers how tea in China has been transformed over centuries into an important social institution, and how it continues to be an essential part of Chinese culture today.
-
 2026-12-28 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -825,4 +773,144 @@ Twenty-four hours a day, the latest national and international stories as they b
 2027-01-03 5:30am
 Talking Business
 Aaron Heslehurst interacts with experts on various business issues from all over the world and interviews them on the latest innovations in technology.
+
+2027-01-03 6:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 7:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-03 7:25am
+Match of the Day
+Highlights and key analysis from all the day's games in the Premier League.
+
+2027-01-03 9:00am
+Sunday with Laura Kuenssberg
+The big names behind the big stories. Laura Kuenssberg talks to those making the news, inside and outside politics.
+
+2027-01-03 10:00am
+Pilgrimage
+Seven celebrities of differing faiths and beliefs take on a pilgrimage through the Austrian and Swiss Alps to Einsiedeln Abbey, a pilgrim destination for over a thousand years. They follow the ancient path west across the Arlberg pass.
+
+2027-01-03 11:00am
+Escape to the Country
+Nicki Chapman helps Peggy leave London for a rural Gloucestershire home with views for her, two dogs and horse. And there's a taste of country life from former street food chefs.
+
+2027-01-03 12:00pm
+Bargain Hunt
+Two teams of amateur collectors have an hour to acquire the best bargains.
+
+2027-01-03 1:00pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2027-01-03 1:10pm
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-03 1:15pm
+Songs of Praise
+As we welcome the new year, and as many people make resolutions to be more active and get fit, the Rev Kate Bottley visits the beautiful Temple Newsam Estate in Leeds to explore the connections between faith and fitness. Radzi Chinyanganya meets Paralympic gold medalist Kadeena Cox to hear how her deep faith has endured through tragedy and triumph. Kate gets her trainers on to join a group from Christian Runners UK.
+
+2027-01-03 1:50pm
+Homes Under the Hammer
+A mid-terrace in Stoke and a mid-terrace in Chatham get two very different makeovers. While in Pembroke Dock a two-bed basement flat with a serious damp problem is brought back up to scratch. Martin and Dion follow the progress of these auction buys as the developers try to turn a profit on their investments.
+
+2027-01-03 2:50pm
+Gladiators
+Bradley and Barney Walsh host this special edition of the iconic series, which sees celebrities Sara Pascoe, AJ Odudu, Chris Ramsey and George Clarke take on the mighty Gladiators.
+
+2027-01-03 3:50pm
+	E.T. the Extra-Terrestrial
+Heartwarming tale in which a ten-year-old boy befriends and shelters a gentle alien creature who has been stranded on Earth. When the authorities are alerted to this unusual house guest, the boy tries to help the creature return home before menacing government agents close in. The film won three Academy Awards for music, sound and special effects.
+
+2027-01-03 5:40pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2027-01-03 5:55pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-03 6:00pm
+Countryfile
+Hamza Yassin is in Galloway Forest Park searching for the elusive pine marten, helping install a den box and checking camera traps for signs of breeding. As evening falls, he settles in for a long wait, but will he catch a glimpse of one himself? Along the way, he revisits stories of the people helping rare wildlife recover, including releasing wildcats in the Scottish Highlands and breeding endangered ants in the Cairngorms.
+
+2027-01-03 7:00pm
+Celebrity Escape to the Country
+Jules Hudson helps born-and-bred Geordie Vicky Pattison and her husband, Ercan Ramadan, search for a country home in her beloved Northumberland. There are tears of joy at a stone Georgian farmhouse as Vicky imagines a life closer to family. And Jules hopes his mystery offering, a one-of-a-kind Grade II listed converted church, will answer all of Vicky and Ercan's property prayers. The trio also take to the Tyne to immerse themselves in watery wilderness on a kayak adventure.
+
+2027-01-03 8:00pm
+Antiques Roadshow
+The roadshow visits Bangor Castle in Northern Ireland, where finds include a cot in the shape of a Belfast omnibus, a gold and diamond dress watch and a sculptural 1960s lamp.
+
+2027-01-03 9:00pm
+Doctor Foster
+A trusted GP with many friends and a settled family, Dr Foster seemed to have the perfect life. That is, until her property developer husband, Simon, starts acting suspiciously, and she thinks he is having an affair.
+
+2027-01-03 10:00pm
+BBC Weekend News
+National and international news, followed by weather.
+
+2027-01-03 10:25pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-03 10:30pm
+Match of the Day
+Highlights and key analysis from all the day's games in the Premier League.
+
+2027-01-03 11:20pm
+	Robin Hood
+The story of an archer in the army of Richard Coeur de Lion who fights against the Norman invaders and becomes the legendary hero known as Robin Hood.
+
+2027-01-04 1:30am
+The Graham Norton Show
+Star of stage and screen Andrew Scott, Emmy-winning star of 'The Crown', Claire Foy, Northern Irish actor Jamie Dornan, and actress and comedian Michelle de Swarte join Graham on his sofa.
+
+2027-01-04 2:30am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-04 2:35am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2027-01-04 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-04 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-04 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-04 3:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-04 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-04 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-04 4:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-04 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-04 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
 
