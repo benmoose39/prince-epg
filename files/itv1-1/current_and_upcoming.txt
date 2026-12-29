@@ -1,35 +1,3 @@
-2026-12-28 9:00pm
-Emmerdale
-In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
-
-2026-12-28 9:30pm
-Coronation Street
-The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
-
-2026-12-28 10:00pm
-The Chase
-Four strangers work as a team to answer general knowledge questions. They must defeat the Chaser, a ruthless quiz genius, in order to win money.
-
-2026-12-28 11:05pm
-Parkinson
-Parkinson chats to Gene Wilder, Patrick Stewart and Ian Hislop. The music is provided by Joe Cocker.
-
-2026-12-29 12:10am
-ITV News at Ten and Weather
-Includes a national weather forecast and the latest news and weather in your region.
-
-2026-12-29 12:25am
-	Love Actually
-Weaving in and out of the love lives of eight loosely inter-related couples. The bachelor Prime Minister falls for his personal assistant, his brother-in-law is flirting with one of his colleagues, a writer heads off to France and pursues an affair with a maid, and an 11-year-old boy asks his father for advice on matters of the heart.
-
-2026-12-29 2:50am
-Teleshopping
-Shopping from home.
-
-2026-12-29 4:00am
-Accidental Tourist
-Stephen Mulhern is thrust out of his comfort zone to see if he can truly unearth the adventurer within. Ant and Dec send Stephen somewhere he has never been before, in an effort to help to test his resolve and push his boundaries.
-
 2026-12-29 4:50am
 Unwind with ITV
 A daily delivery of bespoke Mindfulness content designed to calm the mind and encourage relaxation and reflection.
@@ -537,4 +505,92 @@ Your daily escape designed to calm the mind and encourage relaxation and reflect
 2027-01-04 5:45am
 James Martin's New Year's Day
 James celebrates the dawn of 2026 at his home in the Hampshire countryside with chefs Sally Abe and John Hooker alongside former England rugby player and Strictly Come Dancing star Chris Robshaw.
+
+2027-01-04 7:00am
+Good Morning Britain
+Britain's weekday breakfast show on the latest news, weather and sports as well as offering information on entertainment, health and money.
+
+2027-01-04 10:30am
+Lorraine
+Lorraine Kelly presents a breakfast programme which includes a topical mix of entertainment, discussion, celebrity interviews, the latest fashion, and more.
+
+2027-01-04 11:00am
+This Morning
+Featuring a generous morning dose of celebrity interviews, showbiz updates, lifestyle tips and everything else relevant to start the day in an upbeat manner.
+
+2027-01-04 1:30pm
+Loose Women
+A rotating panel comprised of women from the entertainment and journalism worlds discuss issues from a female perspective, from politics and current affairs to all the latest gossip.
+
+2027-01-04 2:30pm
+ITV Lunchtime News
+The latest headlines from around the world. Followed by a national weather forecast and all the news and weather in your region.
+
+2027-01-04 2:55pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2027-01-04 3:00pm
+Dickinson's Real Deal
+Antique expert and presenter David Dickinson helps people turn their unwanted antiques into cash. Featuring collectors trying to sell their items to dealers, but if both sides cannot reach an agreement, the seller moves on to the auction block.
+
+2027-01-04 4:00pm
+Lingo
+The fast-paced game of words hosted by Adil Ray - looking to Lingo all the way this time are civil partners David and Matthew from Cardiff, mates Claire and Kayleigh from Glasgow, and twins Saifo and Kakul from Hounslow.
+
+2027-01-04 5:00pm
+Tipping Point
+Contestants play a large coin-drop machine, provided they answer questions correctly. Answer incorrectly and the players could be eliminated. The last contestant standing has an opportunity to win the machine's £10,000 jackpot.
+
+2027-01-04 6:00pm
+The Chase
+Four strangers work as a team to answer general knowledge questions. They must defeat the Chaser, a ruthless quiz genius, in order to win money.
+
+2027-01-04 7:00pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2027-01-04 7:30pm
+ITV Evening News
+The latest headlines from around the world. Followed by a national weather forecast.
+
+2027-01-04 8:30pm
+Millionaire Hot Seat
+Jeremy Clarkson hosts the exciting and fast-paced quiz where each episode sees six hopefuls compete for a one-million-pound prize.
+
+2027-01-04 9:00pm
+Emmerdale
+In the heart of the beautiful countryside of the Yorkshire Dales, residents of a farm and the nearby village deal with all the drama, joys and heartbreaks life throws at them.
+
+2027-01-04 9:30pm
+Coronation Street
+The working-class residents of Coronation Street see their fair share of drama as they make their way about their daily lives.
+
+2027-01-04 10:00pm
+Unforgotten
+Two London detectives DCI Cassie Stuart and DI Sunny Khan work to solve cases involving disappearances and murders. As they investigate the crimes, they unravel secrets that have been left buried for years.
+
+2027-01-04 11:00pm
+ITV News at Ten
+Includes a national weather forecast and the latest news and weather in your region.
+
+2027-01-04 11:30pm
+ITV News London
+The latest news in London and the South East, plus local weather.
+
+2027-01-04 11:45pm
+	Rush Hour 3
+Polar-opposite policemen Detective Carter and Inspector Lee are dispatched to the City of Lights when an assassin is hired to hit the Triad's mythical leader.
+
+2027-01-05 1:10am
+Teleshopping
+Shopping from home.
+
+2027-01-05 4:00am
+Playing Gracie Darling
+Joni suspects a misfit from her past. Mina witnesses a game gone terribly wrong.
+
+2027-01-05 4:50am
+Unwind with STV
+Your daily escape designed to calm the mind and encourage relaxation and reflection.
 

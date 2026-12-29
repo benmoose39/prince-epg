@@ -1,71 +1,3 @@
-2026-12-28 9:05pm
-Maghreb Roundup
-A comprehensive compilation of the latest social, political and economic updates, news and developments from around the world.
-
-2026-12-28 9:50pm
-Sports News
-Bringing you the latest sports news.
-
-2026-12-28 10:00pm
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-28 10:05pm
-The Interview
-10:05pm
-
-2026-12-28 11:00pm
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-28 11:30pm
-Diaspora
-A documentary interview programme telling the stories of influential figures living in the diaspora. It explores how their experiences, ideas and positions have developed into forces for change within their communities.
-
-2026-12-29 12:00am
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-29 12:05am
-The Stakeholders
-The filmmaker explores major events in the Arab world and beyond using fast-paced, direct debates that remain fair and balanced.
-
-2026-12-29 1:00am
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-29 1:30am
-Networks
-The hosts shed light on the latest news and stories circulating on different social media platforms while reflecting people's opinions and points of view regarding the news.
-
-2026-12-29 2:00am
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-29 2:05am
-The Rest Of The Story
-The host, along with a panel of experts and thinkers, throws light on an array of topics pertaining to the political scenario in the Arab world.
-
-2026-12-29 3:00am
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-29 3:30am
-Behind the News
-A current affairs daily program looking at a major news story of the day.
-
-2026-12-29 4:00am
-News Bulletin
-International news with an emphasis on developments in the Arab world.
-
-2026-12-29 5:00am
-News Summary
-Round up of the latest news headlines.
-
-2026-12-29 5:05am
-Programme
-Bringing the best in television.
-
 2026-12-29 6:00am
 Morning Table
 The hosts draw attention to the latest social, political and economic updates, news and developments from around the world.
@@ -977,4 +909,156 @@ Round up of the latest news headlines.
 2027-01-04 5:05am
 South
 The filmmaker explores major events and issues across developing regions like the Global South, Africa, Latin America, India, China and East Asia.
+
+2027-01-04 6:00am
+Morning Table
+The hosts draw attention to the latest social, political and economic updates, news and developments from around the world.
+
+2027-01-04 7:30am
+Programme
+Bringing the best in television.
+
+2027-01-04 8:00am
+Noon news
+8:00am
+
+2027-01-04 10:00am
+News Summary
+Round up of the latest news headlines.
+
+2027-01-04 10:05am
+Programme
+Bringing the best in television.
+
+2027-01-04 11:00am
+News Summary
+Round up of the latest news headlines.
+
+2027-01-04 11:05am
+The Interview
+11:05am
+
+2027-01-04 12:00pm
+Midday News
+A comprehensive compilation of the latest social, political and economic news and updates in the region and from around the world.
+
+2027-01-04 2:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 2:05pm
+Networks
+The hosts shed light on the latest news and stories circulating on different social media platforms while reflecting people's opinions and points of view regarding the news.
+
+2027-01-04 2:30pm
+Diaspora
+A documentary interview programme telling the stories of influential figures living in the diaspora. It explores how their experiences, ideas and positions have developed into forces for change within their communities.
+
+2027-01-04 3:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 3:30pm
+Buisness Today
+3:30pm
+
+2027-01-04 4:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 4:05pm
+The Stakeholders
+The filmmaker explores major events in the Arab world and beyond using fast-paced, direct debates that remain fair and balanced.
+
+2027-01-04 5:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 5:30pm
+Behind the News
+A current affairs daily program looking at a major news story of the day.
+
+2027-01-04 6:00pm
+News Summary
+Round up of the latest news headlines.
+
+2027-01-04 6:05pm
+The Rest Of The Story
+The host, along with a panel of experts and thinkers, throws light on an array of topics pertaining to the political scenario in the Arab world.
+
+2027-01-04 7:00pm
+Harvest Night Show
+This show is dedicated to in-depth news analysis, capturing the full picture of the day's events. It features a dual-studio setup: one for daily news analysis, and a situation room for exploring broader geopolitical angles using interactive tools.
+
+2027-01-04 9:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 9:05pm
+Maghreb Roundup
+A comprehensive compilation of the latest social, political and economic updates, news and developments from around the world.
+
+2027-01-04 9:50pm
+Sports News
+Bringing you the latest sports news.
+
+2027-01-04 10:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 10:05pm
+The Interview
+10:05pm
+
+2027-01-04 11:00pm
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-04 11:30pm
+Diaspora
+A documentary interview programme telling the stories of influential figures living in the diaspora. It explores how their experiences, ideas and positions have developed into forces for change within their communities.
+
+2027-01-05 12:00am
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-05 12:05am
+The Stakeholders
+The filmmaker explores major events in the Arab world and beyond using fast-paced, direct debates that remain fair and balanced.
+
+2027-01-05 1:00am
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-05 1:30am
+Networks
+The hosts shed light on the latest news and stories circulating on different social media platforms while reflecting people's opinions and points of view regarding the news.
+
+2027-01-05 2:00am
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-05 2:05am
+The Rest Of The Story
+The host, along with a panel of experts and thinkers, throws light on an array of topics pertaining to the political scenario in the Arab world.
+
+2027-01-05 3:00am
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-05 3:30am
+Behind the News
+A current affairs daily program looking at a major news story of the day.
+
+2027-01-05 4:00am
+News Bulletin
+International news with an emphasis on developments in the Arab world.
+
+2027-01-05 5:00am
+News Summary
+Round up of the latest news headlines.
+
+2027-01-05 5:05am
+Programme
+Bringing the best in television.
 
