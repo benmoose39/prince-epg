@@ -1,51 +1,3 @@
-2026-12-30 10:30pm
-Match of the Day
-Highlights and key analysis from all the day's games in the Premier League.
-
-2026-12-31 12:05am
-	The Royal Hotel
-American backpackers Liv and Hanna take a job in a remote Australian pub for some extra money and are confronted by unruly locals and a situation that spirals out of their control.
-
-2026-12-31 1:30am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2026-12-31 1:35am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2026-12-31 2:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-31 2:30am
-Discovering the World's Table
-Chef Julie Lin travels to Istanbul in search of the most vibrant food fusions, meeting culinary trailblazers inspired by both the ancient tastes of Anatolia and food with a distinctly global twist.
-
-2026-12-31 3:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-31 3:30am
-Clive Myrie's African Adventure
-Clive experiences the South African crazes for car spinning and car wash parties and meets the granddaughter of Nelson Mandela, the man who inspired him to become a journalist.
-
-2026-12-31 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2026-12-31 4:30am
-World's Ultimate Adventures
-Janina Ramirez sets out on a journey to unlock the mysteries of the ancient ruins of Troy, see unearthed golden treasures, experience Aegean Island life, and explore the battlefields of Gallipoli.
-
-2026-12-31 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-31 5:30am
-TechXplore
-The BBC's sport-loving tech presenter Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.
-
 2026-12-31 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -871,6 +823,162 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2027-01-06 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-06 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2027-01-06 9:30am
+Morning Live
+Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
+
+2027-01-06 10:45am
+Rip-Off Britain
+How a woman from Salford who trusted one of the biggest names in security to keep her protected was left fearing for her safety after a rogue employee took payment into his own personal bank account.
+
+2027-01-06 11:30am
+Homes Under the Hammer
+Dion has the same thoughts as the new owners at an end terrace in Cheshire. Martin struggles to get through the front door in Warwickshire, and Martel feels very much at home in Perthshire.
+
+2027-01-06 12:15pm
+Bargain Hunt
+Natasha Raskin Sharp is in Derbyshire, where she visits a well-known pottery factory which has made tableware for British homes for more than two centuries. She also has a go at making her own bowl, using a potter's wheel. It isn't as easy as it looks! The teams are throwing everything into this episode, which takes place at an antiques centre in Ilkeston. Partners Marc and Josh take on married couple Maria and André, guided by experts Stephanie Connell and Gary Pe.
+
+2027-01-06 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-06 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-06 1:45pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-06 2:00pm
+Lost and Found in the Lakes
+The detectorists hunt for a lost necklace, while divers search for a newlywed's wedding ring. The team also try to trace the owners of precious jewellery uncovered in the Lakes.
+
+2027-01-06 2:30pm
+The Marvellous Miniature Workshop
+Sara Cox and miniaturist Lee bring Silverwood Colliery back to life in miniature for ex-miner Reg and miner's son Neil. From the iconic winding wheel to the miners' banner, every detail recalls the hardships, camaraderie and unforgettable stories of the 1984 strike. Can the model capture the spirit of a community that endured so much?
+
+2027-01-06 3:00pm
+Escape to the Country
+There's no place quite like Argyll and Bute, or so says Denise Nurse's buyer, who wants to return there from Kent. Taking a break from the house hunting, Denise hops on a ferry to the Isle of Bute to meet an artist.
+
+2027-01-06 3:45pm
+The Repair Shop: On the Road
+Dom helps to get a memory museum's jukebox playing, Rebecca repairs a jacket worn on an epic hitchhiking journey and Will discovers the art of hidden paintings within a book's pages.
+
+2027-01-06 4:30pm
+The Finish Line
+Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed. George, Beth, Joyce, Matthew and Ria race in moving podiums across the studio floor to try to win £5,000.
+
+2027-01-06 5:15pm
+Pointless
+A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
+
+2027-01-06 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2027-01-06 6:30pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-06 7:00pm
+The One Show
+Alex Jones and Lauren Laverne bring you the stories that matter from across the country.
+
+2027-01-06 7:30pm
+EastEnders
+Devastating consequences leave one resident reeling.
+
+2027-01-06 8:00pm
+The Traitors
+With suspicions and paranoia continuing to rise, a new day brings new questions for the players at breakfast. In the mission, the desire for a shield and protection from murder causes a divide. As darkness falls, they take their seats at the Round Table, but will the latest banishment shed any light on who the Traitors are, or will a Faithful leave the game?
+
+2027-01-06 9:00pm
+The Traitors: Uncloaked
+Ed Gamble is joined by players and celebrity guests for all the reaction to episode 3.
+
+2027-01-06 9:30pm
+Better Later
+Romcom set in and around the picturesque fictional town of Brynfach, about two people who experience the challenges and joys of an unexpected friendship that could become something more. Shelley Anne and Clive meet at a knee trauma clinic. Their relationship starts off as irritation, grows into camaraderie and blossoms, possibly, into something else. Here, they first cross paths, but can Shelley Anne survive a day in Clive's company?
+
+2027-01-06 10:00pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2027-01-06 10:30pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-06 10:40pm
+Match of the Day
+Highlights and key analysis from all the day's games in the Premier League.
+
+2027-01-07 12:10am
+The Weakest Link
+Fresh from being crowned a champion himself, Romesh Ranganathan hosts this Traitors special. Eight former residents of the castle face general knowledge questions to try to win money for charity.
+
+2027-01-07 12:55am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-07 1:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-07 1:30am
+The Climate Question
+The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.
+
+2027-01-07 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-07 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-07 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-07 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-07 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-07 3:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-07 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-07 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-07 4:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-07 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-07 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
 

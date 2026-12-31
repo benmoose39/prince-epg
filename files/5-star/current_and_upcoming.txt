@@ -1,35 +1,3 @@
-2026-12-30 10:00pm
-Ambulance: Code Red
-12-year-old Lewis is seizing and vomiting due to a severe form of epilepsy; an elderly man is stranded on his bedroom floor after collapsing and beaking his ankle.
-
-2026-12-30 11:00pm
-999: Emergency Call Out
-Paramedic Nathan and special sergeant Hannah respond to a Category One incident of a 16-year-old boy who has started fitting. Meanwhile, in West Malling, paramedic Chelsea must assess the injuries of a cyclist involved in a suspected hit and run.
-
-2026-12-31 12:00am
-Trauma Room One
-A patient in a critical condition is rushed into theatre from North Wales, Forty-eight-year-old Christine has fallen downstairs and broken her neck, and Anthony is living with a ticking timebomb in his brain.
-
-2026-12-31 1:00am
-Don't Tell The Doctor
-Gabriele's sore and bleeding hands are putting his artistic career at risk. Hairdresser Mark has severe facial scarring due to teenage acne. Fashion designer Stacey's snoring keeps her whole family awake. Katy spends hours either vomiting or feeling like she is about to.
-
-2026-12-31 2:00am
-GPs: Behind Closed Doors
-Dr Watson treats an exhausted Frenchman with an itchy back passage, Dr Kayat helps a cervical cancer survivor whose self-confidence has taken a knock, and Dr Pearce meets a man who wants clarification on the size of a healthy prostate.
-
-2026-12-31 2:45am
-GPs: Behind Closed Doors
-Dr Claire Taylor offers comfort to Gohar, a partially-sighted lady whose eyes were severely damaged by a chemical burn when she was a child, while the reception staff have one eye open for whoever keeps stealing their pens.
-
-2026-12-31 3:35am
-Car Pound Cops: Give Me My Car Back!
-Following the dramatic work of recovery crews as they trace, track and tow vehicles driven illegally on Britain's roads. With access to two recovery companies, featuring the action from the moment they are called in, to the trucks arriving on scene.
-
-2026-12-31 4:00am
-Teleshopping
-Shopping from home.
-
 2026-12-31 6:00am
 Teleshopping
 Shopping from home.
@@ -659,6 +627,110 @@ Car Pound Cops: Give Me My Car Back!
 Following the dramatic work of recovery crews as they trace, track and tow vehicles driven illegally on Britain's roads. With access to two recovery companies, featuring the action from the moment they are called in, to the trucks arriving on scene.
 
 2027-01-06 4:00am
+Teleshopping
+Shopping from home.
+
+2027-01-06 6:00am
+Teleshopping
+Shopping from home.
+
+2027-01-06 7:00am
+Shop: Must Have Ideas
+Discover the very latest must-haves for your home and garden with Must Have Ideas.
+
+2027-01-06 7:30am
+eFOLDi Mobility Scooters
+Award-winning eFOLDi lightweight electric folding mobility scooters.
+
+2027-01-06 8:00am
+Reuben: Life In The Dales
+When weather causes havoc in the Dales, Reuben and Sarah help their community to repair damaged caused by the force of the rainfall. Plus, Reuben plans to flip three very vintage machines.
+
+2027-01-06 9:00am
+Ben Fogle: New Lives in the Wild
+Ben travels to New Zealand, where he meets the Long family, who live as hunter-gatherers in the Gorge River area of National Park. He helps dad Robert to hunt for rock lobsters and catch eels, while mum Catherine must climb a sheer waterfall to check for storm damage to the family's gravity-fed water pipe.
+
+2027-01-06 10:00am
+Fare Dodgers: At War With The Law
+In Ilford undercover Investigators try to catch a suspected fare dodger they believe has racked up over £3000 in unpaid fares on nearly 500 journeys, misusing contactless.
+
+2027-01-06 11:00am
+Traffic Cops
+Extreme weather conditions play a role in the death or serious injury of four people a day on UK's roads. In this edition, cops deal with dangerous drivers who put lives at risk.
+
+2027-01-06 12:00pm
+Traffic Cops
+An estimated £10 billion worth of illegal drugs are sold in the UK every year. In this episode, cops crack down on drug gangs ruling through fear and dealers cashing in on victims.
+
+2027-01-06 1:00pm
+Traffic Cops
+Cops investigate a possible cloned vehicle and seek a stolen caravan.
+
+2027-01-06 2:00pm
+Police Interceptors
+Hoppsy goes after a disqualified driver who legs it over two fences, Damo gets his stinger out in a bid to stop a drunk driver and Kev solves the mystery of a car abandoned in a field. Spike deals with a drug driver with a gobby girlfriend.
+
+2027-01-06 3:00pm
+Police Interceptors
+Action-packed special following the elite teams of Durham and Cleveland as they chase down some of the UK's most dangerous drivers. Highlights include high-octane pursuits of a car thief intent on causing carnage, an unlicensed driver through a housing estate, a stolen JCB on the rampage and a suspected heroin user. Officers reveal what it is like to tackle crooks, battle crime and the dangers they face every time they get behind the wheel.
+
+2027-01-06 4:00pm
+Police Interceptors
+Over one eventful night, which sees them chasing down drugged-up drivers and busting into cannabis factories, the team ultimately seize more than £500,000 of illegal drugs.
+
+2027-01-06 5:00pm
+Shoplifters: At War With The Law
+Undercover detective Steve is tailing two suspects who have previously evaded capture, and later deals with a woman who is suspected of stealing thousands of pounds' worth of perfume.
+
+2027-01-06 6:00pm
+Home and Away
+Justin and Abigail rejoice over Richie's update. Levi defies Mackenzie's wishes. Alf resigns himself to Roo's predicament.
+
+2027-01-06 6:30pm
+Home and Away
+Levi stands his ground. Mali and Courtney bond. A search gets underway for Roo.
+
+2027-01-06 7:00pm
+GPs: Behind Closed Doors
+Sherece had extreme anxiety and depression. Rosanne is a full-time carer of her 100-year-old mother. An eight-year-old cardiac patient was brought in by his mum to have his stitches removed. Hayley was 23 when she was diagnosed with cervical cancer.
+
+2027-01-06 8:00pm
+Casualty 24/7: Every Second Counts
+Junior Doctor Jake Mullen assesses 44-year old Kay who arrives at the hospital with flu-like symptoms. He runs the risk of contracting a highly contagious strain of flu.
+
+2027-01-06 9:00pm
+	The Second Best Exotic Marigold Hotel
+The Second Best Exotic Marigold Hotel is the expansionist dream of Sonny, and it's making more claims on his time than he has available, considering his imminent marriage to the love of his life, Sunaina.
+
+2027-01-06 10:05pm
+Entertainment News On 5
+A daily round-up of showbiz news and gossip from around the world, focusing on celebrities, movies, music and entertainment.
+
+2027-01-06 10:10pm
+	The Second Best Exotic Marigold Hotel
+The Second Best Exotic Marigold Hotel is the expansionist dream of Sonny, and it's making more claims on his time than he has available, considering his imminent marriage to the love of his life, Sunaina.
+
+2027-01-06 11:25pm
+Britain's Worst Weather Disasters
+Powerful documentary exploring some of our most dangerous weather events, from devastating floods and ferocious storms to deep-freeze blizzards and record-breaking heat.
+
+2027-01-07 1:00am
+Car Pound Cops: Give Me My Car Back!
+Following the dramatic work of recovery crews as they trace, track and tow vehicles driven illegally on Britain's roads. With access to two recovery companies, featuring the action from the moment they are called in, to the trucks arriving on scene.
+
+2027-01-07 1:35am
+999 Killer on the Line
+A man jailed for killing his lover's husband.
+
+2027-01-07 2:25am
+Police Interceptors
+Interceptor Stu Chaney deals with an alleged assault and a missing crossbow, Amanda stokes discovers crack on the A19, Paul Faulkner nicks a bloodied drunk driver hiding on a rooftop, and a brand new patrol car takes a battering when Neil Armstrong helps TPAC a runaway MG.
+
+2027-01-07 3:10am
+Police Interceptors
+Jacko leads the firearms squad against a man believed to own numerous weapons, a runaway rains roof tiles onto interceptors from the top of a building and a suspected car thief gives Dicko the slip before running straight into Paul.
+
+2027-01-07 4:00am
 Teleshopping
 Shopping from home.
 
