@@ -1,35 +1,3 @@
-2026-12-31 6:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-31 6:30am
-Dying Earth
-The Last Shark
-
-2026-12-31 7:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-31 8:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-31 8:30am
-The Bottom Line
-Discussions on US politics and policies.
-
-2026-12-31 9:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-31 9:30am
-People and Power
-Pervasive, persistent and poisonous: How one American company helped pollute the world with Forever Chemicals.
-
-2026-12-31 10:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
 2026-12-31 11:00am
 News
 The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
@@ -42,10 +10,6 @@ Beyond the headlines to the heart of the news of the day. Get the Inside Story f
 Witness
 From snow to sand, a Finnish family return to their ancestral home in Somaliland to mine for gold.
 
-2026-12-31 1:00pm
-NEWSHOUR: The World Now
-A fast-paced, live global news show capturing the latest developments as they unfold.
-
 2026-12-31 2:00pm
 News
 The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
@@ -54,10 +18,6 @@ The host provides deeper insights into the latest news updates, top stories and 
 Al Jazeera Explains
 The host provides a deeper explanation and valuable context for the complex global stories, breaking news and major events that shape our world.
 
-2026-12-31 3:00pm
-NEWSHOUR: The Wider Story
-A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.
-
 2026-12-31 4:00pm
 News
 The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
@@ -65,10 +25,6 @@ The host provides deeper insights into the latest news updates, top stories and 
 2026-12-31 4:30pm
 Witness
 40 years after the Chernobyl disaster, amid Russia's war on Ukraine, a man returns to the Exclusion Zone in a race to preserve a disappearing culture.
-
-2026-12-31 5:00pm
-NEWS 30min: s in Focus
-A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.
 
 2026-12-31 5:30pm
 Inside Story

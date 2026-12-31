@@ -1,43 +1,3 @@
-2026-12-31 6:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-31 6:30am
-Talking Movies
-Talking Movies celebrates the richness and enduring influence of British cinema in a special programme exploring five remarkable films that have each helped define the nation's film history.
-
-2026-12-31 7:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-31 7:30am
-Scams & Scandals
-BBC News goes undercover to expose legal advisers charging migrants thousands of pounds to fabricate immigration claims. Some migrants are being encouraged to pretend to be gay to claim asylum. They are advised to gather untrue evidence including supporting letters and photos at LGBT events, for their applications. Others are encouraged to make false allegation of domestic abuse. The investigation finds advisers exploiting migrants and abusing safeguards designed to protect those truly at risk.
-
-2026-12-31 8:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-31 8:30am
-Talking Movies
-Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.
-
-2026-12-31 9:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-31 9:30am
-Nobel Minds
-The winners of this year's Nobel Prizes in Medicine and Chemistry discuss new techniques for understanding how the brain works. And solving a puzzle about chemical reactions.
-
-2026-12-31 10:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2026-12-31 10:30am
-The Firing Line
-The Firing Line features the nominees and the winners of the Rory Peck Awards for 2026. These awards celebrate the work of freelance journalists from around the world.
-
 2026-12-31 11:00am
 BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
@@ -1161,6 +1121,10 @@ Twenty-four hours a day, the latest national and international stories as they b
 2027-01-06 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-06 6:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
 
 2027-01-06 6:30am
 Business Today
