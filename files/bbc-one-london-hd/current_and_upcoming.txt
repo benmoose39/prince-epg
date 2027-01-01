@@ -1,67 +1,3 @@
-2026-12-31 6:30pm
-Celebrity Escape to the Country
-Well-known celebrity faces are helped to find their dream home in the countryside.
-
-2026-12-31 7:15pm
-Here We Go
-Comedy with Jim Howick, Katherine Parkinson, Tom Basden and Alison Steadman. Rachel has ambitious plans for a New Year's Eve party, and Paul has got hold of some unlicensed fireworks.
-
-2026-12-31 7:45pm
-EastEnders
-As Walford prepares to welcome the New Year, anticipation builds across the Square.
-
-2026-12-31 8:15pm
-	Dungeons & Dragons: Honour Among Thieves
-A charming thief and a band of unlikely adventurers embark on an epic quest to retrieve a long lost relic, but their charming adventure goes dangerously awry when they run afoul of the wrong people.
-
-2026-12-31 10:20pm
-BBC News at Ten
-The latest national and international news, with reports from BBC correspondents worldwide.
-
-2026-12-31 10:30pm
-The Graham Norton Show
-Star of stage and screen Andrew Scott, Emmy-winning star of 'The Crown', Claire Foy, Northern Irish actor Jamie Dornan, and actress and comedian Michelle de Swarte join Graham on his sofa.
-
-2026-12-31 11:30pm
-The Big NYE Party with Steps and Blue
-Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!
-
-2027-01-01 12:00am
-New Year's Eve Fireworks
-Live coverage of London's spectacular fireworks display on the River Thames as Big Ben strikes midnight and crowds gather to welcome in the new year.
-
-2027-01-01 12:10am
-The Big NYE Party with Steps and Blue
-Join pop legends Steps and Blue as they see out 2026 and welcome 2027 in spectacular style!
-
-2027-01-01 12:45am
-Forty Glastonbury Gems
-With Glastonbury Festival taking a well-deserved fallow year break in 2026, this deep dive into the archives revisits 40 precious performances from Worthy Farm.
-
-2027-01-01 3:25am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2027-01-01 3:30am
-Clive Myrie's African Adventure
-Clive gets onto the anti-poaching front line protecting South Africa's magnificent rhino and tries to stay upright as he takes to the ocean with a surf school for street kids.
-
-2027-01-01 4:00am
-Newsday
-From London and Singapore the latest international news from the BBC.
-
-2027-01-01 4:30am
-Adventures in Conservation: Snow Leopards
-In Adventures in Conservation, Michaela Strachan journeys to Uzbekistan's remote mountains to track the elusive snow leopard, she joins park rangers to lay camera traps and collect vital data.
-
-2027-01-01 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2027-01-01 5:30am
-TechXplore
-As football fever sweeps the globe, Paul Carter discovers how technology is transforming the beautiful game and leaving a legacy for future generations.
-
 2027-01-01 6:00am
 BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
@@ -927,6 +863,166 @@ BBC News
 Twenty-four hours a day, the latest national and international stories as they break.
 
 2027-01-07 5:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-07 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2027-01-07 9:30am
+Morning Live
+Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
+
+2027-01-07 10:45am
+Rip-Off Britain
+A Derbyshire man is told he'll have to pay his local council £10,000 to keep on using the whole of his back garden after a dispute over who owns it. When a dog owner's pet insurance company won't pay out after she fails to report a condition that she believes was completely unconnected, we've got advice for pet owners on how to sidestep similar pitfalls. And how leading AI chatbots are pointing unsuspecting customers to fake websites mimicking leading retailers.
+
+2027-01-07 11:30am
+Homes Under the Hammer
+Dion meets a football fan in Liverpool, keen to tailor his new property for visitors to Anfield. In South Shields, Martel is tip-toeing around the drips from the leaking roof. Jacqui is riding high in a tower block in Essex.
+
+2027-01-07 12:15pm
+Bargain Hunt
+In Leominster, Gary Pe gets a hero's welcome from the blue team, Llywelyn and Ollie. Meanwhile, Tim Weeks tries to bring order to a chaotic shop with friends Emily and Sophie.
+
+2027-01-07 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-07 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-07 1:45pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-07 2:00pm
+Lost and Found in the Lakes
+The freedivers hunt for a keepsake lost for 25 years at the bottom of Windermere, while expert Sam tries to trace the owner of a mysterious badge.
+
+2027-01-07 2:30pm
+The Marvellous Miniature Workshop
+Sara Cox meets Julia, a jazz singer with powerful memories of Reading's Central Club - a place of music, domino tournaments and Caribbean pride, where her father was a local legend. With the building now abandoned, Ethan faces the challenge of reviving its spirit in miniature. Can he bring back the stage, the iconic mural and the heartbeat of a vanished community?
+
+2027-01-07 3:00pm
+Escape to the Country
+After 15 years living and working in Dubai, two ex-pats want to return home to the UK and need Sonali Shah's help to find them a new home in wonderful West Sussex. Sonali also drops in on a farm which specialises in growing a variety of sunflowers, many of which are taller than she is!
+
+2027-01-07 3:45pm
+The Repair Shop: On the Road
+Dom helps revive a fundraising RNLI automaton, Suzie repairs a pair of boxing gloves treasured by three generations, and Steve discovers the craftsmanship behind handmade pianos.
+
+2027-01-07 4:30pm
+The Finish Line
+Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed. Simon, Charlotte, Jessica, Conor and Lizzy race in moving podiums to try to win £5,000.
+
+2027-01-07 5:15pm
+Pointless
+A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
+
+2027-01-07 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2027-01-07 6:30pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-07 7:00pm
+The One Show
+Alex Jones and Roman Kemp bring you the stories that matter from across the country.
+
+2027-01-07 7:30pm
+EastEnders
+Secrets, suspicions and unanswered questions continue to mount.
+
+2027-01-07 8:00pm
+The Traitors
+A new day at the castle, and the question on everyone's lips is who will be making it to breakfast. The desire for shields intensifies in a mission that pushes the players' imaginations to the limit. As evening descends, suspicions escalate amongst the players, but will the Faithful band together to banish a Traitor? Or will a fractious Round Table lead to the loss of an innocent Faithful? As the Faithful sleep, the Traitors meet to make another murderous decision.
+
+2027-01-07 9:00pm
+The Traitors: Uncloaked
+Ed Gamble dives into all the latest analysis with celebrity guests and former players. They are joined by any murdered or banished players from episode 4.
+
+2027-01-07 9:30pm
+Am I Being Unreasonable?
+Nic is forced to face her fears when she's recognised by someone from her past. Concerns are raised for Suzie, as there's still no sign of her since she disappeared looking after Ollie and Harry. A shock revelation about a family member devastates Dan, and Kelly threatens to reveal their affair. Jen is horrified when she makes a gruesome discovery, and Nic puts Ollie in a difficult position.
+
+2027-01-07 10:00pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2027-01-07 10:30pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-07 10:40pm
+	Bridget Jones: The Edge of Reason
+Bridget's brand new relationship with Darcy has taken a plummet due to her jealousy of his workmate. Having previously left the publishing house she worked for to avoid her boss, Daniel, with whom she had an unsuccessful romance, she finds him along for the ride on her new job, which takes her to Thailand, and almost into his arms.
+
+2027-01-08 12:20am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-08 12:25am
+Joins BBC News
+BBC One joins the BBC's rolling news channel for a night of news.
+
+2027-01-08 12:30am
+Newscast
+Weekly analysis with Laura Kuenssberg, Adam Fleming and Chris Mason.
+
+2027-01-08 1:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-08 1:30am
+Tech Now
+Alasdair Keane is in San Francisco to see high-altitude balloons improving weather forecasting. Adrienne Murray is in Iceland exploring tech being used to detect and protect from volcanoes.
+
+2027-01-08 2:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-08 2:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-08 2:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-08 3:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-08 3:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-08 3:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-08 4:00am
+Newsday
+From London and Singapore the latest international news from the BBC.
+
+2027-01-08 4:30am
+Business Today
+Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-08 4:45am
+BBC Sport
+Coverage, commentary highlights and more from the world's biggest sporting events on the Red Button.
+
+2027-01-08 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-08 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
 

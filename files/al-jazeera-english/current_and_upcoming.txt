@@ -1,75 +1,3 @@
-2026-12-31 6:00pm
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-31 7:00pm
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-31 7:30pm
-Talk to Al Jazeera
-Greece struggles to cope with migrant arrivals, and calls on the EU to reform.
-
-2026-12-31 8:00pm
-Srebrenica: Genocide On Trial
-Thirty years after the Dayton Agreement ended the Balkan wars, how the war crimes trials over the Srebrenica genocide created the International Criminal Court.
-
-2026-12-31 9:00pm
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2026-12-31 10:00pm
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-31 10:30pm
-101 East
-101 East investigates how China's craze for a spiky, pungent fruit, is fuelling profits and also environmental and land disputes in Southeast Asia.
-
-2026-12-31 11:00pm
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2026-12-31 11:30pm
-Inside Story
-Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
-
-2027-01-01 12:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2027-01-01 1:00am
-Witness
-From snow to sand, a Finnish family return to their ancestral home in Somaliland to mine for gold.
-
-2027-01-01 2:00am
-Newshour
-A closer look at international news, events, current affairs, and exclusive stories from around the world.
-
-2027-01-01 3:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2027-01-01 3:30am
-People and Power
-Pervasive, persistent and poisonous: How one American company helped pollute the world with Forever Chemicals.
-
-2027-01-01 4:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2027-01-01 4:30am
-Dying Earth
-The Last Shark
-
-2027-01-01 5:00am
-News
-The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
-
-2027-01-01 5:30am
-Inside Story
-Beyond the headlines to the heart of the news of the day. Get the Inside Story from some of the best minds in the Middle East and beyond.
-
 2027-01-01 6:00am
 News
 The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
@@ -955,6 +883,154 @@ News
 The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
 
 2027-01-07 5:30am
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2027-01-07 6:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 6:30am
+Dying Earth
+Nothing Grows Forever
+
+2027-01-07 7:00am
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2027-01-07 8:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 8:30am
+The Bottom Line
+Discussions on US politics and policies.
+
+2027-01-07 9:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 9:30am
+People and Power
+Citizen vigilantes patrol Ghana's streets, fighting an opioid crisis. We meet those taking the law into their own hands.
+
+2027-01-07 10:00am
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2027-01-07 11:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 11:30am
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2027-01-07 12:00pm
+Witness
+A wide array of compelling stories that aim to inspire and provide insight into some of the world's major events.
+
+2027-01-07 1:00pm
+NEWSHOUR: The World Now
+A fast-paced, live global news show capturing the latest developments as they unfold.
+
+2027-01-07 2:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 2:30pm
+Al Jazeera Reels
+Examines major themes through multiple voices, unexpected angles and distinct visual styles.
+
+2027-01-07 3:00pm
+NEWSHOUR: The Wider Story
+A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.
+
+2027-01-07 4:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 4:30pm
+Witness
+Shurina, cast as a Kamikaze pilot in a school play, travels to WWII memorial sites across Japan to prepare for a performance in Okinawa.
+
+2027-01-07 5:00pm
+NEWS 30min: s in Focus
+A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.
+
+2027-01-07 5:30pm
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2027-01-07 6:00pm
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2027-01-07 7:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 7:30pm
+Talk to Al Jazeera
+Godfather of AI: We're going to create beings smarter than we are.
+
+2027-01-07 8:00pm
+Shootout in Glenville: Uncovered
+8:00pm
+
+2027-01-07 9:00pm
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2027-01-07 10:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 10:30pm
+101 East
+In cricket-obsessed India, the Women's Premier League is creating life-changing opportunities for hundreds of women in their chosen sport.
+
+2027-01-07 11:00pm
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-07 11:30pm
+Inside Story
+Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
+
+2027-01-08 12:00am
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2027-01-08 1:00am
+Witness
+A wide array of compelling stories that aim to inspire and provide insight into some of the world's major events.
+
+2027-01-08 2:00am
+Newshour
+A closer look at international news, events, current affairs, and exclusive stories from around the world.
+
+2027-01-08 3:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-08 3:30am
+People and Power
+Citizen vigilantes patrol Ghana's streets, fighting an opioid crisis. We meet those taking the law into their own hands.
+
+2027-01-08 4:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-08 4:30am
+Dying Earth
+Nothing Grows Forever
+
+2027-01-08 5:00am
+News
+The host provides deeper insights into the latest news updates, top stories and key developments concerning the political, social, economic and sports fronts from around the nation and the world.
+
+2027-01-08 5:30am
 Inside Story
 Beyond the headlines to the heart of the news of the day. Al Jazeera gets the Inside Story from some of the best minds in the Middle East and beyond.
 
