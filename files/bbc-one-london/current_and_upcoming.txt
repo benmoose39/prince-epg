@@ -1,59 +1,3 @@
-2027-01-01 9:30pm
-Doctor Foster
-It's been ten years since Dr Gemma Foster's life was torn apart by infidelity, betrayals and the devastating disappearance of her son Tom. She's finally ready to put the past behind her and is about to be married to the love of her life, Callum. But with the wedding day fast approaching, she can't help but sense something feels wrong. Will her carefully laid plans go tragically awry?
-
-2027-01-01 10:30pm
-BBC News at Ten
-The latest national and international news, with reports from BBC correspondents worldwide.
-
-2027-01-01 10:50pm
-Mrs Brown's Boys
-There is a storm blowing in Finglas and it claims its first victim when the pipes in Winnie and Sharon's house burst. Thank goodness Mrs Brown is on hand to offer a roof over their heads, but before long there is a storm brewing in the Brown household too, as Agnes and Cathy discover living with best friends isn't the picnic they had imagined.
-
-2027-01-01 11:25pm
-U2: Live on the BBC at Tate Modern
-Global titans U2 perform at the Tate Modern in London for a truly unique live collaboration of music and art.
-
-2027-01-02 12:25am
-	You're Cordially Invited
-A woman planning her sister's ideal wedding and the father of a bride-to-be discover their destination weddings at a remote resort are double-booked. When both parties decide to share the small venue, chaos ensues and disaster awaits.
-
-2027-01-02 2:10am
-Weather for the Week Ahead
-Detailed weather forecast.
-
-2027-01-02 2:15am
-Joins BBC News
-BBC One joins the BBC's rolling news channel for a night of news.
-
-2027-01-02 2:30am
-BBC News
-Four astronauts. One historic mission. Watch as the crew of Artemis II wave goodbye to earth, their family and friends to make a mark in the story of space travel.
-
-2027-01-02 3:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2027-01-02 3:30am
-Fighting For Freedom: Bilal Fawaz
-The extraordinary story of the British champion boxer who remains without a British passport after living in the country for more than two decades.
-
-2027-01-02 4:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2027-01-02 4:30am
-The Travel Show
-Zoologist and nature enthusiast Lira Valencia heads to Brazil's coast to explore human-wildlife coexistence, including the fishermen who have developed a unique relationship with dolphins.
-
-2027-01-02 5:00am
-BBC News
-Twenty-four hours a day, the latest national and international stories as they break.
-
-2027-01-02 5:30am
-The Climate Question
-The clean technology transition is driving huge demand for lithium and copper. The author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.
-
 2027-01-02 6:00am
 Breakfast
 The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
@@ -949,4 +893,140 @@ Twenty-four hours a day, the latest national and international stories as they b
 2027-01-08 5:30am
 Business Today
 Bringing the latest business news and up to date informed analysis from London and around the world.
+
+2027-01-08 6:00am
+Breakfast
+The BBC's Breakfast programme features the latest news, sport, business, weather and other items on a daily basis.
+
+2027-01-08 9:30am
+Morning Live
+Join Gethin Jones, Helen Skelton, Michelle Ackerley and the team for conversation, advice and tips to make your day that little bit easier.
+
+2027-01-08 10:45am
+Rip-Off Britain
+Two pensioners and their daughter from Greater Manchester say the holiday peace and tranquillity that cost them £12,000 was shattered by a sonic assault when they accidentally booked a hotel for clubbers in Ibiza. Closer to home, a family's staycation is ruined by filthy accommodation and an infestation of ants. We reveal the holiday car hire pitfalls you need to avoid. And after a viewer's River Danube cruise is diverted via coach, we examine how climate change is disrupting holiday plans.
+
+2027-01-08 11:30am
+Homes Under the Hammer
+A pink bathroom with brown carpeting in Coventry has Dion looking for a sledgehammer. He also visits Doncaster to look around a mid-terrace. Martel is just outside Newcastle, where there's work to be done to bring another terrace up to date.
+
+2027-01-08 12:15pm
+Bargain Hunt
+A DJ and her best friend take on another bargain-loving couple at Southwell antiques fair in Nottinghamshire.
+
+2027-01-08 1:00pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-08 1:35pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-08 1:45pm
+BBC News at One
+The latest national and international news, followed by weather.
+
+2027-01-08 2:00pm
+Return to Paradise
+Brilliant ex-pat DI Mackenzie Clarke has fled London amid controversy to her hometown of Dolphin Cove in Oz, and finds herself in the middle of a murder investigation.Show more.
+
+2027-01-08 3:00pm
+Escape to the Country
+A London-based couple want to escape from the city to carve out a new life in either Somerset or Devon, where Briony May Williams has the keys to some wonderful countryside properties. Briony also meets up with some former Londoners who converted an old cowshed into an exceptional, self-sufficient, family home with spectacular views across the Axe Valley.
+
+2027-01-08 3:45pm
+The Repair Shop: On the Road
+A neglected phone box becomes a beacon of hope as Will and Liam turn it into a life-saving defibrillator station, and Dom uncovers a pair of secateurs owned by a D-Day paratrooper.
+
+2027-01-08 4:30pm
+The Finish Line
+Roman Kemp, with sidekick Sarah Greene, hosts the quiz show where knowledge equals speed. Maria, Paul, Said, Max and Albert race in moving podiums across the studio floor to try to win £5,000.
+
+2027-01-08 5:15pm
+Pointless
+A twist on the classic quiz show formula, contestants search through the depths of their knowledge in an attempt to score as few points as possible.
+
+2027-01-08 6:00pm
+BBC News at Six
+The latest national and international news, followed by weather.
+
+2027-01-08 6:30pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-08 7:00pm
+The One Show
+Alex Jones and JB Gill bring you the stories that matter from across the country.
+
+2027-01-08 7:30pm
+Would I Lie to You?
+Rob Brydon is back in the host's chair for the award-winning comedy panel show, with Lee Mack and David Mitchell returning as the lightning-quick team captains. A stellar cast of celebrity guests reveal extraordinary stories about themselves. But are they telling the truth, or are they making it all up? Sorting the fact from the fiction in this episode are guests Joe Wilkinson, Harry Aikines-Aryeetey, Kelly Cates and Donna Preston.
+
+2027-01-08 8:00pm
+The Traitors
+Following an intense night, the players arrive at breakfast, where accusations continue to fly. As they attempt to add money to the prize pot, tensions rise during the mission, with game play and tactics called into question, leaving the Faithful more determined than ever to catch a Traitor. A dramatic Round Table sees the pressure mount, and the fallout from the latest banishment gives rise to fresh suspicions.
+
+2027-01-08 9:05pm
+The Traitors: Uncloaked
+Ed and celebrity guests chew over all the action from episode 5. They are joined in the chat by any murdered or banished players.
+
+2027-01-08 9:30pm
+Mrs Brown's Boys
+Wedding mania descends on the Brown household as the family prepare for Rory and Dino's big day. Agnes is looking forward to the wedding, until she meets their overbearing celebrity wedding planner La La Doggy. Meanwhile, Agnes gets more than she bargained for when she agrees to entertain Cathy's boyfriend's parents.
+
+2027-01-08 10:00pm
+BBC News at Ten
+The latest national and international news, with reports from BBC correspondents worldwide.
+
+2027-01-08 10:30pm
+BBC London News
+News, sport and weather from London.
+
+2027-01-08 10:40pm
+The Graham Norton Show
+Together onGraham's sofa are: actor and comedian Hugh Laurie and BAFTA-winning Westwood star Thandiwe Newton, together in mob drama series The Wanted Man. Back to Life actress and writer Daisy Haggard, talking about her new thriller series Maya. And music legend Lulu, performing I'm in Love Again from her new album, Let the Girl Sing Out.
+
+2027-01-08 11:30pm
+	Bridget Jones's Baby
+Befuddled mom-to-be Bridget Jones must figure out which of the two men in her life is the father of her child.
+
+2027-01-09 1:25am
+Weather for the Week Ahead
+Detailed weather forecast.
+
+2027-01-09 1:30am
+Clive Myrie's African Adventure
+Clive learns about his family story on an emotional visit to a former slave fort, before getting a big celebratory welcome (and a new name) from the elders of the Fante people.
+
+2027-01-09 2:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-09 2:30am
+Access All Areas
+Silent Witness is in its thirtieth season. From explosive stunts to gruesome prosthetics and star characters, go behind the scenes of UK TV's longest-running crime drama.
+
+2027-01-09 3:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-09 3:30am
+The Media Show
+Experts try to piece together a succinct picture of the biggest stories making the rounds on social media platforms and news reports across the world.
+
+2027-01-09 4:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-09 4:30am
+The Travel Show
+In the year that marks the 50th anniversary of the release of the first Star Wars movie, Qasar Alom travels to Tunisia, where many of the sci-fi blockbuster's most memorable scenes were filmed.
+
+2027-01-09 5:00am
+BBC News
+Twenty-four hours a day, the latest national and international stories as they break.
+
+2027-01-09 5:30am
+AI Decoded
+Join our AI Decoded team as we unpack and take a deep dive into the world of artificial intelligence.
 
